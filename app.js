@@ -168,7 +168,7 @@
   /* --------------------------------- الأسعار -------------------------------- */
 
   function priceHtml(p) {
-    if (!C.showPlaceholderPrices) {
+    if (!C.showPrices) {
       return '<span class="price price--muted">السعر عند الطلب</span>';
     }
     return '<span class="price">' + esc(money(p.price)) + "</span>";
@@ -185,11 +185,13 @@
     return (
       '<article class="p-card">' +
         '<a class="p-card__art" href="#/p/' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' +
-          (p.sample ? '<span class="p-card__flag">منتج نموذجي</span>' : "") +
-          icon(p.category) +
+          (p.image
+            ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async">'
+            : icon(p.category)) +
         "</a>" +
         '<div class="p-card__body">' +
-          '<span class="p-card__cat">' + esc(cat ? cat.name : "") + (p.subcategory ? " · " + esc(p.subcategory) : "") + "</span>" +
+          '<span class="p-card__cat">' + esc(cat ? cat.name : "") +
+            (p.subcategory && p.subcategory !== (cat ? cat.name : "") ? " · " + esc(p.subcategory) : "") + "</span>" +
           '<a class="p-card__name" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(p.name) + "</a>" +
           '<span class="p-card__meta">' + esc(p.size || "") + (p.unit ? " · " + esc(p.unit) : "") + "</span>" +
           '<div class="p-card__foot">' +
@@ -363,7 +365,11 @@
           '<span aria-hidden="true">/</span><span>' + esc(p.name) + "</span></nav>" +
 
         '<div class="product">' +
-          '<div class="product__art">' + icon(p.category) + "</div>" +
+          '<div class="product__art">' +
+            (p.image
+              ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" decoding="async">'
+              : icon(p.category)) +
+          "</div>" +
           "<div>" +
             "<h1>" + esc(p.name) + "</h1>" +
             '<p class="product__sku">رمز المنتج: ' + esc(p.sku || p.id) + "</p>" +
@@ -374,9 +380,6 @@
               (p.sample ? '<span class="badge badge--warn">منتج نموذجي</span>' : "") +
             "</div>" +
             '<div class="product__price">' + priceHtml(p) + "</div>" +
-            (p.sample && C.showPlaceholderPrices
-              ? '<p class="summary__note">السعر المعروض تجريبي لتجربة الواجهة، وليس سعر بيع.</p>'
-              : "") +
             '<p class="product__desc">' + esc(p.description || "") + "</p>" +
 
             '<table class="spec">' +
@@ -483,7 +486,9 @@
       var p = l.product;
       return (
         '<div class="cart-item">' +
-          '<a class="cart-item__art" href="#/p/' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' + icon(p.category) + "</a>" +
+          '<a class="cart-item__art" href="#/p/' + encodeURIComponent(p.id) + '" aria-label="' + esc(p.name) + '">' +
+            (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async">' : icon(p.category)) +
+          "</a>" +
           "<div>" +
             '<a class="cart-item__name" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(p.name) + "</a>" +
             '<p class="cart-item__meta">' + esc(p.size || "") + " · " + esc(TYPE_LABEL[p.type] || "") + "</p>" +
@@ -494,7 +499,7 @@
             "</div>" +
           "</div>" +
           '<div class="cart-item__ctrl">' +
-            (C.showPlaceholderPrices
+            (C.showPrices
               ? '<span class="price">' + esc(money((Number(p.price) || 0) * l.qty)) + "</span>"
               : '<span class="price price--muted">عند الطلب</span>') +
             '<button class="link-btn" type="button" data-action="remove" data-id="' + esc(p.id) + '">إزالة</button>' +
@@ -503,7 +508,7 @@
       );
     }).join("");
 
-    var totalRow = C.showPlaceholderPrices
+    var totalRow = C.showPrices
       ? '<div class="summary__row summary__row--total"><span>الإجمالي</span><span class="price">' + esc(money(cartTotal())) + "</span></div>"
       : '<div class="summary__row summary__row--total"><span>الإجمالي</span><span class="price price--muted">يُحدَّد عند الطلب</span></div>';
 
@@ -515,8 +520,8 @@
         '<div class="summary">' +
           '<div class="summary__row"><span>عدد القطع</span><span>' + cartCount() + "</span></div>" +
           totalRow +
-          (C.showPlaceholderPrices
-            ? '<p class="summary__note">المبالغ المعروضة تجريبية لأن بيانات الأسعار في الكتالوج تجريبية، وليست التزامًا ببيع.</p>'
+          (C.showPrices
+            ? '<p class="summary__note">الأسعار بالريال العماني، وقد تتغيّر عند المتجر.</p>'
             : "") +
           '<button class="btn btn--block" type="button" data-action="checkout">' +
             (C.checkout && C.checkout.enabled ? "إتمام الطلب" : "إتمام الطلب (غير مفعّل)") +
@@ -559,7 +564,7 @@
         "<p>هذه نسخة أولية من المتجر: الكتالوج والسلة يعملان، لكن لا توجد بوابة دفع ولا شحن.</p>" +
         "<ul>" +
           "<li>لا يُرسل الطلب إلى أي جهة، ولا يُخصم أي مبلغ.</li>" +
-          "<li>الأسعار المعروضة تجريبية وليست أسعار بيع.</li>" +
+          "<li>الأسعار مقروءة من متاجر عمانية، لكنها ليست عرضًا ملزمًا من المتجر.</li>" +
           "<li>البيع الفعلي يحتاج سجلًا تجاريًا وحساب تاجر عند مزوّد دفع مرخّص في عُمان.</li>" +
         "</ul>" +
         '<p style="margin-block-start:10px">عدد القطع في سلتك: ' + cartCount() + ".</p>",
