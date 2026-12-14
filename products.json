@@ -3078,9 +3078,13 @@
     "url": "https://beautybn.com/products/beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml",
     "readOn": "2026-12-14"
    },
-   "imageSource": null,
+   "imageSource": {
+    "url": "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/03_0916__30ml.jpg?v=1789546598",
+    "page": "https://beautyofjoseon.com/products/revive-serum-ginseng-snail-mucin",
+    "readOn": "2026-12-14"
+   },
    "sample": false,
-   "image": null
+   "image": "images/na095.jpg"
   },
   {
    "id": "ha096",
@@ -3108,9 +3112,13 @@
     "url": "https://beautybn.com/products/beauty-of-joseon-radiance-cleansing-balm-100ml",
     "readOn": "2026-12-14"
    },
-   "imageSource": null,
+   "imageSource": {
+    "url": "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/radiance-cleansing-balm-1-front.webp?v=1770286511",
+    "page": "https://beautyofjoseon.com/products/radiance-cleansing-balm",
+    "readOn": "2026-12-14"
+   },
    "sample": false,
-   "image": null
+   "image": "images/ha096.jpg"
   },
   {
    "id": "ha097",
