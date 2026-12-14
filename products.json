@@ -451,40 +451,6 @@
    "image": "images/sk011.jpg"
   },
   {
-   "id": "sk012",
-   "sku": "THE-012",
-   "name": "The Ordinary Hyaluronic Acid 2% + B5 30 ml",
-   "nameEn": "The Ordinary Hyaluronic Acid 2% + B5 30 ml",
-   "category": "skin",
-   "subcategory": "سيروم وأمبولات",
-   "type": "retail",
-   "audience": "both",
-   "brand": "The Ordinary",
-   "size": "30 مل",
-   "unit": "عبوة",
-   "price": 5.63,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "Serums & Ampoules",
-    "The Ordinary",
-    "العناية بالبشرة"
-   ],
-   "description": "من The Ordinary، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/hyaluronic-acid-2-b5-serum-30ml-the-ordinary",
-    "readOn": "2026-12-14"
-   },
-   "imageSource": {
-    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw67286abd/Images/products/The%20Ordinary/ord-hyaluronic-acid-2pct-B5-30ml-Clr-Acu.png",
-    "page": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
-    "readOn": "2026-12-14"
-   },
-   "sample": false,
-   "image": "images/sk012.jpg"
-  },
-  {
    "id": "sk013",
    "sku": "THE-013",
    "name": "منظف السكوالين اللطيف للوجه ومزيل المكياج من ذا أورديناري – 150 مل",
