@@ -388,8 +388,7 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "sample": false,
-   "image": "images/sk013.jpg"
+   "sample": false
   },
   {
    "id": "sk014",
@@ -436,8 +435,7 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، الأدوات والأجهزة.",
-   "sample": false,
-   "image": "images/to015.jpg"
+   "sample": false
   },
   {
    "id": "to018",
