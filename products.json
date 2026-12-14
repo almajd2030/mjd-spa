@@ -1,888 +1,5725 @@
 {
-  "meta": {
-    "version": "1.0",
-    "updated": "2026-12-14",
-    "currency": "OMR",
-    "pricesArePlaceholders": true,
-    "note": "بيانات نموذجية لتجربة الواجهة فقط. المنتجات والأسعار ليست حقيقية وتُستبدل بالكتالوج النهائي. لإخفاء الأسعار كلها اجعل showPlaceholderPrices = false في assets/config.js."
-  },
-  "categories": [
-    {
-      "id": "hair",
-      "name": "العناية بالشعر",
-      "icon": "hair",
-      "note": "شامبو وبلسم وماسكات وتصفيف وصبغات وفرد، أكثر ما يستهلكه الصالون شهريًا.",
-      "subcategories": [
-        "شامبو",
-        "بلسم",
-        "ماسكات",
-        "تصفيف",
-        "صبغات",
-        "فرد وبروتين"
-      ]
-    },
-    {
-      "id": "shave",
-      "name": "الحلاقة واللحية",
-      "icon": "shave",
-      "note": "مستلزمات الحلاقة الرجالية والعناية باللحية.",
-      "subcategories": [
-        "معجون حلاقة",
-        "ما بعد الحلاقة",
-        "زيوت اللحية"
-      ]
-    },
-    {
-      "id": "nails",
-      "name": "الأظافر",
-      "icon": "nails",
-      "note": "طلاء وجل وأدوات ومزيلات لركن المانيكير.",
-      "subcategories": [
-        "طلاء وجل",
-        "مزيلات",
-        "أدوات"
-      ]
-    },
-    {
-      "id": "skin",
-      "name": "العناية بالبشرة",
-      "icon": "skin",
-      "note": "غسول وتونر ومرطبات وواقي شمس وماسكات الوجه.",
-      "subcategories": [
-        "غسول",
-        "تونر",
-        "مرطبات",
-        "واقي شمس",
-        "ماسكات وتقشير"
-      ]
-    },
-    {
-      "id": "wax",
-      "name": "الشمع وإزالة الشعر",
-      "icon": "wax",
-      "note": "شمع حبيبات وشرائح وزيوت ما بعد الإزالة.",
-      "subcategories": [
-        "شمع حبيبات",
-        "شرائح",
-        "ما بعد الإزالة"
-      ]
-    },
-    {
-      "id": "lashes",
-      "name": "الرموش والحواجب",
-      "icon": "lashes",
-      "note": "خيط وصبغات ورموش صناعية ومواد لاصقة.",
-      "subcategories": [
-        "خيط",
-        "صبغات",
-        "رموش صناعية"
-      ]
-    },
-    {
-      "id": "spa",
-      "name": "المساج والسبا",
-      "icon": "spa",
-      "note": "زيوت مساج وأملاح ومستحضرات جلسات السبا.",
-      "subcategories": [
-        "زيوت مساج",
-        "أملاح",
-        "مستحضرات سبا"
-      ]
-    },
-    {
-      "id": "tools",
-      "name": "الأدوات والأجهزة",
-      "icon": "tools",
-      "note": "مجففات ومكاوي ومقصات وفرش وأمشاط، استثمار طويل الأمد للصالون.",
-      "subcategories": [
-        "مجففات",
-        "مكاوي",
-        "مقصات",
-        "فرش وأمشاط"
-      ]
-    },
-    {
-      "id": "hygiene",
-      "name": "المستهلكات والنظافة",
-      "icon": "hygiene",
-      "note": "مناشف وقفازات ومعقمات وأغطية، تُستهلك يوميًا ولا يجوز نفادها.",
-      "subcategories": [
-        "مناشف",
-        "قفازات",
-        "معقمات",
-        "أغطية"
-      ]
-    },
-    {
-      "id": "retail",
-      "name": "منتجات للبيع للعميل",
-      "icon": "retail",
-      "note": "منتجات تُعرض على العميل في الصالون وتُباع بالقطعة.",
-      "subcategories": [
-        "عطور",
-        "عناية منزلية",
-        "هدايا"
-      ]
-    }
-  ],
-  "products": [
-    {
-      "id": "h01",
-      "sku": "HAIR-SH-1000",
-      "name": "شامبو للشعر العادي - ١ لتر",
-      "nameEn": "Daily Shampoo 1L",
-      "category": "hair",
-      "subcategory": "شامبو",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١ لتر",
-      "unit": "عبوة",
-      "price": 2.9,
-      "stock": "in",
-      "tags": [
-        "شامبو",
-        "شعر",
-        "صالون",
-        "عبوة كبيرة"
-      ],
-      "description": "شامبو يومي للاستخدام المتكرر في الصالون، عبوة اقتصادية بغطاء ضغط.",
-      "sample": true
-    },
-    {
-      "id": "h02",
-      "sku": "HAIR-CO-500",
-      "name": "بلسم مرطب - ٥٠٠ مل",
-      "nameEn": "Moisturising Conditioner 500ml",
-      "category": "hair",
-      "subcategory": "بلسم",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٥٠٠ مل",
-      "unit": "عبوة",
-      "price": 2.4,
-      "stock": "in",
-      "tags": [
-        "بلسم",
-        "ترطيب"
-      ],
-      "description": "بلسم لطيف يسهّل التسريح ويقلل التشابك بعد الغسيل.",
-      "sample": true
-    },
-    {
-      "id": "h03",
-      "sku": "HAIR-MK-500",
-      "name": "ماسك بروتين للشعر - ٥٠٠ مل",
-      "nameEn": "Protein Hair Mask 500ml",
-      "category": "hair",
-      "subcategory": "ماسكات",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٥٠٠ مل",
-      "unit": "علبة",
-      "price": 4.5,
-      "stock": "in",
-      "tags": [
-        "ماسك",
-        "بروتين",
-        "علاج"
-      ],
-      "description": "ماسك أسبوعي للشعر المتضرر، يُستخدم بعد الشامبو ويُترك حسب تعليمات العبوة.",
-      "sample": true
-    },
-    {
-      "id": "h04",
-      "sku": "HAIR-SR-100",
-      "name": "سيروم تصفيف مقاوم للحرارة - ١٠٠ مل",
-      "nameEn": "Heat Protection Serum 100ml",
-      "category": "hair",
-      "subcategory": "تصفيف",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "١٠٠ مل",
-      "unit": "زجاجة",
-      "price": 3.2,
-      "stock": "in",
-      "tags": [
-        "سيروم",
-        "تصفيف",
-        "حماية حرارة"
-      ],
-      "description": "سيروم خفيف يُوزّع على الأطراف قبل استخدام المكواة أو المجفف.",
-      "sample": true
-    },
-    {
-      "id": "h05",
-      "sku": "HAIR-CL-100",
-      "name": "كريم صبغة شعر - ١٠٠ مل",
-      "nameEn": "Hair Colour Cream 100ml",
-      "category": "hair",
-      "subcategory": "صبغات",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١٠٠ مل",
-      "unit": "أنبوبة",
-      "price": 2.1,
-      "stock": "in",
-      "tags": [
-        "صبغة",
-        "لون",
-        "صالون"
-      ],
-      "description": "كريم صبغة للاستخدام المهني، يُخلط مع المطوّر بنسبة تُحدَّد حسب اللون المطلوب.",
-      "sample": true
-    },
-    {
-      "id": "h06",
-      "sku": "HAIR-BL-500",
-      "name": "مسحوق سحب لون - ٥٠٠ جم",
-      "nameEn": "Bleach Powder 500g",
-      "category": "hair",
-      "subcategory": "فرد وبروتين",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "٥٠٠ جم",
-      "unit": "علبة",
-      "price": 5.8,
-      "stock": "low",
-      "tags": [
-        "سحب لون",
-        "تفتيح",
-        "صبغات"
-      ],
-      "description": "مسحوق تفتيح يُخلط مع المطوّر، للاستخدام المهني فقط مع مراعاة تعليمات السلامة.",
-      "sample": true
-    },
-    {
-      "id": "s01",
-      "sku": "SHAV-CR-500",
-      "name": "معجون حلاقة للبشرة الحساسة - ٥٠٠ مل",
-      "nameEn": "Shaving Cream 500ml",
-      "category": "shave",
-      "subcategory": "معجون حلاقة",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٥٠٠ مل",
-      "unit": "عبوة",
-      "price": 1.8,
-      "stock": "in",
-      "tags": [
-        "حلاقة",
-        "معجون",
-        "بشرة حساسة"
-      ],
-      "description": "معجون حلاقة يقلل الاحتكاك ويهيّئ البشرة قبل الموس.",
-      "sample": true
-    },
-    {
-      "id": "s02",
-      "sku": "SHAV-AS-250",
-      "name": "بلسم ما بعد الحلاقة - ٢٥٠ مل",
-      "nameEn": "After Shave Balm 250ml",
-      "category": "shave",
-      "subcategory": "ما بعد الحلاقة",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٥٠ مل",
-      "unit": "عبوة",
-      "price": 2.2,
-      "stock": "in",
-      "tags": [
-        "ما بعد الحلاقة",
-        "تهدئة"
-      ],
-      "description": "بلسم مهدئ بعد الحلاقة، سريع الامتصاص وغير دهني.",
-      "sample": true
-    },
-    {
-      "id": "s03",
-      "sku": "SHAV-OIL-50",
-      "name": "زيت لحية - ٥٠ مل",
-      "nameEn": "Beard Oil 50ml",
-      "category": "shave",
-      "subcategory": "زيوت اللحية",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "٥٠ مل",
-      "unit": "زجاجة بقطارة",
-      "price": 2.6,
-      "stock": "in",
-      "tags": [
-        "لحية",
-        "زيت"
-      ],
-      "description": "زيت لتغذية اللحية وتنعيمها، بقطارة سهلة الاستخدام.",
-      "sample": true
-    },
-    {
-      "id": "n01",
-      "sku": "NAIL-GL-15",
-      "name": "طلاء أظافر جل - ١٥ مل",
-      "nameEn": "Gel Nail Polish 15ml",
-      "category": "nails",
-      "subcategory": "طلاء وجل",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١٥ مل",
-      "unit": "قارورة",
-      "price": 1.5,
-      "stock": "in",
-      "tags": [
-        "جل",
-        "طلاء",
-        "أظافر"
-      ],
-      "description": "طلاء جل يحتاج لمبة UV/LED للتثبيت، متوفر بألوان متعددة عند الطلب.",
-      "sample": true
-    },
-    {
-      "id": "n02",
-      "sku": "NAIL-RM-250",
-      "name": "مزيل طلاء - ٢٥٠ مل",
-      "nameEn": "Polish Remover 250ml",
-      "category": "nails",
-      "subcategory": "مزيلات",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٥٠ مل",
-      "unit": "عبوة",
-      "price": 0.9,
-      "stock": "in",
-      "tags": [
-        "مزيل",
-        "أسيتون"
-      ],
-      "description": "مزيل طلاء سريع، مناسب للاستخدام اليومي في الصالون.",
-      "sample": true
-    },
-    {
-      "id": "n03",
-      "sku": "NAIL-BR-5",
-      "name": "طقم فرش طلاء - ٥ قطع",
-      "nameEn": "Nail Brush Set (5)",
-      "category": "nails",
-      "subcategory": "أدوات",
-      "type": "tool",
-      "audience": "salon",
-      "brand": "",
-      "size": "٥ قطع",
-      "unit": "طقم",
-      "price": 3.4,
-      "stock": "in",
-      "tags": [
-        "فرش",
-        "أدوات",
-        "مانيكير"
-      ],
-      "description": "طقم فرش بأحجام مختلفة لأعمال الطلاء والتزيين.",
-      "sample": true
-    },
-    {
-      "id": "k01",
-      "sku": "SKIN-CL-200",
-      "name": "غسول وجه رغوي - ٢٠٠ مل",
-      "nameEn": "Foaming Face Cleanser 200ml",
-      "category": "skin",
-      "subcategory": "غسول",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٠٠ مل",
-      "unit": "عبوة بمضخة",
-      "price": 2.7,
-      "stock": "in",
-      "tags": [
-        "غسول",
-        "وجه",
-        "تنظيف"
-      ],
-      "description": "غسول رغوي لطيف لإزالة الشوائب والزيوت الزائدة.",
-      "sample": true
-    },
-    {
-      "id": "k02",
-      "sku": "SKIN-TN-250",
-      "name": "تونر موازن - ٢٥٠ مل",
-      "nameEn": "Balancing Toner 250ml",
-      "category": "skin",
-      "subcategory": "تونر",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٥٠ مل",
-      "unit": "عبوة",
-      "price": 2.3,
-      "stock": "in",
-      "tags": [
-        "تونر",
-        "بشرة"
-      ],
-      "description": "تونر يُستخدم بعد التنظيف لتهيئة البشرة للترطيب.",
-      "sample": true
-    },
-    {
-      "id": "k03",
-      "sku": "SKIN-MO-50",
-      "name": "كريم مرطب ليلي - ٥٠ مل",
-      "nameEn": "Night Moisturiser 50ml",
-      "category": "skin",
-      "subcategory": "مرطبات",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "٥٠ مل",
-      "unit": "برطمان",
-      "price": 4.9,
-      "stock": "in",
-      "tags": [
-        "مرطب",
-        "ليلي"
-      ],
-      "description": "كريم ليلي غني، يُوزّع بكمية صغيرة على الوجه والرقبة.",
-      "sample": true
-    },
-    {
-      "id": "k04",
-      "sku": "SKIN-SP-50",
-      "name": "واقي شمس SPF 50 - ٥٠ مل",
-      "nameEn": "Sunscreen SPF 50 - 50ml",
-      "category": "skin",
-      "subcategory": "واقي شمس",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "٥٠ مل",
-      "unit": "أنبوبة",
-      "price": 5.5,
-      "stock": "in",
-      "tags": [
-        "واقي شمس",
-        "SPF 50"
-      ],
-      "description": "واقي شمس للاستخدام اليومي، يُعاد وضعه حسب مدة التعرّض للشمس.",
-      "sample": true
-    },
-    {
-      "id": "k05",
-      "sku": "SKIN-MC-250",
-      "name": "ماسك طين - ٢٥٠ جم",
-      "nameEn": "Clay Mask 250g",
-      "category": "skin",
-      "subcategory": "ماسكات وتقشير",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٥٠ جم",
-      "unit": "علبة",
-      "price": 3.1,
-      "stock": "in",
-      "tags": [
-        "ماسك",
-        "طين",
-        "تنظيف عميق"
-      ],
-      "description": "ماسك طين للجلسات، يُستخدم مرة أو مرتين أسبوعيًا حسب نوع البشرة.",
-      "sample": true
-    },
-    {
-      "id": "k06",
-      "sku": "SKIN-PL-100",
-      "name": "مقشر إنزيمي - ١٠٠ مل",
-      "nameEn": "Enzyme Peel 100ml",
-      "category": "skin",
-      "subcategory": "ماسكات وتقشير",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١٠٠ مل",
-      "unit": "عبوة",
-      "price": 4.2,
-      "stock": "low",
-      "tags": [
-        "مقشر",
-        "تقشير",
-        "جلسات"
-      ],
-      "description": "مقشر إنزيمي لجلسات الوجه، يحتاج تدريبًا على مدة الترك والتخفيف.",
-      "sample": true
-    },
-    {
-      "id": "w01",
-      "sku": "WAX-BE-1000",
-      "name": "شمع إزالة شعر (حبيبات) - ١ كجم",
-      "nameEn": "Hard Wax Beads 1kg",
-      "category": "wax",
-      "subcategory": "شمع حبيبات",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١ كجم",
-      "unit": "كيس",
-      "price": 3.9,
-      "stock": "in",
-      "tags": [
-        "شمع",
-        "حبيبات",
-        "إزالة شعر"
-      ],
-      "description": "حبيبات شمع تُذاب في سخّان الشمع، تُستخدم مع شرائح أو بالطريقة الصلبة.",
-      "sample": true
-    },
-    {
-      "id": "w02",
-      "sku": "WAX-ST-20",
-      "name": "شرائح شمع جاهزة - ٢٠ شريحة",
-      "nameEn": "Wax Strips (20)",
-      "category": "wax",
-      "subcategory": "شرائح",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "٢٠ شريحة",
-      "unit": "علبة",
-      "price": 1.2,
-      "stock": "in",
-      "tags": [
-        "شرائح",
-        "شمع"
-      ],
-      "description": "شرائح جاهزة للاستخدام مرة واحدة، مناسبة للاستخدام المنزلي أيضًا.",
-      "sample": true
-    },
-    {
-      "id": "l01",
-      "sku": "LASH-TH-300",
-      "name": "خيط إزالة شعر - ٣٠٠ م",
-      "nameEn": "Threading Cotton 300m",
-      "category": "lashes",
-      "subcategory": "خيط",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "٣٠٠ م",
-      "unit": "بكرة",
-      "price": 1.4,
-      "stock": "in",
-      "tags": [
-        "خيط",
-        "حواجب",
-        "كون"
-      ],
-      "description": "بكرة خيط قطني للتشكيل والحواجب، تُستهلك بسرعة في الصالون.",
-      "sample": true
-    },
-    {
-      "id": "l02",
-      "sku": "LASH-EX-1",
-      "name": "رموش صناعية طبيعية - زوج",
-      "nameEn": "Natural False Lashes (pair)",
-      "category": "lashes",
-      "subcategory": "رموش صناعية",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "زوج واحد",
-      "unit": "علبة",
-      "price": 1.1,
-      "stock": "in",
-      "tags": [
-        "رموش",
-        "صناعية"
-      ],
-      "description": "رموش صناعية خفيفة بمظهر طبيعي، قابلة لإعادة الاستخدام مع العناية.",
-      "sample": true
-    },
-    {
-      "id": "p01",
-      "sku": "SPA-OIL-1000",
-      "name": "زيت مساج - ١ لتر",
-      "nameEn": "Massage Oil 1L",
-      "category": "spa",
-      "subcategory": "زيوت مساج",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١ لتر",
-      "unit": "عبوة بمضخة",
-      "price": 6.5,
-      "stock": "in",
-      "tags": [
-        "مساج",
-        "زيت",
-        "سبا"
-      ],
-      "description": "زيت مساج بقوام خفيف، مناسب لجلسات الجسم الطويلة.",
-      "sample": true
-    },
-    {
-      "id": "p02",
-      "sku": "SPA-SLT-1000",
-      "name": "ملح استحمام - ١ كجم",
-      "nameEn": "Bath Salt 1kg",
-      "category": "spa",
-      "subcategory": "أملاح",
-      "type": "consumable",
-      "audience": "both",
-      "brand": "",
-      "size": "١ كجم",
-      "unit": "كيس",
-      "price": 2.0,
-      "stock": "in",
-      "tags": [
-        "ملح",
-        "استحمام",
-        "سبا"
-      ],
-      "description": "ملح استحمام معطّر لجلسات الاسترخاء.",
-      "sample": true
-    },
-    {
-      "id": "t01",
-      "sku": "TOOL-DRY-2200",
-      "name": "مجفف شعر احترافي - ٢٢٠٠ واط",
-      "nameEn": "Professional Hair Dryer 2200W",
-      "category": "tools",
-      "subcategory": "مجففات",
-      "type": "tool",
-      "audience": "salon",
-      "brand": "",
-      "size": "٢٢٠٠ واط",
-      "unit": "قطعة",
-      "price": 24.5,
-      "stock": "in",
-      "tags": [
-        "مجفف",
-        "جهاز",
-        "صالون"
-      ],
-      "description": "مجفف بمحرك احترافي للاستخدام المتواصل، مع فوهتين.",
-      "sample": true
-    },
-    {
-      "id": "t02",
-      "sku": "TOOL-IRON",
-      "name": "مكواة شعر سيراميك",
-      "nameEn": "Ceramic Hair Straightener",
-      "category": "tools",
-      "subcategory": "مكاوي",
-      "type": "tool",
-      "audience": "salon",
-      "brand": "",
-      "size": "لوح ٢٥ مم",
-      "unit": "قطعة",
-      "price": 15.9,
-      "stock": "in",
-      "tags": [
-        "مكواة",
-        "فرد",
-        "جهاز"
-      ],
-      "description": "مكواة بألواح سيراميك وتحكم في الحرارة، مناسبة للاستخدام اليومي في الصالون.",
-      "sample": true
-    },
-    {
-      "id": "t03",
-      "sku": "TOOL-SCISSOR",
-      "name": "مقص حلاقة احترافي - ٦ بوصة",
-      "nameEn": "Professional Hair Scissors 6\"",
-      "category": "tools",
-      "subcategory": "مقصات",
-      "type": "tool",
-      "audience": "salon",
-      "brand": "",
-      "size": "٦ بوصة",
-      "unit": "قطعة",
-      "price": 12.0,
-      "stock": "low",
-      "tags": [
-        "مقص",
-        "حلاقة",
-        "أدوات"
-      ],
-      "description": "مقص ستانلس بمسمار ضبط، يُشحن في علبة واقية.",
-      "sample": true
-    },
-    {
-      "id": "t04",
-      "sku": "TOOL-COMB-10",
-      "name": "طقم أمشاط - ١٠ قطع",
-      "nameEn": "Comb Set (10 pcs)",
-      "category": "tools",
-      "subcategory": "فرش وأمشاط",
-      "type": "tool",
-      "audience": "both",
-      "brand": "",
-      "size": "١٠ قطع",
-      "unit": "طقم",
-      "price": 2.8,
-      "stock": "in",
-      "tags": [
-        "أمشاط",
-        "طقم"
-      ],
-      "description": "أمشاط بأحجام مختلفة للتصفيف والتقسيم.",
-      "sample": true
-    },
-    {
-      "id": "y01",
-      "sku": "HYG-TWL-12",
-      "name": "مناشف قطنية - حزمة ١٢",
-      "nameEn": "Cotton Towels (12)",
-      "category": "hygiene",
-      "subcategory": "مناشف",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١٢ قطعة",
-      "unit": "حزمة",
-      "price": 7.5,
-      "stock": "in",
-      "tags": [
-        "مناشف",
-        "قطن",
-        "صالون"
-      ],
-      "description": "مناشف قطنية قابلة للغسل وإعادة الاستخدام، مقاس صالون.",
-      "sample": true
-    },
-    {
-      "id": "y02",
-      "sku": "HYG-GLV-100",
-      "name": "قفازات لاتكس - علبة ١٠٠",
-      "nameEn": "Latex Gloves (100)",
-      "category": "hygiene",
-      "subcategory": "قفازات",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١٠٠ قطعة",
-      "unit": "علبة",
-      "price": 2.2,
-      "stock": "in",
-      "tags": [
-        "قفازات",
-        "نظافة",
-        "استهلاكي"
-      ],
-      "description": "قفازات للاستخدام مرة واحدة في الصبغات والتنظيف.",
-      "sample": true
-    },
-    {
-      "id": "y03",
-      "sku": "HYG-SAN-1000",
-      "name": "معقم أدوات - ١ لتر",
-      "nameEn": "Tool Sanitiser 1L",
-      "category": "hygiene",
-      "subcategory": "معقمات",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "١ لتر",
-      "unit": "عبوة",
-      "price": 3.6,
-      "stock": "in",
-      "tags": [
-        "معقم",
-        "أدوات",
-        "نظافة"
-      ],
-      "description": "معقم لتنظيف الأدوات بين العملاء، يُستخدم حسب التعليمات المدوّنة على العبوة.",
-      "sample": true
-    },
-    {
-      "id": "y04",
-      "sku": "HYG-CAP-50",
-      "name": "أغطية كراسي - ٥٠ قطعة",
-      "nameEn": "Chair Covers (50)",
-      "category": "hygiene",
-      "subcategory": "أغطية",
-      "type": "consumable",
-      "audience": "salon",
-      "brand": "",
-      "size": "٥٠ قطعة",
-      "unit": "علبة",
-      "price": 4.0,
-      "stock": "in",
-      "tags": [
-        "أغطية",
-        "كراسي",
-        "نظافة"
-      ],
-      "description": "أغطية كراسي للاستخدام مرة واحدة، تسهّل التنظيف بين العملاء.",
-      "sample": true
-    },
-    {
-      "id": "r01",
-      "sku": "RET-PRF-12",
-      "name": "عطر زيتي - ١٢ مل",
-      "nameEn": "Perfume Oil 12ml",
-      "category": "retail",
-      "subcategory": "عطور",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "١٢ مل",
-      "unit": "قارورة",
-      "price": 3.8,
-      "stock": "in",
-      "tags": [
-        "عطر",
-        "هدية"
-      ],
-      "description": "عطر زيتي بحجم صغير، مناسب للعرض على العميل عند الكاشير.",
-      "sample": true
-    },
-    {
-      "id": "r02",
-      "sku": "RET-HND-75",
-      "name": "كريم يدين - ٧٥ مل",
-      "nameEn": "Hand Cream 75ml",
-      "category": "retail",
-      "subcategory": "عناية منزلية",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "٧٥ مل",
-      "unit": "أنبوبة",
-      "price": 1.6,
-      "stock": "in",
-      "tags": [
-        "كريم يدين",
-        "عناية"
-      ],
-      "description": "كريم يدين سريع الامتصاص، يُباع بالقطعة للعميل.",
-      "sample": true
-    },
-    {
-      "id": "r03",
-      "sku": "RET-GIFT-1",
-      "name": "طقم هدية عناية",
-      "nameEn": "Care Gift Set",
-      "category": "retail",
-      "subcategory": "هدايا",
-      "type": "retail",
-      "audience": "individual",
-      "brand": "",
-      "size": "٣ قطع",
-      "unit": "علبة هدية",
-      "price": 8.9,
-      "stock": "in",
-      "tags": [
-        "هدية",
-        "طقم"
-      ],
-      "description": "علبة هدية تضم ثلاثة منتجات عناية صغيرة.",
-      "sample": true
-    }
+ "meta": {
+  "version": "2.0",
+  "updated": "2026-12-14",
+  "currency": "OMR",
+  "pricesArePlaceholders": false,
+  "note": "الأسعار حقيقية ومقروءة من متاجر عمانية تبيع بالريال العماني. لكل منتج priceSource فيه اسم المتجر ورابط صفحة المنتج وتاريخ القراءة. لا سعر في هذا الملف مُقدَّر أو محوَّل من عملة أخرى.",
+  "sources": [
+   "beautybn.com",
+   "fatayat.store",
+   "omanwholesalestore.com",
+   "samabeautyproducts.com",
+   "souqrima.com"
   ]
+ },
+ "categories": [
+  {
+   "id": "hair",
+   "name": "العناية بالشعر",
+   "icon": "hair",
+   "note": "شامبو وبلسم وماسكات وتصفيف وصبغات وفرد، أكثر ما يستهلكه الصالون شهريًا.",
+   "subcategories": [
+    "شامبو",
+    "بلسم",
+    "ماسكات",
+    "تصفيف",
+    "صبغات",
+    "فرد وبروتين"
+   ]
+  },
+  {
+   "id": "shave",
+   "name": "الحلاقة واللحية",
+   "icon": "shave",
+   "note": "مستلزمات الحلاقة الرجالية والعناية باللحية.",
+   "subcategories": [
+    "معجون حلاقة",
+    "ما بعد الحلاقة",
+    "زيوت اللحية"
+   ]
+  },
+  {
+   "id": "nails",
+   "name": "الأظافر",
+   "icon": "nails",
+   "note": "طلاء وجل وأدوات ومزيلات لركن المانيكير.",
+   "subcategories": [
+    "طلاء وجل",
+    "مزيلات",
+    "أدوات"
+   ]
+  },
+  {
+   "id": "skin",
+   "name": "العناية بالبشرة",
+   "icon": "skin",
+   "note": "غسول وتونر ومرطبات وواقي شمس وماسكات الوجه.",
+   "subcategories": [
+    "غسول",
+    "تونر",
+    "مرطبات",
+    "واقي شمس",
+    "ماسكات وتقشير"
+   ]
+  },
+  {
+   "id": "wax",
+   "name": "الشمع وإزالة الشعر",
+   "icon": "wax",
+   "note": "شمع حبيبات وشرائح وزيوت ما بعد الإزالة.",
+   "subcategories": [
+    "شمع حبيبات",
+    "شرائح",
+    "ما بعد الإزالة"
+   ]
+  },
+  {
+   "id": "lashes",
+   "name": "الرموش والحواجب",
+   "icon": "lashes",
+   "note": "خيط وصبغات ورموش صناعية ومواد لاصقة.",
+   "subcategories": [
+    "خيط",
+    "صبغات",
+    "رموش صناعية"
+   ]
+  },
+  {
+   "id": "spa",
+   "name": "المساج والسبا",
+   "icon": "spa",
+   "note": "زيوت مساج وأملاح ومستحضرات جلسات السبا.",
+   "subcategories": [
+    "زيوت مساج",
+    "أملاح",
+    "مستحضرات سبا"
+   ]
+  },
+  {
+   "id": "tools",
+   "name": "الأدوات والأجهزة",
+   "icon": "tools",
+   "note": "مجففات ومكاوي ومقصات وفرش وأمشاط، استثمار طويل الأمد للصالون.",
+   "subcategories": [
+    "مجففات",
+    "مكاوي",
+    "مقصات",
+    "فرش وأمشاط"
+   ]
+  },
+  {
+   "id": "hygiene",
+   "name": "المستهلكات والنظافة",
+   "icon": "hygiene",
+   "note": "مناشف وقفازات ومعقمات وأغطية، تُستهلك يوميًا ولا يجوز نفادها.",
+   "subcategories": [
+    "مناشف",
+    "قفازات",
+    "معقمات",
+    "أغطية"
+   ]
+  },
+  {
+   "id": "retail",
+   "name": "منتجات للبيع للعميل",
+   "icon": "retail",
+   "note": "منتجات تُعرض على العميل في الصالون وتُباع بالقطعة.",
+   "subcategories": [
+    "عطور",
+    "عناية منزلية",
+    "هدايا"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "sk001",
+   "sku": "THE-001",
+   "name": "The Ordinary Niacinamide 10% + Zinc 1% 30 ml",
+   "nameEn": "The Ordinary Niacinamide 10% + Zinc 1% 30 ml",
+   "category": "skin",
+   "subcategory": "سيروم وأمبولات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 3.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/the-ordinary-niacinamide-10-zinc-1-30-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwce8a7cdf/Images/products/The%20Ordinary/rdn-niacinamide-10pct-zinc-1pct-30ml.png",
+    "page": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk001.jpg"
+  },
+  {
+   "id": "sk002",
+   "sku": "THE-002",
+   "name": "The Ordinary Caffeine Solution 5% + EGCG Eye Serum 30ml",
+   "nameEn": "The Ordinary Caffeine Solution 5% + EGCG Eye Serum 30ml",
+   "category": "skin",
+   "subcategory": "سيروم وجه",
+   "type": "retail",
+   "audience": "both",
+   "brand": "",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 4.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Facial Serum",
+    "العناية بالبشرة"
+   ],
+   "description": "سيروم وجه.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/the-ordinary-caffeine-solution-5-egcg-eye-serum-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk003",
+   "sku": "THE-003",
+   "name": "The Ordinary AHA 30% + BHA 2% Peeling Solution 30ml",
+   "nameEn": "The Ordinary AHA 30% + BHA 2% Peeling Solution 30ml",
+   "category": "skin",
+   "subcategory": "سيروم وجه",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 4.1,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Facial Serum",
+    "العناية بالبشرة"
+   ],
+   "description": "سيروم وجه.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/the-ordinary-aha-30-bha-2-peeling-solution-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk004",
+   "sku": "THE-004",
+   "name": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) 30ml",
+   "nameEn": "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) 30ml",
+   "category": "skin",
+   "subcategory": "سيروم وجه",
+   "type": "retail",
+   "audience": "both",
+   "brand": "",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 4.1,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Facial Serum",
+    "العناية بالبشرة"
+   ],
+   "description": "سيروم وجه.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/the-ordinary-hyaluronic-acid-2-b5-with-ceramides-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk005",
+   "sku": "THE-005",
+   "name": "The Ordinary Retinol 0.5% in Squalane 30 ml",
+   "nameEn": "The Ordinary Retinol 0.5% in Squalane 30 ml",
+   "category": "skin",
+   "subcategory": "سيروم وأمبولات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 5.17,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/the-ordinary-retinol-0-5-serum-30-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk006",
+   "sku": "THE-006",
+   "name": "The Ordinary Glycolic Acid 7% Exfoliating Toner 100 ml",
+   "nameEn": "The Ordinary Glycolic Acid 7% Exfoliating Toner 100 ml",
+   "category": "skin",
+   "subcategory": "تونر وقطع قطن",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 5.33,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Toners & Pads",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، تونر وقطع قطن.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/the-ordinary-glycolic-acid-7-exfoliating-toner-100-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
+    "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk006.jpg"
+  },
+  {
+   "id": "to007",
+   "sku": "THE-007",
+   "name": "سيروم حمض الهيالورونيك 2% مع فيتامين B5 من ذا أورديناري – 30 مل",
+   "nameEn": "سيروم حمض الهيالورونيك 2% مع فيتامين B5 من ذا أورديناري – 30 مل",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "قطعة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيرم",
+    "الأدوات والأجهزة",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-hyaluronic-acid-2-b5-serum-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw67286abd/Images/products/The%20Ordinary/ord-hyaluronic-acid-2pct-B5-30ml-Clr-Acu.png",
+    "page": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/to007.jpg"
+  },
+  {
+   "id": "to008",
+   "sku": "THE-008",
+   "name": "سيروم نياسيناميد 10% وزنك 1% من ذا أورديناري لتنقية البشرة – 30 مل",
+   "nameEn": "سيروم نياسيناميد 10% وزنك 1% من ذا أورديناري لتنقية البشرة – 30 مل",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "قطعة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيرم",
+    "الأدوات والأجهزة",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-niacinamide-10-zinc-1-serum-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwce8a7cdf/Images/products/The%20Ordinary/rdn-niacinamide-10pct-zinc-1pct-30ml.png",
+    "page": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/to008.jpg"
+  },
+  {
+   "id": "to009",
+   "sku": "THE-009",
+   "name": "مقشر أحماض الفواكه AHA 30% وBHA 2% من ذا أورديناري – 30 مل",
+   "nameEn": "مقشر أحماض الفواكه AHA 30% وBHA 2% من ذا أورديناري – 30 مل",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "قطعة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيرم",
+    "الأدوات والأجهزة",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-aha-30-bha-2-peeling-solution-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwdf7a6213/Images/products/The%20Ordinary/rdn-aha-30pct-bha-2pct-peeling-solution-30ml.png",
+    "page": "https://theordinary.com/en-us/aha-30-bha-2-peeling-solution-exfoliator-100400.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/to009.jpg"
+  },
+  {
+   "id": "sk010",
+   "sku": "THE-010",
+   "name": "سيروم ألفا أربوتين 2% مع حمض الهيالورونيك من ذا أورديناري – 30 مل",
+   "nameEn": "سيروم ألفا أربوتين 2% مع حمض الهيالورونيك من ذا أورديناري – 30 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "تونر & سيرم",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-alpha-arbutin-2-ha-serum-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk011",
+   "sku": "THE-011",
+   "name": "سيروم الكافيين 5% مع EGCG لمحيط العين من ذا أورديناري – 30 مل",
+   "nameEn": "سيروم الكافيين 5% مع EGCG لمحيط العين من ذا أورديناري – 30 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيرم",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-caffeine-solution-5-egcg-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw3c5e95f9/Images/products/The%20Ordinary/2020-08-17-ORD-Product-Caff-Sol-5pct-ECCG-Eye-Serum-updated.png",
+    "page": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk011.jpg"
+  },
+  {
+   "id": "sk012",
+   "sku": "THE-012",
+   "name": "The Ordinary Hyaluronic Acid 2% + B5 30 ml",
+   "nameEn": "The Ordinary Hyaluronic Acid 2% + B5 30 ml",
+   "category": "skin",
+   "subcategory": "سيروم وأمبولات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 5.63,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/hyaluronic-acid-2-b5-serum-30ml-the-ordinary",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw67286abd/Images/products/The%20Ordinary/ord-hyaluronic-acid-2pct-B5-30ml-Clr-Acu.png",
+    "page": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk012.jpg"
+  },
+  {
+   "id": "sk013",
+   "sku": "THE-013",
+   "name": "منظف السكوالين اللطيف للوجه ومزيل المكياج من ذا أورديناري – 150 مل",
+   "nameEn": "منظف السكوالين اللطيف للوجه ومزيل المكياج من ذا أورديناري – 150 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "150 مل",
+   "unit": "عبوة",
+   "price": 5.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "منظف وجه",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-squalane-cleanser-150ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwc2d7f1a8/Images/products/The%20Ordinary/rdn-squalane-cleanser-50ml.png",
+    "page": "https://theordinary.com/en-us/squalane-face-cleanser-100446.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk013.jpg"
+  },
+  {
+   "id": "sk014",
+   "sku": "THE-014",
+   "name": "سيروم فيتامين C بتركيز 30% في قاعدة السيليكون من ذا أورديناري – 30 مل",
+   "nameEn": "سيروم فيتامين C بتركيز 30% في قاعدة السيليكون من ذا أورديناري – 30 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيروم",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-vitamin-c-suspension-30-in-silicone-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to015",
+   "sku": "THE-015",
+   "name": "تونر ذا أورديناري جليكوليك أسيد 7% – 240 مل | تقشير يومي وملمس أنعم",
+   "nameEn": "تونر ذا أورديناري جليكوليك أسيد 7% – 240 مل | تقشير يومي وملمس أنعم",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "240 مل",
+   "unit": "قطعة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأدوات والأجهزة",
+    "تونر",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-glycolic-acid-7-toning-solution-240ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
+    "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/to015.jpg"
+  },
+  {
+   "id": "sk016",
+   "sku": "THE-016",
+   "name": "تونر حمض الجليكوليك 7% من ذا أوردينري - 100 مل",
+   "nameEn": "تونر حمض الجليكوليك 7% من ذا أوردينري - 100 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 6.7,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "تونر",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/the-ordinary-glycolic-acid-7-toning-solution-100ml-3648",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
+    "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk016.jpg"
+  },
+  {
+   "id": "sk017",
+   "sku": "THE-017",
+   "name": "The Ordinary Glycolic Acid 7% Exfoliating Toner 240 ml",
+   "nameEn": "The Ordinary Glycolic Acid 7% Exfoliating Toner 240 ml",
+   "category": "skin",
+   "subcategory": "تونر وقطع قطن",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "240 مل",
+   "unit": "عبوة",
+   "price": 6.7,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Toners & Pads",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، تونر وقطع قطن.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/glycolic-acid-7-exfoliating-toner-240-ml-the-ordinary",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
+    "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk017.jpg"
+  },
+  {
+   "id": "to018",
+   "sku": "THE-018",
+   "name": "واقي شمس معدني SPF 30 بمضادات الأكسدة من ذا أورديناري – 50 مل",
+   "nameEn": "واقي شمس معدني SPF 30 بمضادات الأكسدة من ذا أورديناري – 50 مل",
+   "category": "tools",
+   "subcategory": "العناية بالبشرة",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "50 مل",
+   "unit": "قطعة",
+   "price": 6.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Skin Care",
+    "الأدوات والأجهزة",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-mineral-uv-filters-spf-30-sunscreen-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk019",
+   "sku": "THE-019",
+   "name": "سيروم مهدئ وداعم لحاجز البشرة من ذا أورديناري – 30 مل",
+   "nameEn": "سيروم مهدئ وداعم لحاجز البشرة من ذا أورديناري – 30 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 7.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيروم عناية بالبشرة",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-soothing-barrier-support-serum-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to020",
+   "sku": "THE-020",
+   "name": "ماسك حمض الساليسيليك 2% بالفحم والطين لتنقية البشرة من ذا أورديناري – 50 مل",
+   "nameEn": "ماسك حمض الساليسيليك 2% بالفحم والطين لتنقية البشرة من ذا أورديناري – 50 مل",
+   "category": "tools",
+   "subcategory": "العناية بالبشرة",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "50 مل",
+   "unit": "قطعة",
+   "price": 7.3,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Skin Care",
+    "الأدوات والأجهزة",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-salicylic-acid-2-purifying-face-mask-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la021",
+   "sku": "THE-021",
+   "name": "The Ordinary Multi-Peptide Lash and Brow Serum 5 ml",
+   "nameEn": "The Ordinary Multi-Peptide Lash and Brow Serum 5 ml",
+   "category": "lashes",
+   "subcategory": "سيروم وأمبولات",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "The Ordinary",
+   "size": "5 مل",
+   "unit": "عبوة",
+   "price": 8.37,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "الرموش والحواجب",
+    "The Ordinary"
+   ],
+   "description": "من The Ordinary، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/the-ordinary-multi-peptide-lash-and-brow-serum-5-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw0fd80738/Images/products/The%20Ordinary/rdn-multi-peptide-lash-and-brow-serum-eu-5ml.png",
+    "page": "https://theordinary.com/en-us/multi-peptide-lash-brow-serum-100111.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/la021.jpg"
+  },
+  {
+   "id": "sk022",
+   "sku": "THE-022",
+   "name": "مرطب عوامل الترطيب الطبيعية مع حمض الهيالورونيك من ذا أورديناري – 100 مل",
+   "nameEn": "مرطب عوامل الترطيب الطبيعية مع حمض الهيالورونيك من ذا أورديناري – 100 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 8.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "مرطب",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-natural-moisturizing-factors-ha-100ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha023",
+   "sku": "THE-023",
+   "name": "The Ordinary Multi-Peptide Serum for Hair Density 60ml",
+   "nameEn": "The Ordinary Multi-Peptide Serum for Hair Density 60ml",
+   "category": "hair",
+   "subcategory": "سيروم شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "",
+   "size": "60 مل",
+   "unit": "عبوة",
+   "price": 9.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Hair Serum",
+    "العناية بالشعر"
+   ],
+   "description": "سيروم شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/the-ordinary-multi-peptide-serum-for-hair-density-60ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha024",
+   "sku": "THE-024",
+   "name": "سيروم متعدد الببتيدات لكثافة الشعر من ذا أورديناري – 60 مل",
+   "nameEn": "سيروم متعدد الببتيدات لكثافة الشعر من ذا أورديناري – 60 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "60 مل",
+   "unit": "عبوة",
+   "price": 9.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "the ordinary",
+    "The Ordinary",
+    "العناية بالشعر"
+   ],
+   "description": "من The Ordinary، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/the-ordinary-multi-peptide-serum-for-hair-density-60ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk025",
+   "sku": "THE-025",
+   "name": "سيروم العين متعدد الببتيدات من ذا أوردينري - 15 مل",
+   "nameEn": "سيروم العين متعدد الببتيدات من ذا أوردينري - 15 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "The Ordinary",
+   "size": "15 مل",
+   "unit": "عبوة",
+   "price": 15.3,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "العناية بالعين",
+    "The Ordinary",
+    "العناية بالبشرة"
+   ],
+   "description": "من The Ordinary، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/the-ordinary-multi-peptide-eye-serum-15ml-3697",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": {
+    "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw9d7fd4b6/Images/products/The%20Ordinary/FY25-D41247-ORD-Web-PDP-Mlt-Pptd-Eye-1x1-EN-1.jpg",
+    "page": "https://theordinary.com/en-us/multi-peptide-eye-serum-100620.html",
+    "readOn": "2026-12-14"
+   },
+   "sample": false,
+   "image": "images/sk025.jpg"
+  },
+  {
+   "id": "sk026",
+   "sku": "CERAVE-026",
+   "name": "CeraVe Hydrating Cleanser 87 ml",
+   "nameEn": "CeraVe Hydrating Cleanser 87 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "87 مل",
+   "unit": "عبوة",
+   "price": 3.39,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-hydrating-cleanser-87-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk027",
+   "sku": "CERAVE-027",
+   "name": "CeraVe Moisturising Cream 56 ml",
+   "nameEn": "CeraVe Moisturising Cream 56 ml",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "56 مل",
+   "unit": "عبوة",
+   "price": 3.52,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-moisturising-cream-56-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk028",
+   "sku": "CERAVE-028",
+   "name": "CeraVe Skin Renewing Night Cream 48 g",
+   "nameEn": "CeraVe Skin Renewing Night Cream 48 g",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "48 جم",
+   "unit": "عبوة",
+   "price": 4.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-skin-renewing-night-cream-48-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk029",
+   "sku": "CERAVE-029",
+   "name": "CeraVe SA Renewing Cleanser 237 ml",
+   "nameEn": "CeraVe SA Renewing Cleanser 237 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 4.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-sa-renewing-cleanser-237-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk030",
+   "sku": "CERAVE-030",
+   "name": "CeraVe Foaming Facial Cleanser 237 ml",
+   "nameEn": "CeraVe Foaming Facial Cleanser 237 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 4.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-foaming-facial-cleanser-237-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk031",
+   "sku": "CERAVE-031",
+   "name": "CeraVe Daily Moisturising Lotion 237 ml",
+   "nameEn": "CeraVe Daily Moisturising Lotion 237 ml",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 4.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-daily-moisturising-lotion-237-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk032",
+   "sku": "CERAVE-032",
+   "name": "CeraVe SA Smoothing Cleanser 236 ml",
+   "nameEn": "CeraVe SA Smoothing Cleanser 236 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 4.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/sa-smoothing-cleanser-236ml-cerave",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk033",
+   "sku": "CERAVE-033",
+   "name": "كريم سيرافي المرطب بالسيراميدات – 177 مل | الحجم المتوسط للبشرة الجافة",
+   "nameEn": "كريم سيرافي المرطب بالسيراميدات – 177 مل | الحجم المتوسط للبشرة الجافة",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "177 مل",
+   "unit": "عبوة",
+   "price": 5.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "كريم مرطب",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-moisturizing-cream-177ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk034",
+   "sku": "CERAVE-034",
+   "name": "CeraVe Hydrating Cleanser For Normal To Dry Skin 236 ml",
+   "nameEn": "CeraVe Hydrating Cleanser For Normal To Dry Skin 236 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 5.03,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/hydrating-cleanser-for-normal-to-dry-skin-236ml-cerave",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk035",
+   "sku": "CERAVE-035",
+   "name": "CeraVe Blemish Control Cleanser 236 ml",
+   "nameEn": "CeraVe Blemish Control Cleanser 236 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 5.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-blemish-control-cleanser-236-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk036",
+   "sku": "CERAVE-036",
+   "name": "CeraVe PM Facial Moisturizing Lotion 89ml",
+   "nameEn": "CeraVe PM Facial Moisturizing Lotion 89ml",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "89 مل",
+   "unit": "عبوة",
+   "price": 5.2,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturiser",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/cerave-pm-facial-moisturizing-lotion-89ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha037",
+   "sku": "CERAVE-037",
+   "name": "CeraVe Baby Moisturising Lotion 237 ml",
+   "nameEn": "CeraVe Baby Moisturising Lotion 237 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر والجسم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 5.28,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Hair & Body",
+    "العناية بالشعر"
+   ],
+   "description": "من CeraVe، العناية بالشعر والجسم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-baby-moisturising-lotion-237-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha038",
+   "sku": "CERAVE-038",
+   "name": "CeraVe Baby Wash & Shampoo 237 ml",
+   "nameEn": "CeraVe Baby Wash & Shampoo 237 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر والجسم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Hair & Body",
+    "العناية بالشعر"
+   ],
+   "description": "من CeraVe، العناية بالشعر والجسم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-baby-wash-shampoo-237-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk039",
+   "sku": "CERAVE-039",
+   "name": "CeraVe Foaming Cleanser For Normal To Oily Skin 236 ml",
+   "nameEn": "CeraVe Foaming Cleanser For Normal To Oily Skin 236 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/foaming-cleanser-for-normal-to-oily-skin-236ml-cerave",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk040",
+   "sku": "CERAVE-040",
+   "name": "CeraVe Eye Repair Cream 14.2 g",
+   "nameEn": "CeraVe Eye Repair Cream 14.2 g",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "14.2 جم",
+   "unit": "عبوة",
+   "price": 5.65,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-eye-repair-cream-14-2-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk041",
+   "sku": "CERAVE-041",
+   "name": "CeraVe Hydrating Facial Cleanser 236ml – Gentle Non-Foaming Face Wash",
+   "nameEn": "CeraVe Hydrating Facial Cleanser 236ml – Gentle Non-Foaming Face Wash",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 5.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleanser",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/cerave-hydrating-facial-cleanser-236ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk042",
+   "sku": "CERAVE-042",
+   "name": "CeraVe Hydrating Foaming Oil Cleanser 237ml",
+   "nameEn": "CeraVe Hydrating Foaming Oil Cleanser 237ml",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleanser",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/cerave-hydrating-foaming-oil-cleanser-237ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk043",
+   "sku": "CERAVE-043",
+   "name": "جل سيرافي للتحكم في الحبوب AHA وBHA – 40 مل | علاج موضعي للبثور",
+   "nameEn": "جل سيرافي للتحكم في الحبوب AHA وBHA – 40 مل | علاج موضعي للبثور",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "40 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "علاج الحبوب",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-blemish-control-gel-aha-bha-40ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk044",
+   "sku": "CERAVE-044",
+   "name": "كريم سيرافي SA لتجديد القدمين – 88 مل | تقشير وترطيب الكعب المتشقق",
+   "nameEn": "كريم سيرافي SA لتجديد القدمين – 88 مل | تقشير وترطيب الكعب المتشقق",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "88 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-sa-renewing-foot-cream-88ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk045",
+   "sku": "CERAVE-045",
+   "name": "CeraVe SA Smoothing Cleanser 473 ml",
+   "nameEn": "CeraVe SA Smoothing Cleanser 473 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 6.03,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-sa-smoothing-cleanser-473-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk046",
+   "sku": "CERAVE-046",
+   "name": "CeraVe Moisturizing Lotion For Dry Skin 473 ml",
+   "nameEn": "CeraVe Moisturizing Lotion For Dry Skin 473 ml",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 6.03,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-moisturizing-lotion-for-dry-skin-473-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk047",
+   "sku": "CERAVE-047",
+   "name": "CeraVe Hydrating Cleanser For Normal To Dry Skin 473 ml",
+   "nameEn": "CeraVe Hydrating Cleanser For Normal To Dry Skin 473 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 6.03,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-hydrating-cleanser-for-normal-to-dry-skin-473-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk048",
+   "sku": "CERAVE-048",
+   "name": "كريم SA المنعم للبشرة من سيرافي - 100 مل",
+   "nameEn": "كريم SA المنعم للبشرة من سيرافي - 100 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 6.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "لوشن الجسم",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/cerave-sa-smoothing-cream-100ml-4209",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk049",
+   "sku": "CERAVE-049",
+   "name": "CeraVe Foaming Facial Cleanser 473 ml",
+   "nameEn": "CeraVe Foaming Facial Cleanser 473 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 6.16,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-foaming-facial-cleanser-473-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk050",
+   "sku": "CERAVE-050",
+   "name": "CeraVe SA Renewing Cleanser 473 ml",
+   "nameEn": "CeraVe SA Renewing Cleanser 473 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 6.28,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-sa-renewing-cleanser-473-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha051",
+   "sku": "CERAVE-051",
+   "name": "غسول وشامبو سيرافي للأطفال – 237 مل | لطيف لا يسبب الدموع",
+   "nameEn": "غسول وشامبو سيرافي للأطفال – 237 مل | لطيف لا يسبب الدموع",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "237 مل",
+   "unit": "عبوة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "غسول وشامبو للأطفال",
+    "العناية بالشعر"
+   ],
+   "description": "من CeraVe، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-baby-wash-and-shampoo-237ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk052",
+   "sku": "CERAVE-052",
+   "name": "لوشن سيرافي المرطب – 236 مل | الحجم المتوسط للبشرة الجافة",
+   "nameEn": "لوشن سيرافي المرطب – 236 مل | الحجم المتوسط للبشرة الجافة",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-moisturizing-lotion-236ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk053",
+   "sku": "CERAVE-053",
+   "name": "كريم مرطب للأطفال من سيرافي - 142 جرام",
+   "nameEn": "كريم مرطب للأطفال من سيرافي - 142 جرام",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "142 جم",
+   "unit": "عبوة",
+   "price": 6.7,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "العناية بالبشرة",
+    "العناية بالطفل"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/cerave-baby-moisturizing-cream-142g-4211",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk054",
+   "sku": "CERAVE-054",
+   "name": "ماء ميسيلار منظف من سيرافي - 295 مل",
+   "nameEn": "ماء ميسيلار منظف من سيرافي - 295 مل",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "295 مل",
+   "unit": "عبوة",
+   "price": 6.7,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "مزيل المكياج",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/cerave-micellar-cleansing-water-295ml-4189",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to055",
+   "sku": "CERAVE-055",
+   "name": "غسول سيرافي الرغوي – 236 مل | للبشرة العادية إلى الدهنية",
+   "nameEn": "غسول سيرافي الرغوي – 236 مل | للبشرة العادية إلى الدهنية",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "قطعة",
+   "price": 6.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "غسول",
+    "الأدوات والأجهزة"
+   ],
+   "description": "من CeraVe، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-foaming-facial-cleanser-236ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk056",
+   "sku": "CERAVE-056",
+   "name": "CeraVe SA Renewing Cleanser 355 ml",
+   "nameEn": "CeraVe SA Renewing Cleanser 355 ml",
+   "category": "skin",
+   "subcategory": "غسول",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "355 مل",
+   "unit": "عبوة",
+   "price": 6.91,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Cleansers",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-sa-renewing-cleanser-355-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk057",
+   "sku": "CERAVE-057",
+   "name": "غسول سيرافي المرطب – 236 مل | تنظيف لطيف للبشرة العادية والجافة",
+   "nameEn": "غسول سيرافي المرطب – 236 مل | تنظيف لطيف للبشرة العادية والجافة",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 7.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "غسول",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-hydrating-facial-cleanser-236ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk058",
+   "sku": "CERAVE-058",
+   "name": "غسول سيرافي SA – 236 مل | للبشرة الجافة والخشنة بحمض الساليسيليك",
+   "nameEn": "غسول سيرافي SA – 236 مل | للبشرة الجافة والخشنة بحمض الساليسيليك",
+   "category": "skin",
+   "subcategory": "العناية بالبشرة",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "236 مل",
+   "unit": "عبوة",
+   "price": 7.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "غسول",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، العناية بالبشرة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cerave-sa-smoothing-cleanser-236ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sk059",
+   "sku": "CERAVE-059",
+   "name": "CeraVe Moisturising Cream 454 g",
+   "nameEn": "CeraVe Moisturising Cream 454 g",
+   "category": "skin",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "454 جم",
+   "unit": "عبوة",
+   "price": 7.29,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "Moisturisers & Creams",
+    "العناية بالبشرة"
+   ],
+   "description": "من CeraVe، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/cerave-moisturising-cream-454-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha060",
+   "sku": "CERAVE-060",
+   "name": "غسول وشامبو للأطفال من سيرافي - 473 مل",
+   "nameEn": "غسول وشامبو للأطفال من سيرافي - 473 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "CeraVe",
+   "size": "473 مل",
+   "unit": "عبوة",
+   "price": 9.05,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "CeraVe",
+    "العناية بالشعر",
+    "العناية بالطفل"
+   ],
+   "description": "من CeraVe، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/cerave-baby-wash-and-shampoo-473ml-4213",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha061",
+   "sku": "DOVE-061",
+   "name": "شامبو بالببتيد للإصلاح المكثف من دوف - 120 مل",
+   "nameEn": "شامبو بالببتيد للإصلاح المكثف من دوف - 120 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dove",
+   "size": "120 مل",
+   "unit": "عبوة",
+   "price": 1.95,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dove",
+    "الشامبو والبلسم",
+    "العناية بالشعر"
+   ],
+   "description": "من Dove، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/dove-peptide-intense-repair-shampoo-120ml-3577",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha062",
+   "sku": "DOVE-062",
+   "name": "شامبو أمينوبوند للإصلاح من دوف - 120 مل",
+   "nameEn": "شامبو أمينوبوند للإصلاح من دوف - 120 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dove",
+   "size": "120 مل",
+   "unit": "عبوة",
+   "price": 1.95,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dove",
+    "الشامبو والبلسم",
+    "العناية بالشعر"
+   ],
+   "description": "من Dove، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/dove-aminobond-repair-shampoo-120ml-3576",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha063",
+   "sku": "SUNSILK-063",
+   "name": "علاج الشعر المركز باور شوت لإصلاح التلف من سانسيلك - 20 مل",
+   "nameEn": "علاج الشعر المركز باور شوت لإصلاح التلف من سانسيلك - 20 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Sunsilk",
+   "size": "20 مل",
+   "unit": "عبوة",
+   "price": 0.65,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "معالجات الشعر",
+    "العناية بالشعر",
+    "Sunsilk"
+   ],
+   "description": "من Sunsilk، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/sunsilk-power-shot-damage-repair-20ml-3270",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha064",
+   "sku": "SUNSILK-064",
+   "name": "Sunsilk Goodbye Hairfall Natural Recharge Styling Cream - 275ml",
+   "nameEn": "Sunsilk Goodbye Hairfall Natural Recharge Styling Cream - 275ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Sunsilk",
+   "size": "275 مل",
+   "unit": "عبوة",
+   "price": 1.45,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Styling Cream",
+    "العناية بالشعر",
+    "Sunsilk"
+   ],
+   "description": "من Sunsilk، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sunsilk-goodbye-hairfall-natural-recharge-styling-cream-275ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha065",
+   "sku": "SUNSILK-065",
+   "name": "Sunsilk Hair Cream Shine & Strength 275ml",
+   "nameEn": "Sunsilk Hair Cream Shine & Strength 275ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Sunsilk",
+   "size": "275 مل",
+   "unit": "عبوة",
+   "price": 1.45,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Styling Cream",
+    "العناية بالشعر",
+    "Sunsilk"
+   ],
+   "description": "من Sunsilk، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sunsilk-hair-cream-shine-strength-210ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha066",
+   "sku": "SUNSILK-066",
+   "name": "Sunsilk Frizz Proof Styling Cream With Coconut Oil – 275 ml",
+   "nameEn": "Sunsilk Frizz Proof Styling Cream With Coconut Oil – 275 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Sunsilk",
+   "size": "275 مل",
+   "unit": "عبوة",
+   "price": 1.45,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Styling Cream",
+    "العناية بالشعر",
+    "Sunsilk"
+   ],
+   "description": "من Sunsilk، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sunsilk-frizz-proof-styling-cream-with-coconut-oil-275-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha067",
+   "sku": "SUNSILK-067",
+   "name": "Sunsilk Soft & Smooth Styling Cream – 275 ml",
+   "nameEn": "Sunsilk Soft & Smooth Styling Cream – 275 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Sunsilk",
+   "size": "275 مل",
+   "unit": "عبوة",
+   "price": 1.45,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Styling Cream",
+    "العناية بالشعر",
+    "Sunsilk"
+   ],
+   "description": "من Sunsilk، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sunsilk-soft-smooth-styling-cream-275-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na068",
+   "sku": "VASELINE-068",
+   "name": "كريم فازلين للعناية المركزة باليدين والأظافر – 75 مل | ترطيب وحماية",
+   "nameEn": "كريم فازلين للعناية المركزة باليدين والأظافر – 75 مل | ترطيب وحماية",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "75 مل",
+   "unit": "عبوة",
+   "price": 0.99,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "كريم لليدين",
+    "الأظافر"
+   ],
+   "description": "من Vaseline، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-intensive-care-hand-nail-cream-75ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp069",
+   "sku": "VASELINE-069",
+   "name": "Vaseline Intensive Care Vitamin B3  Body  Oil 200 ml",
+   "nameEn": "Vaseline Intensive Care Vitamin B3  Body  Oil 200 ml",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "المساج والسبا",
+    "Body Oil"
+   ],
+   "description": "من Vaseline، المساج والسبا.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vaseline-intensive-care-vitamin-b3-body-oil-200-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na070",
+   "sku": "VASELINE-070",
+   "name": "كريم فازلين إنتنسيف كير لليدين والأظافر – 85 مل | يرمم الجفاف ويقوّي الأظافر",
+   "nameEn": "كريم فازلين إنتنسيف كير لليدين والأظافر – 85 مل | يرمم الجفاف ويقوّي الأظافر",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "85 مل",
+   "unit": "عبوة",
+   "price": 2.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "الأظافر",
+    "كريم يدين"
+   ],
+   "description": "من Vaseline، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-intensive-care-hand-nail-cream-85ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa071",
+   "sku": "VASELINE-071",
+   "name": "سيروم مزيل العرق فازلين جلوتا جلو للتفتيح والإصلاح – 45 مل | حماية 48 ساعة",
+   "nameEn": "سيروم مزيل العرق فازلين جلوتا جلو للتفتيح والإصلاح – 45 مل | حماية 48 ساعة",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Vaseline",
+   "size": "45 مل",
+   "unit": "عبوة",
+   "price": 2.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "الشمع وإزالة الشعر",
+    "مزيل عرق"
+   ],
+   "description": "من Vaseline، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-gluta-glow-serum-deodorant-bright-repair-45ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na072",
+   "sku": "VASELINE-072",
+   "name": "كريم فازلين للعناية باليدين والأظافر – 200 مل | عبوة اقتصادية",
+   "nameEn": "كريم فازلين للعناية باليدين والأظافر – 200 مل | عبوة اقتصادية",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 2.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "الأظافر"
+   ],
+   "description": "من Vaseline، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-healthy-hands-stronger-nails-hand-cream-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp073",
+   "sku": "VASELINE-073",
+   "name": "زيت جل فازلين بلمعة ذهبية وزبدة الكاكاو – 200 مل | ترطيب ولمعان",
+   "nameEn": "زيت جل فازلين بلمعة ذهبية وزبدة الكاكاو – 200 مل | ترطيب ولمعان",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 2.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "العناية بالجسم",
+    "المساج والسبا"
+   ],
+   "description": "من Vaseline، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-golden-glow-body-gel-oil-cocoa-butter-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp074",
+   "sku": "VASELINE-074",
+   "name": "زيت جل فازلين للترطيب الكامل بالكاكاو – 200 مل | ترطيب ولمعان صحي",
+   "nameEn": "زيت جل فازلين للترطيب الكامل بالكاكاو – 200 مل | ترطيب ولمعان صحي",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Vaseline",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 3.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Vaseline",
+    "المساج والسبا",
+    "زيت الجسم"
+   ],
+   "description": "من Vaseline، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/vaseline-intensive-care-cocoa-radiant-gel-oil-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to075",
+   "sku": "BIODERMA-075",
+   "name": "ماء ميسيلار بيوديرما سيبيوم H2O – 250 مل | تنظيف منقي للبشرة الدهنية والمختلطة",
+   "nameEn": "ماء ميسيلار بيوديرما سيبيوم H2O – 250 مل | تنظيف منقي للبشرة الدهنية والمختلطة",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "Bioderma",
+   "size": "250 مل",
+   "unit": "قطعة",
+   "price": 3.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Bioderma",
+    "الأدوات والأجهزة",
+    "ماء ميسيلار"
+   ],
+   "description": "من Bioderma، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/bioderma-sebium-h2o-micellar-water-oily-combination-skin-250ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to076",
+   "sku": "BIODERMA-076",
+   "name": "جل بيوديرما سيبيوم الرغوي – 200 مل | تنظيف البشرة الدهنية وتنقية المسام",
+   "nameEn": "جل بيوديرما سيبيوم الرغوي – 200 مل | تنظيف البشرة الدهنية وتنقية المسام",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "Bioderma",
+   "size": "200 مل",
+   "unit": "قطعة",
+   "price": 5.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Bioderma",
+    "الأدوات والأجهزة",
+    "غسول"
+   ],
+   "description": "من Bioderma، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/bioderma-sebium-foaming-gel-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to077",
+   "sku": "BIODERMA-077",
+   "name": "جل بيوديرما سيبيوم الرغوي – 500 مل | تنظيف البشرة الدهنية بعبوة اقتصادية",
+   "nameEn": "جل بيوديرما سيبيوم الرغوي – 500 مل | تنظيف البشرة الدهنية بعبوة اقتصادية",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "Bioderma",
+   "size": "500 مل",
+   "unit": "قطعة",
+   "price": 7.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "غسول الوجه",
+    "Bioderma",
+    "الأدوات والأجهزة"
+   ],
+   "description": "من Bioderma، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/bioderma-sebium-foaming-gel-500ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to078",
+   "sku": "BIODERMA-078",
+   "name": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
+   "nameEn": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "Bioderma",
+   "size": "500 مل",
+   "unit": "قطعة",
+   "price": 8.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Foaming Gel",
+    "Bioderma",
+    "الأدوات والأجهزة"
+   ],
+   "description": "من Bioderma، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/bioderma-sebium-foaming-gel-500ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp079",
+   "sku": "BIODERMA-079",
+   "name": "جل استحمام بيوديرما أتوديرم – 1 لتر | تنظيف لطيف للبشرة الجافة والحساسة",
+   "nameEn": "جل استحمام بيوديرما أتوديرم – 1 لتر | تنظيف لطيف للبشرة الجافة والحساسة",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Bioderma",
+   "size": "1 لتر",
+   "unit": "عبوة",
+   "price": 9.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "عناية بالجسم",
+    "Bioderma",
+    "المساج والسبا"
+   ],
+   "description": "من Bioderma، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/bioderma-atoderm-shower-gel-1l",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa080",
+   "sku": "LA-080",
+   "name": "مزيل عرق لاروش بوزيه للبشرة الحساسة بدون كحول – حماية 24 ساعة | 50 مل",
+   "nameEn": "مزيل عرق لاروش بوزيه للبشرة الحساسة بدون كحول – حماية 24 ساعة | 50 مل",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "La Roche-Posay",
+   "size": "50 مل",
+   "unit": "عبوة",
+   "price": 5.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "العناية بالجسم",
+    "La Roche-Posay",
+    "الشمع وإزالة الشعر"
+   ],
+   "description": "من La Roche-Posay، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/la-roche-posay-24h-deodorant-sensitive-skin-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "to081",
+   "sku": "LA-081",
+   "name": "غسول لاروش بوزيه إيفاكلار الرغوي المنقي للبشرة الدهنية – 200 مل",
+   "nameEn": "غسول لاروش بوزيه إيفاكلار الرغوي المنقي للبشرة الدهنية – 200 مل",
+   "category": "tools",
+   "subcategory": "",
+   "type": "tool",
+   "audience": "salon",
+   "brand": "La Roche-Posay",
+   "size": "200 مل",
+   "unit": "قطعة",
+   "price": 7.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "La Roche-Posay",
+    "غسول",
+    "الأدوات والأجهزة"
+   ],
+   "description": "من La Roche-Posay، الأدوات والأجهزة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/la-roche-posay-effaclar-purifying-foaming-gel-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha082",
+   "sku": "LA-082",
+   "name": "بلسم لاروش بوزيه سيكابلاست B5 المهدئ والمرمم للبشرة – 100 مل",
+   "nameEn": "بلسم لاروش بوزيه سيكابلاست B5 المهدئ والمرمم للبشرة – 100 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "La Roche-Posay",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 10.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "La Roche-Posay",
+    "العناية بالشعر"
+   ],
+   "description": "من La Roche-Posay، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/la-roche-posay-cicaplast-baume-b5-ultra-repairing-soothing-balm-100ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na083",
+   "sku": "COSRX-083",
+   "name": "COSRX Advanced Snail 96 Mucin Power Essence 100 ml",
+   "nameEn": "COSRX Advanced Snail 96 Mucin Power Essence 100 ml",
+   "category": "nails",
+   "subcategory": "سيروم وأمبولات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 3.46,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "الأظافر",
+    "COSRX"
+   ],
+   "description": "من COSRX، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/advanced-snail-96-mucin-power-essence-100ml-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na084",
+   "sku": "COSRX-084",
+   "name": "COSRX Advanced Snail 92 All In One Cream 100 g",
+   "nameEn": "COSRX Advanced Snail 92 All In One Cream 100 g",
+   "category": "nails",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "100 جم",
+   "unit": "عبوة",
+   "price": 4.02,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Moisturisers & Creams",
+    "COSRX"
+   ],
+   "description": "من COSRX، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/advanced-snail-92-all-in-one-cream-100g-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na085",
+   "sku": "COSRX-085",
+   "name": "COSRX Advanced Snail Mucin Gel Cleanser 150 ml",
+   "nameEn": "COSRX Advanced Snail Mucin Gel Cleanser 150 ml",
+   "category": "nails",
+   "subcategory": "غسول",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "150 مل",
+   "unit": "عبوة",
+   "price": 4.02,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Cleansers",
+    "الأظافر",
+    "COSRX"
+   ],
+   "description": "من COSRX، غسول.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/advanced-snail-mucin-gel-cleanser-150ml-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na086",
+   "sku": "COSRX-086",
+   "name": "COSRX All About Snail Trial Kit 4 pcs",
+   "nameEn": "COSRX All About Snail Trial Kit 4 pcs",
+   "category": "nails",
+   "subcategory": "أجهزة وأطقم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "4 pcs",
+   "unit": "عبوة",
+   "price": 4.65,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Devices, Kits & More",
+    "COSRX"
+   ],
+   "description": "من COSRX، أجهزة وأطقم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/all-about-snail-trial-kit-4pcs-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na087",
+   "sku": "COSRX-087",
+   "name": "COSRX Advanced Snail Peptide Eye Cream 25 ml",
+   "nameEn": "COSRX Advanced Snail Peptide Eye Cream 25 ml",
+   "category": "nails",
+   "subcategory": "مرطبات وكريمات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "25 مل",
+   "unit": "عبوة",
+   "price": 5.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Moisturisers & Creams",
+    "COSRX"
+   ],
+   "description": "من COSRX، مرطبات وكريمات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/advanced-snail-peptide-eye-cream-25ml-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na088",
+   "sku": "COSRX-088",
+   "name": "إيسنس كوسركس موسين الحلزون 96% لترطيب وتجديد البشرة – 100 مل",
+   "nameEn": "إيسنس كوسركس موسين الحلزون 96% لترطيب وتجديد البشرة – 100 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Cosrx",
+    "تونر"
+   ],
+   "description": "من Cosrx، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-advanced-snail-96-mucin-power-essence",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na089",
+   "sku": "COSRX-089",
+   "name": "COSRX Advanced Snail Radiance Dual Essence 80 ml",
+   "nameEn": "COSRX Advanced Snail Radiance Dual Essence 80 ml",
+   "category": "nails",
+   "subcategory": "سيروم وأمبولات",
+   "type": "retail",
+   "audience": "both",
+   "brand": "COSRX",
+   "size": "80 مل",
+   "unit": "عبوة",
+   "price": 6.28,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Serums & Ampoules",
+    "الأظافر",
+    "COSRX"
+   ],
+   "description": "من COSRX، سيروم وأمبولات.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/advanced-snail-radiance-dual-essence-152g-cosrx",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na090",
+   "sku": "COSRX-090",
+   "name": "كريم العين المتقدم ببيبتيد الحلزون من كوسركس – 25 مل | شد وتقليل التجاعيد حول العين",
+   "nameEn": "كريم العين المتقدم ببيبتيد الحلزون من كوسركس – 25 مل | شد وتقليل التجاعيد حول العين",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "25 مل",
+   "unit": "عبوة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "العناية بالعين",
+    "الأظافر",
+    "Cosrx"
+   ],
+   "description": "من Cosrx، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-advanced-snail-peptide-eye-cream",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na091",
+   "sku": "COSRX-091",
+   "name": "غسول الوجه بمخاط الحلزون المطور من كوسركس – 150 مل | تنظيف لطيف ومغذٍ",
+   "nameEn": "غسول الوجه بمخاط الحلزون المطور من كوسركس – 150 مل | تنظيف لطيف ومغذٍ",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "150 مل",
+   "unit": "عبوة",
+   "price": 7.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Cosrx"
+   ],
+   "description": "من Cosrx، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-advanced-snail-mucin-power-gel-cleanser-150ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha092",
+   "sku": "COSRX-092",
+   "name": "سيروم ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 28 مل | لمعان وحماية الأطراف",
+   "nameEn": "سيروم ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 28 مل | لمعان وحماية الأطراف",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "28 مل",
+   "unit": "عبوة",
+   "price": 7.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Cosrx",
+    "العناية بالشعر"
+   ],
+   "description": "من Cosrx، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-peptide-132-hair-repair-strengthening-serum-28ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha093",
+   "sku": "COSRX-093",
+   "name": "كريم ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 120 مل | علاج مكثف للشعر التالف",
+   "nameEn": "كريم ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 120 مل | علاج مكثف للشعر التالف",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "120 مل",
+   "unit": "عبوة",
+   "price": 7.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Cosrx",
+    "العناية بالشعر"
+   ],
+   "description": "من Cosrx، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-peptide-132-hair-repair-strengthening-cream-120ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha094",
+   "sku": "COSRX-094",
+   "name": "شامبو ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 200 مل | تغذية الشعر التالف",
+   "nameEn": "شامبو ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 200 مل | تغذية الشعر التالف",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cosrx",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 7.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Cosrx",
+    "العناية بالشعر"
+   ],
+   "description": "من Cosrx، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/cosrx-peptide-132-repair-strengthening-shampoo-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na095",
+   "sku": "BEAUTY-095",
+   "name": "سيروم بيوتي أوف جوسون ريفايف بالجينسنغ وموسين الحلزون – 30 مل",
+   "nameEn": "سيروم بيوتي أوف جوسون ريفايف بالجينسنغ وموسين الحلزون – 30 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Beauty of Joseon",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 6.3,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Beauty of Joseon",
+    "الأظافر"
+   ],
+   "description": "من Beauty of Joseon، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha096",
+   "sku": "BEAUTY-096",
+   "name": "بلسم التنظيف بيوتي أوف جوسون راديانس – تنظيف مزدوج لطيف | 100 مل",
+   "nameEn": "بلسم التنظيف بيوتي أوف جوسون راديانس – تنظيف مزدوج لطيف | 100 مل",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Beauty of Joseon",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 7.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Beauty of Joseon",
+    "غسول",
+    "العناية بالشعر"
+   ],
+   "description": "من Beauty of Joseon، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/beauty-of-joseon-radiance-cleansing-balm-100ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha097",
+   "sku": "MARVIS-097",
+   "name": "Marvis Classic Strong Mint Toothpaste 25 ml",
+   "nameEn": "Marvis Classic Strong Mint Toothpaste 25 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر والجسم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Marvis",
+   "size": "25 مل",
+   "unit": "عبوة",
+   "price": 4.27,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Marvis",
+    "Hair & Body",
+    "العناية بالشعر"
+   ],
+   "description": "من Marvis، العناية بالشعر والجسم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/marvis-classic-strong-mint-toothpaste-25-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha098",
+   "sku": "MARVIS-098",
+   "name": "Marvis Whitening Mint (Silver) Toothpaste 85 ml",
+   "nameEn": "Marvis Whitening Mint (Silver) Toothpaste 85 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر والجسم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Marvis",
+   "size": "85 مل",
+   "unit": "عبوة",
+   "price": 5.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Marvis",
+    "Hair & Body",
+    "العناية بالشعر"
+   ],
+   "description": "من Marvis، العناية بالشعر والجسم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/marvis-whitening-mint-silver-toothpaste-85-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha099",
+   "sku": "ALPECIN-099",
+   "name": "Alpecin Caffeine Shampoo C1 250 ml",
+   "nameEn": "Alpecin Caffeine Shampoo C1 250 ml",
+   "category": "hair",
+   "subcategory": "العناية بالشعر والجسم",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Alpecin",
+   "size": "250 مل",
+   "unit": "عبوة",
+   "price": 2.64,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Alpecin",
+    "Hair & Body",
+    "العناية بالشعر"
+   ],
+   "description": "من Alpecin، العناية بالشعر والجسم.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/alpecin-caffeine-shampoo-c1-250-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha100",
+   "sku": "DABUR-100",
+   "name": "Vatika Naturals Enriched Coconut Hair Oil with Henna Amla & Lemon - 125 ml",
+   "nameEn": "Vatika Naturals Enriched Coconut Hair Oil with Henna Amla & Lemon - 125 ml",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "125 مل",
+   "unit": "عبوة",
+   "price": 0.43,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-enriched-hair-oil-125ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la101",
+   "sku": "DABUR-101",
+   "name": "Vatika Naturals Henna Natural Brown 4.0 60g",
+   "nameEn": "Vatika Naturals Henna Natural Brown 4.0 60g",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Dabur",
+   "size": "60 جم",
+   "unit": "عبوة",
+   "price": 0.79,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الرموش والحواجب",
+    "Dabur",
+    "Hair Color"
+   ],
+   "description": "من Dabur، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-henna-no-04",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha102",
+   "sku": "DABUR-102",
+   "name": "Vatika Naturals Henna Burgundy 3.6 60g",
+   "nameEn": "Vatika Naturals Henna Burgundy 3.6 60g",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "60 جم",
+   "unit": "عبوة",
+   "price": 0.79,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Color",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-henna-no-3-6",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la103",
+   "sku": "DABUR-103",
+   "name": "Vatika Naturals Henna Dark Brown 4.5 60g",
+   "nameEn": "Vatika Naturals Henna Dark Brown 4.5 60g",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Dabur",
+   "size": "60 جم",
+   "unit": "عبوة",
+   "price": 0.79,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الرموش والحواجب",
+    "Dabur",
+    "Hair Color"
+   ],
+   "description": "من Dabur، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-henna-no-54",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha104",
+   "sku": "DABUR-104",
+   "name": "Vatika Naturals Henna Hair Color - Natural Black 1.0 60g",
+   "nameEn": "Vatika Naturals Henna Hair Color - Natural Black 1.0 60g",
+   "category": "hair",
+   "subcategory": "العناية بالشعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "60 جم",
+   "unit": "عبوة",
+   "price": 0.79,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Color",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، العناية بالشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-henna-hair-color-natural-black",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha105",
+   "sku": "DABUR-105",
+   "name": "Dabur Amla Gold Hair Oil 200ml",
+   "nameEn": "Dabur Amla Gold Hair Oil 200ml",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.99,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/dabur-amla-gold-hair-oil",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha106",
+   "sku": "DABUR-106",
+   "name": "Dabur Amla Jasmine Hair Oil 200 ml",
+   "nameEn": "Dabur Amla Jasmine Hair Oil 200 ml",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.01,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/dabur-amla-jasmine-oil",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha107",
+   "sku": "DABUR-107",
+   "name": "Vatika Naturals Hammam Zaith Hot Oil Treatment with Egg protein - 500g",
+   "nameEn": "Vatika Naturals Hammam Zaith Hot Oil Treatment with Egg protein - 500g",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "500 جم",
+   "unit": "عبوة",
+   "price": 1.77,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-hair-mask-with-egg-protein-500-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha108",
+   "sku": "DABUR-108",
+   "name": "Vatika Naturals - Deep Conditioning Hammam Zaith Hot Oil Treatment - 500g",
+   "nameEn": "Vatika Naturals - Deep Conditioning Hammam Zaith Hot Oil Treatment - 500g",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "500 جم",
+   "unit": "عبوة",
+   "price": 1.77,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-deep-conditioning-hammam-zaith-hot-oil-treatment-500g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha109",
+   "sku": "DABUR-109",
+   "name": "Vatika Hot Oil Treatment Hair Masks Infused With Honey & Egg for Dry Hair 500g",
+   "nameEn": "Vatika Hot Oil Treatment Hair Masks Infused With Honey & Egg for Dry Hair 500g",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "500 جم",
+   "unit": "عبوة",
+   "price": 1.77,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-hot-oil-treatment-hair-masks-infused-with-honey-egg-for-dry-hair-500g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha110",
+   "sku": "DABUR-110",
+   "name": "Vatika Naturals Hair Fall Control Hammam Zaith Hot Oil Treatment Cream 1kg Hair Mask with Natural Extracts of Cactus & Garlic",
+   "nameEn": "Vatika Naturals Hair Fall Control Hammam Zaith Hot Oil Treatment Cream 1kg Hair Mask with Natural Extracts of Cactus & Garlic",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "1 كجم",
+   "unit": "عبوة",
+   "price": 2.39,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-hair-fall-control-hammam-zaith-hot-oil-treatment-cream-1kg-hair-mask-with-natural-extracts-of-cactus-garlic",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha111",
+   "sku": "DABUR-111",
+   "name": "Vatika Naturals Hammam Zaith Hot Oil Treatment 1KG, Coconut & Castor,",
+   "nameEn": "Vatika Naturals Hammam Zaith Hot Oil Treatment 1KG, Coconut & Castor,",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "1 كجم",
+   "unit": "عبوة",
+   "price": 2.39,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-hammam-zaith-hot-oil-treatment-1kg-coconut-castor",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha112",
+   "sku": "DABUR-112",
+   "name": "Vatika Naturals Garlic Hammam Zaith Hot Oil Treatment 1kg",
+   "nameEn": "Vatika Naturals Garlic Hammam Zaith Hot Oil Treatment 1kg",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "1 كجم",
+   "unit": "عبوة",
+   "price": 2.39,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-garlic-hammam-zaith-hot-oil-treatment-1kg",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha113",
+   "sku": "DABUR-113",
+   "name": "Vatika Naturals Argan Hammam Zaith Hot Oil Treatment 1kg",
+   "nameEn": "Vatika Naturals Argan Hammam Zaith Hot Oil Treatment 1kg",
+   "category": "hair",
+   "subcategory": "ماسك شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "1 كجم",
+   "unit": "عبوة",
+   "price": 2.65,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair mask",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، ماسك شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-naturals-argan-hammam-zaith-hot-oil-treatment-1kg",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha114",
+   "sku": "DABUR-114",
+   "name": "Vatika Hair Serum Repair & Restore 47ml",
+   "nameEn": "Vatika Hair Serum Repair & Restore 47ml",
+   "category": "hair",
+   "subcategory": "سيروم شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "47 مل",
+   "unit": "عبوة",
+   "price": 3.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Serum",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، سيروم شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-hair-serum-repair-restore",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha115",
+   "sku": "DABUR-115",
+   "name": "Vatika Hair Serum Heat Protect 47ml",
+   "nameEn": "Vatika Hair Serum Heat Protect 47ml",
+   "category": "hair",
+   "subcategory": "سيروم شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "47 مل",
+   "unit": "عبوة",
+   "price": 3.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Serum",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، سيروم شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-hair-serum-heat-protect",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha116",
+   "sku": "DABUR-116",
+   "name": "Vatika Hair-Serum Frizz Control 47ml",
+   "nameEn": "Vatika Hair-Serum Frizz Control 47ml",
+   "category": "hair",
+   "subcategory": "سيروم شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Dabur",
+   "size": "47 مل",
+   "unit": "عبوة",
+   "price": 3.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dabur",
+    "Hair Serum",
+    "العناية بالشعر"
+   ],
+   "description": "من Dabur، سيروم شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/vatika-hair-serum-frizz-control",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha117",
+   "sku": "PARACHUTE-117",
+   "name": "Parachute Coconut Oil 200 ml",
+   "nameEn": "Parachute Coconut Oil 200 ml",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Parachute",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.48,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Parachute",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-coconut-oil-200-ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha118",
+   "sku": "PARACHUTE-118",
+   "name": "Parachute Advanced Coconut Hair Oil Vitamin E",
+   "nameEn": "Parachute Advanced Coconut Hair Oil Vitamin E",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Parachute",
+   "size": "170 مل",
+   "unit": "عبوة",
+   "price": 0.76,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Parachute",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-vitamin-e",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha119",
+   "sku": "PARACHUTE-119",
+   "name": "Parachute Advanced Coconut Hair Oil Keratin",
+   "nameEn": "Parachute Advanced Coconut Hair Oil Keratin",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Parachute",
+   "size": "170 مل",
+   "unit": "عبوة",
+   "price": 0.83,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Parachute",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-keratin",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "ha120",
+   "sku": "PARACHUTE-120",
+   "name": "Parachute Advanced Coconut Hair Oil with Biotin",
+   "nameEn": "Parachute Advanced Coconut Hair Oil with Biotin",
+   "category": "hair",
+   "subcategory": "زيت شعر",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Parachute",
+   "size": "170 مل",
+   "unit": "عبوة",
+   "price": 0.83,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Parachute",
+    "Hair Oil",
+    "العناية بالشعر"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-biotin",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa121",
+   "sku": "PARACHUTE-121",
+   "name": "Parachute Advansed Onion Enriched Coconut Hair Oil",
+   "nameEn": "Parachute Advansed Onion Enriched Coconut Hair Oil",
+   "category": "wax",
+   "subcategory": "زيت شعر",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Parachute",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.1,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الشمع وإزالة الشعر",
+    "Parachute",
+    "Hair Oil"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-onion-oil",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp122",
+   "sku": "PARACHUTE-122",
+   "name": "Parachute Coconut Oil 500ml – Pure Coconut Hair & Body Oil",
+   "nameEn": "Parachute Coconut Oil 500ml – Pure Coconut Hair & Body Oil",
+   "category": "spa",
+   "subcategory": "زيت شعر",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Parachute",
+   "size": "500 مل",
+   "unit": "عبوة",
+   "price": 1.19,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Parachute",
+    "Hair Oil",
+    "المساج والسبا"
+   ],
+   "description": "من Parachute، زيت شعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/parachute-coconut-oil-500ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp123",
+   "sku": "HIMALAYA-123",
+   "name": "Himalaya Sparkling White Toothpaste 125g",
+   "nameEn": "Himalaya Sparkling White Toothpaste 125g",
+   "category": "spa",
+   "subcategory": "معجون أسنان",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "himalaya",
+   "size": "125 جم",
+   "unit": "عبوة",
+   "price": 0.85,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "himalaya",
+    "المساج والسبا",
+    "Toothpaste"
+   ],
+   "description": "من himalaya، معجون أسنان.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sparkling-white-toothpaste",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp124",
+   "sku": "HIMALAYA-124",
+   "name": "Himalaya Gentle Baby Bath 200ml",
+   "nameEn": "Himalaya Gentle Baby Bath 200ml",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "himalaya",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.58,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "himalaya",
+    "baby bath",
+    "المساج والسبا"
+   ],
+   "description": "من himalaya، المساج والسبا.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/gentle-baby-bath",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re125",
+   "sku": "LADY-125",
+   "name": "Lady Speed Stick Fresh & Essence Orchard Blossom Deodorant 65g",
+   "nameEn": "Lady Speed Stick Fresh & Essence Orchard Blossom Deodorant 65g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "65 جم",
+   "unit": "عبوة",
+   "price": 1.36,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-orchard-blossom-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re126",
+   "sku": "LADY-126",
+   "name": "Lady Speed Stick Fresh & Essence Luxurious Freshness Deodorant 65g",
+   "nameEn": "Lady Speed Stick Fresh & Essence Luxurious Freshness Deodorant 65g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "65 جم",
+   "unit": "عبوة",
+   "price": 1.36,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-luxurious-freshness-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re127",
+   "sku": "LADY-127",
+   "name": "Lady Speed Stick Fresh & Essence Wild Freesia Deodorant 65g",
+   "nameEn": "Lady Speed Stick Fresh & Essence Wild Freesia Deodorant 65g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "65 جم",
+   "unit": "عبوة",
+   "price": 1.36,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-wild-freesia-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp128",
+   "sku": "LADY-128",
+   "name": "Lady Speed Stick Fresh & Essence Cherry Blossom Deodorant 65g",
+   "nameEn": "Lady Speed Stick Fresh & Essence Cherry Blossom Deodorant 65g",
+   "category": "spa",
+   "subcategory": "مزيل عرق",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "lady speed stick",
+   "size": "65 جم",
+   "unit": "عبوة",
+   "price": 1.36,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "المساج والسبا"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-cherry-blossom-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re129",
+   "sku": "JANUA-129",
+   "name": "عطر باشن لوف من جانوا - 30 مل",
+   "nameEn": "عطر باشن لوف من جانوا - 30 مل",
+   "category": "retail",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Janua",
+   "size": "30 مل",
+   "unit": "عبوة",
+   "price": 4.25,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Janua",
+    "العطور",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من Janua، منتجات للبيع للعميل.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/janua-passion-love-perfume-30ml-4659",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp130",
+   "sku": "ANUA-130",
+   "name": "كريم أنوا بالريتينول والكولاجين لشد البشرة مع مساج جواشا – 80 مل",
+   "nameEn": "كريم أنوا بالريتينول والكولاجين لشد البشرة مع مساج جواشا – 80 مل",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Anua",
+   "size": "80 مل",
+   "unit": "عبوة",
+   "price": 8.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "المساج والسبا",
+    "كريم وجه",
+    "Anua"
+   ],
+   "description": "من Anua، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/anua-retinol-collagen-guasha-firming-cream-80ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp131",
+   "sku": "ROUND-131",
+   "name": "غسول الجسم راوند لاب المهدئ بخلاصة الصنوبر والسيكا – 400مل",
+   "nameEn": "غسول الجسم راوند لاب المهدئ بخلاصة الصنوبر والسيكا – 400مل",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Round Lab",
+   "size": "400 مل",
+   "unit": "عبوة",
+   "price": 8.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "غسول جسم",
+    "المساج والسبا",
+    "Round Lab"
+   ],
+   "description": "من Round Lab، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/round-lab-pine-cica-soothing-body-wash-400ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la132",
+   "sku": "DR-132",
+   "name": "سيروم تعزيز مظهر الرموش والحواجب من دكتور ألثيا – 9 مل",
+   "nameEn": "سيروم تعزيز مظهر الرموش والحواجب من دكتور ألثيا – 9 مل",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Dr. Althea",
+   "size": "9 مل",
+   "unit": "عبوة",
+   "price": 7.6,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيروم رموش",
+    "الرموش والحواجب",
+    "Dr. Althea"
+   ],
+   "description": "من Dr. Althea، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/dr-althea-eyelash-enhancement-serum-9ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na133",
+   "sku": "SOME-133",
+   "name": "سيروم الحلزون الأسود تروسيكا المعجزة من سوم باي مي – ترميم البشرة | 50 مل",
+   "nameEn": "سيروم الحلزون الأسود تروسيكا المعجزة من سوم باي مي – ترميم البشرة | 50 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "SOME BY MI",
+   "size": "50 مل",
+   "unit": "عبوة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "سيرم",
+    "الأظافر",
+    "SOME BY MI"
+   ],
+   "description": "من SOME BY MI، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/somebymi-snail-truecica-miracle-repair-serum-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na134",
+   "sku": "SOME-134",
+   "name": "تونر الحلزون الأسود تروسيكا المعجزة من سوم باي مي – ترميم البشرة | 135 مل",
+   "nameEn": "تونر الحلزون الأسود تروسيكا المعجزة من سوم باي مي – ترميم البشرة | 135 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "SOME BY MI",
+   "size": "135 مل",
+   "unit": "عبوة",
+   "price": 6.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "SOME BY MI",
+    "تونر"
+   ],
+   "description": "من SOME BY MI، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/somebymi-snail-truecica-miracle-repair-toner-135ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp135",
+   "sku": "SEBAMED-135",
+   "name": "Sebamed Baby Bubble Bath - 200ml",
+   "nameEn": "Sebamed Baby Bubble Bath - 200ml",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Sebamed",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "baby bath",
+    "Sebamed",
+    "المساج والسبا"
+   ],
+   "description": "من Sebamed، المساج والسبا.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/bubble-bath",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp136",
+   "sku": "SEBAMED-136",
+   "name": "Sebamed Baby Gentle Wash",
+   "nameEn": "Sebamed Baby Gentle Wash",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Sebamed",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.91,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "baby bath",
+    "Sebamed",
+    "المساج والسبا"
+   ],
+   "description": "من Sebamed، المساج والسبا.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/gentle-wash",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp137",
+   "sku": "SEBAMED-137",
+   "name": "Sebamed Soothing Baby Massage Oil 150ml",
+   "nameEn": "Sebamed Soothing Baby Massage Oil 150ml",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "sebamed",
+   "size": "150 مل",
+   "unit": "عبوة",
+   "price": 2.97,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "المساج والسبا",
+    "sebamed",
+    "baby oil"
+   ],
+   "description": "من sebamed، المساج والسبا.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sebamed-soothing-baby-massage-oil",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re138",
+   "sku": "SEBAMED-138",
+   "name": "Sebamed Baby Eau De Cologne-250ml",
+   "nameEn": "Sebamed Baby Eau De Cologne-250ml",
+   "category": "retail",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Sebamed",
+   "size": "250 مل",
+   "unit": "عبوة",
+   "price": 2.99,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Sebamed",
+    "منتجات للبيع للعميل",
+    "Eau de cologne"
+   ],
+   "description": "من Sebamed، منتجات للبيع للعميل.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sebamed-baby-eau-de-cologne-250ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp139",
+   "sku": "EUCERIN-139",
+   "name": "شامبو وغسول يوسيرين للأطفال 2 في 1 – 400 مل | خالٍ من العطور ولطيف على العيون",
+   "nameEn": "شامبو وغسول يوسيرين للأطفال 2 في 1 – 400 مل | خالٍ من العطور ولطيف على العيون",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Eucerin",
+   "size": "400 مل",
+   "unit": "عبوة",
+   "price": 6.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "شامبو أطفال",
+    "Eucerin",
+    "المساج والسبا"
+   ],
+   "description": "من Eucerin، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/eucerin-baby-2in1-shampoo-body-wash-fragrance-free-400ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sp140",
+   "sku": "EUCERIN-140",
+   "name": "لوشن يوسيرين للترطيب اليومي – نعومة مستمرة وترطيب خفيف 500 مل",
+   "nameEn": "لوشن يوسيرين للترطيب اليومي – نعومة مستمرة وترطيب خفيف 500 مل",
+   "category": "spa",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Eucerin",
+   "size": "500 مل",
+   "unit": "عبوة",
+   "price": 6.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "لوشن",
+    "Eucerin",
+    "المساج والسبا"
+   ],
+   "description": "من Eucerin، المساج والسبا.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/eucerin-daily-hydration-lotion-500ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na141",
+   "sku": "CUCCIO-141",
+   "name": "Cuccio Colour Sun Kissed Nail Laquer 13ml",
+   "nameEn": "Cuccio Colour Sun Kissed Nail Laquer 13ml",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cuccio",
+   "size": "13 مل",
+   "unit": "عبوة",
+   "price": 5.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Nail Lacquer",
+    "Cuccio"
+   ],
+   "description": "من Cuccio، الأظافر.",
+   "priceSource": {
+    "retailer": "samabeautyproducts.com",
+    "url": "https://samabeautyproducts.com/products/cuccio-colour-sun-kissed-nail-laquer-13ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na142",
+   "sku": "CUCCIO-142",
+   "name": "Cuccio Colour A Kiss In Paris Nail Laquer 13ml",
+   "nameEn": "Cuccio Colour A Kiss In Paris Nail Laquer 13ml",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Cuccio",
+   "size": "13 مل",
+   "unit": "عبوة",
+   "price": 5.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Nail Lacquer",
+    "Cuccio"
+   ],
+   "description": "من Cuccio، الأظافر.",
+   "priceSource": {
+    "retailer": "samabeautyproducts.com",
+    "url": "https://samabeautyproducts.com/products/cuccio-colour-a-kiss-in-paris-nail-laquer-13ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh143",
+   "sku": "MIXA-143",
+   "name": "بلسم ميكسا بالم سيكا+ المرمم متعدد الاستخدامات للوجه والجسم – 50 مل",
+   "nameEn": "بلسم ميكسا بالم سيكا+ المرمم متعدد الاستخدامات للوجه والجسم – 50 مل",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Mixa",
+   "size": "50 مل",
+   "unit": "عبوة",
+   "price": 5.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الحلاقة واللحية",
+    "Mixa",
+    "عناية بالجسم"
+   ],
+   "description": "من Mixa، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/mixa-balm-cica-plus-multi-use-repair-balm-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la144",
+   "sku": "EVELINE-144",
+   "name": "سيروم إيفلين 8 في 1 للعناية بالرموش ودعم مظهر كثافتها – 10 مل",
+   "nameEn": "سيروم إيفلين 8 في 1 للعناية بالرموش ودعم مظهر كثافتها – 10 مل",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "EVELINE",
+   "size": "10 مل",
+   "unit": "عبوة",
+   "price": 3.1,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "EVELINE",
+    "الرموش والحواجب",
+    "سيرم للرموش"
+   ],
+   "description": "من EVELINE، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/eveline-8in1-eyelash-serum",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re145",
+   "sku": "LATTAFA-145",
+   "name": "Lattafa Ra'ed Luxe Perfumed Deodorant Spray 200ml",
+   "nameEn": "Lattafa Ra'ed Luxe Perfumed Deodorant Spray 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-raed-luxe-perfumed-deodorant-spray",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re146",
+   "sku": "LATTAFA-146",
+   "name": "Lattafa Bade'e Al Oudh Perfumed Spray 200ml",
+   "nameEn": "Lattafa Bade'e Al Oudh Perfumed Spray 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-badee-al-oudh-perfumed-spray",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re147",
+   "sku": "LATTAFA-147",
+   "name": "Lattafa Yara Perfumed Deodorant Spray 200ml",
+   "nameEn": "Lattafa Yara Perfumed Deodorant Spray 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-yara-perfumed-deodorant-spray",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re148",
+   "sku": "LATTAFA-148",
+   "name": "Lattafa Washwasha Deodorant Perfumed Spray 200ml",
+   "nameEn": "Lattafa Washwasha Deodorant Perfumed Spray 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-washwasha-deodorant-perfumed-spray-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re149",
+   "sku": "LATTAFA-149",
+   "name": "Lattafa Mahasin Crystal Deodorant Perfumed Spray -200ml",
+   "nameEn": "Lattafa Mahasin Crystal Deodorant Perfumed Spray -200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-mahasin-crystal-deodorant-perfumed-spray-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re150",
+   "sku": "LATTAFA-150",
+   "name": "Lattafa Hayaati Perfumed Spray Deodorant 200ml",
+   "nameEn": "Lattafa Hayaati Perfumed Spray Deodorant 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-hayaati-perfumed-spray-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re151",
+   "sku": "LATTAFA-151",
+   "name": "Lattafa Ana Abiyedh I Am White Perfumed Body Spray 200ml",
+   "nameEn": "Lattafa Ana Abiyedh I Am White Perfumed Body Spray 200ml",
+   "category": "retail",
+   "subcategory": "بادي سبراي",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 0.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "منتجات للبيع للعميل",
+    "Body Spray"
+   ],
+   "description": "من Lattafa، بادي سبراي.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-ana-abiyedh-i-am-white-perfumed-body-spray",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re152",
+   "sku": "LATTAFA-152",
+   "name": "Lattafa Hayaati Eau De Parfum 100ml",
+   "nameEn": "Lattafa Hayaati Eau De Parfum 100ml",
+   "category": "retail",
+   "subcategory": "عطر",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 4.56,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "eau de parfum",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من Lattafa، عطر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-hayaati-eau-de-parfum",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re153",
+   "sku": "LATTAFA-153",
+   "name": "Lattafa Mohra Silky Rose Perfume 100ml",
+   "nameEn": "Lattafa Mohra Silky Rose Perfume 100ml",
+   "category": "retail",
+   "subcategory": "عطر",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Lattafa",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 4.57,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Lattafa",
+    "eau de parfum",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من Lattafa، عطر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lattafa-mohra-silky-rose-perfume",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa154",
+   "sku": "AMITA-154",
+   "name": "Amita Hair Wax 350g – Strong Hold Hair Styling Wax",
+   "nameEn": "Amita Hair Wax 350g – Strong Hold Hair Styling Wax",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Amita",
+   "size": "350 جم",
+   "unit": "عبوة",
+   "price": 0.86,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Amita",
+    "الشمع وإزالة الشعر",
+    "warm wax"
+   ],
+   "description": "من Amita، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/amita-hair-wax-350g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa155",
+   "sku": "AMITA-155",
+   "name": "Amita Roll On Hair Remover Hot Wax Rose 150 g",
+   "nameEn": "Amita Roll On Hair Remover Hot Wax Rose 150 g",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Amita",
+   "size": "150 جم",
+   "unit": "عبوة",
+   "price": 0.87,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "hot wax",
+    "Amita",
+    "الشمع وإزالة الشعر"
+   ],
+   "description": "من Amita، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-rose-150-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa156",
+   "sku": "AMITA-156",
+   "name": "Amita Roll On Hair Remover Hot Wax Peach – 150 g",
+   "nameEn": "Amita Roll On Hair Remover Hot Wax Peach – 150 g",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Amita",
+   "size": "150 جم",
+   "unit": "عبوة",
+   "price": 0.87,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "hot wax",
+    "Amita",
+    "الشمع وإزالة الشعر"
+   ],
+   "description": "من Amita، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-peach-150-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa157",
+   "sku": "AMITA-157",
+   "name": "Amita Roll On Hair Remover Hot Wax Milk – 150 g",
+   "nameEn": "Amita Roll On Hair Remover Hot Wax Milk – 150 g",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Amita",
+   "size": "150 جم",
+   "unit": "عبوة",
+   "price": 0.87,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "hot wax",
+    "Amita",
+    "الشمع وإزالة الشعر"
+   ],
+   "description": "من Amita، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-milk-150-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "wa158",
+   "sku": "AMITA-158",
+   "name": "Amita Roll On Hair Remover Hot Wax Lemon - 150 g",
+   "nameEn": "Amita Roll On Hair Remover Hot Wax Lemon - 150 g",
+   "category": "wax",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Amita",
+   "size": "150 جم",
+   "unit": "عبوة",
+   "price": 0.87,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "hot wax",
+    "Amita",
+    "الشمع وإزالة الشعر"
+   ],
+   "description": "من Amita، الشمع وإزالة الشعر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-lemon-150-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re159",
+   "sku": "LADY-159",
+   "name": "Lady Speed Stick Invisible Dry Antiperspirant Powder Fresh Deodorant 45g",
+   "nameEn": "Lady Speed Stick Invisible Dry Antiperspirant Powder Fresh Deodorant 45g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "45 جم",
+   "unit": "عبوة",
+   "price": 1.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-invisible-dry-antiperspirant-powder-fresh-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re160",
+   "sku": "LADY-160",
+   "name": "Lady Speed Stick Invisible Dry Shower Fresh Deodorant 45g",
+   "nameEn": "Lady Speed Stick Invisible Dry Shower Fresh Deodorant 45g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "45 جم",
+   "unit": "عبوة",
+   "price": 1.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-invisible-dry-protection-deodorant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re161",
+   "sku": "LADY-161",
+   "name": "Lady Speed Stick Aloe Protection Deodorant 45g",
+   "nameEn": "Lady Speed Stick Aloe Protection Deodorant 45g",
+   "category": "retail",
+   "subcategory": "مزيل عرق",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "lady speed stick",
+   "size": "45 جم",
+   "unit": "عبوة",
+   "price": 1.15,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "lady speed stick",
+    "Deodorant",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من lady speed stick، مزيل عرق.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/lady-speed-stick-aloe-protection-deodrant",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "re162",
+   "sku": "GRACE-162",
+   "name": "بخاخ مزيل عرق بالمانجوستين من جريس - 50 مل",
+   "nameEn": "بخاخ مزيل عرق بالمانجوستين من جريس - 50 مل",
+   "category": "retail",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "individual",
+   "brand": "Grace",
+   "size": "50 مل",
+   "unit": "عبوة",
+   "price": 1.25,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "مزيل العرق",
+    "Grace",
+    "منتجات للبيع للعميل"
+   ],
+   "description": "من Grace، منتجات للبيع للعميل.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/grace-mangosteen-deodorant-spray-50ml-1702",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na163",
+   "sku": "GENERIC-163",
+   "name": "مزيل طلاء الأظافر بالتفاح بمضخة - 100 مل",
+   "nameEn": "مزيل طلاء الأظافر بالتفاح بمضخة - 100 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Generic",
+   "size": "100 مل",
+   "unit": "عبوة",
+   "price": 1.25,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Generic",
+    "العناية باليدين والقدمين"
+   ],
+   "description": "من Generic، الأظافر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/apple-nail-polish-remover-pump-100ml-3747",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na164",
+   "sku": "EELHOE-164",
+   "name": "Eelhoe Elastic Toenail Correction Sticker -50pcs",
+   "nameEn": "Eelhoe Elastic Toenail Correction Sticker -50pcs",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "EELHOE",
+   "size": "50 pcs",
+   "unit": "عبوة",
+   "price": 1.26,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "EELHOE",
+    "الأظافر",
+    "Feet Care"
+   ],
+   "description": "من EELHOE، الأظافر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/eelhoe-elastic-toenail-correction-sticker-50pcs",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy165",
+   "sku": "GENERIC-165",
+   "name": "جل مسكن لآلام الظهر والفقرات القطنية - 20 جرام",
+   "nameEn": "جل مسكن لآلام الظهر والفقرات القطنية - 20 جرام",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Generic",
+   "size": "20 جم",
+   "unit": "عبوة",
+   "price": 1.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "المستهلكات والنظافة",
+    "Generic",
+    "الصحة والعافية"
+   ],
+   "description": "من Generic، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/lumbar-spine-pain-relief-gel-20g-3900",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na166",
+   "sku": "CALLA-166",
+   "name": "مزيل طلاء الأظافر بالإسفنجة من كالا ميك-اب – 70 مل | إزالة بمسحة واحدة",
+   "nameEn": "مزيل طلاء الأظافر بالإسفنجة من كالا ميك-اب – 70 مل | إزالة بمسحة واحدة",
+   "category": "nails",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Calla Make-up",
+   "size": "70 مل",
+   "unit": "عبوة",
+   "price": 1.4,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Calla Make-up",
+    "العناية بالأظافر"
+   ],
+   "description": "من Calla Make-up، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/calla-make-up-nail-polish-remover-70ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na167",
+   "sku": "EELHOE-167",
+   "name": "Eelhoe Black Castor Oil -60ml",
+   "nameEn": "Eelhoe Black Castor Oil -60ml",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "EELHOE",
+   "size": "60 مل",
+   "unit": "عبوة",
+   "price": 1.49,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "EELHOE",
+    "Castor Oil",
+    "الأظافر"
+   ],
+   "description": "من EELHOE، الأظافر.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/eelhoe-black-castor-oil-60ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la168",
+   "sku": "SHEGLAM-168",
+   "name": "قلم كحل شيجلام أون لاين الكريمي – بني 0.25 مل | تحديد ناعم يناسب النهار",
+   "nameEn": "قلم كحل شيجلام أون لاين الكريمي – بني 0.25 مل | تحديد ناعم يناسب النهار",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "SHEGLAM",
+   "size": "0.25 مل",
+   "unit": "عبوة",
+   "price": 1.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "آيلاينر",
+    "SHEGLAM",
+    "الرموش والحواجب"
+   ],
+   "description": "من SHEGLAM، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/sheglam-on-line-creamy-eyeliner-brown-0-25ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la169",
+   "sku": "SHEGLAM-169",
+   "name": "قلم كحل شيجلام أون لاين الكريمي – أسود 0.25 مل | ينزلق بسلاسة وقابل للدمج",
+   "nameEn": "قلم كحل شيجلام أون لاين الكريمي – أسود 0.25 مل | ينزلق بسلاسة وقابل للدمج",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "SHEGLAM",
+   "size": "0.25 مل",
+   "unit": "عبوة",
+   "price": 1.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "آيلاينر",
+    "SHEGLAM",
+    "الرموش والحواجب"
+   ],
+   "description": "من SHEGLAM، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/sheglam-on-line-creamy-eyeliner-black-0-25ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "la170",
+   "sku": "SIDR-170",
+   "name": "Sidr Shampoo Dry Hair 400ml",
+   "nameEn": "Sidr Shampoo Dry Hair 400ml",
+   "category": "lashes",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "SIDR",
+   "size": "400 مل",
+   "unit": "عبوة",
+   "price": 1.8,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Shampoo",
+    "الرموش والحواجب",
+    "SIDR"
+   ],
+   "description": "من SIDR، الرموش والحواجب.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/sidr-shampoo-dry-hair400ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy171",
+   "sku": "YC-171",
+   "name": "YC Feminine Wash - 200ml",
+   "nameEn": "YC Feminine Wash - 200ml",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "YC",
+   "size": "200 مل",
+   "unit": "عبوة",
+   "price": 1.95,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Feminine Wash",
+    "المستهلكات والنظافة",
+    "YC"
+   ],
+   "description": "من YC، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/yc-feminine-wash-200ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na172",
+   "sku": "GENERIC-172",
+   "name": "لوشن للعناية بالأظافر - 15 مل",
+   "nameEn": "لوشن للعناية بالأظافر - 15 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Generic",
+   "size": "15 مل",
+   "unit": "عبوة",
+   "price": 2.2,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Generic",
+    "العناية باليدين والقدمين"
+   ],
+   "description": "من Generic، الأظافر.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/nail-care-lotion-15ml-3596",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy173",
+   "sku": "EUTHYMOL-173",
+   "name": "معجون الأسنان الحساسة من ايثيمول – 75 مل",
+   "nameEn": "معجون الأسنان الحساسة من ايثيمول – 75 مل",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Euthymol",
+   "size": "75 مل",
+   "unit": "عبوة",
+   "price": 2.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "معجون أسنان",
+    "المستهلكات والنظافة",
+    "Euthymol"
+   ],
+   "description": "من Euthymol، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/euthymol-sensitive-toothpaste-75ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na174",
+   "sku": "GLOBAL-174",
+   "name": "لوشن نيل 15 للعناية بالأظافر من جلوبال نابي - 15 مل",
+   "nameEn": "لوشن نيل 15 للعناية بالأظافر من جلوبال نابي - 15 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "both",
+   "brand": "Global Napi",
+   "size": "15 مل",
+   "unit": "عبوة",
+   "price": 2.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Global Napi",
+    "اليدين",
+    "الأظافر"
+   ],
+   "description": "من Global Napi، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/global-napi-nail-15-lotion-15ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy175",
+   "sku": "TOCOBO-175",
+   "name": "Tocobo Cotton Soft Sun Stick 19 g",
+   "nameEn": "Tocobo Cotton Soft Sun Stick 19 g",
+   "category": "hygiene",
+   "subcategory": "واقيات شمس",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Tocobo",
+   "size": "19 جم",
+   "unit": "عبوة",
+   "price": 3.52,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Tocobo",
+    "Sunscreens",
+    "المستهلكات والنظافة"
+   ],
+   "description": "من Tocobo، واقيات شمس.",
+   "priceSource": {
+    "retailer": "omanwholesalestore.com",
+    "url": "https://omanwholesalestore.com/products/tocobo-cotton-soft-sun-stick-19-g",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "na176",
+   "sku": "FARM-176",
+   "name": "تونر فارم ستاي بمخاط الحلزون للترطيب وتجديد البشرة – 150 مل",
+   "nameEn": "تونر فارم ستاي بمخاط الحلزون للترطيب وتجديد البشرة – 150 مل",
+   "category": "nails",
+   "subcategory": "",
+   "type": "retail",
+   "audience": "both",
+   "brand": "Farm stay",
+   "size": "150 مل",
+   "unit": "عبوة",
+   "price": 4.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الأظافر",
+    "Farm stay"
+   ],
+   "description": "من Farm stay، الأظافر.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/farm-stay-snail-mucus-moisture-toner-150ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh177",
+   "sku": "AVALON-177",
+   "name": "محلول أفوجين 5% من أفالون فارما – 50 مل | تحفيز نمو الشعر وعلاج التساقط",
+   "nameEn": "محلول أفوجين 5% من أفالون فارما – 50 مل | تحفيز نمو الشعر وعلاج التساقط",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "AVALON PHARMA",
+   "size": "50 مل",
+   "unit": "عبوة",
+   "price": 6.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "الحلاقة واللحية",
+    "AVALON PHARMA",
+    "محلول"
+   ],
+   "description": "من AVALON PHARMA، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/avalon-avogain-5-solution-50ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy178",
+   "sku": "DR-178",
+   "name": "قطن تونر جيلي كاكتوكس للمسام من دكتور ميلاكسين - 170 مل",
+   "nameEn": "قطن تونر جيلي كاكتوكس للمسام من دكتور ميلاكسين - 170 مل",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Dr. Melaxin",
+   "size": "170 مل",
+   "unit": "عبوة",
+   "price": 7.1,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Dr. Melaxin",
+    "المستهلكات والنظافة",
+    "تونر"
+   ],
+   "description": "من Dr. Melaxin، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/dr-melaxin-cactox-pore-relief-jelly-toner-pad-170ml-4428",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy179",
+   "sku": "EQQUALBERRY-179",
+   "name": "قطن تونر فيتامين للإشراق من إيكوال بيري - 180 مل",
+   "nameEn": "قطن تونر فيتامين للإشراق من إيكوال بيري - 180 مل",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Eqqualberry",
+   "size": "180 مل",
+   "unit": "عبوة",
+   "price": 8.6,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "تونر",
+    "المستهلكات والنظافة",
+    "Eqqualberry"
+   ],
+   "description": "من Eqqualberry، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "fatayat.store",
+    "url": "https://fatayat.store/products/eqqualberry-vitamin-illuminating-toner-pads-180ml-4437",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy180",
+   "sku": "COVIX-180",
+   "name": "باكج غسول كوول للمناطق الحساسة كوفيكس كير – ٤ عبوات × ٢١٥ مل",
+   "nameEn": "باكج غسول كوول للمناطق الحساسة كوفيكس كير – ٤ عبوات × ٢١٥ مل",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Covix Care",
+   "size": "٢١٥ مل",
+   "unit": "عبوة",
+   "price": 12.9,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Covix Care",
+    "المستهلكات والنظافة",
+    "العناية بالجسم"
+   ],
+   "description": "من Covix Care، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/covix-care-cool-intimate-wash-all-variants-215ml",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh181",
+   "sku": "NIVEA-181",
+   "name": "طقم NIVEA MEN للعناية المرطّبة – 4 منتجات + حقيبة | روتين رجالي كامل",
+   "nameEn": "طقم NIVEA MEN للعناية المرطّبة – 4 منتجات + حقيبة | روتين رجالي كامل",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "NIVEA",
+   "size": "—",
+   "unit": "عبوة",
+   "price": 10.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "طقم عناية رجالي",
+    "NIVEA",
+    "الحلاقة واللحية"
+   ],
+   "description": "من NIVEA، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/nivea-men-moisturising-care-gift-set",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh182",
+   "sku": "NIVEA-182",
+   "name": "طقم NIVEA MEN PROTECT & CARE – 4 منتجات + حقيبة | عناية كاملة وحماية 48 ساعة",
+   "nameEn": "طقم NIVEA MEN PROTECT & CARE – 4 منتجات + حقيبة | عناية كاملة وحماية 48 ساعة",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "NIVEA",
+   "size": "—",
+   "unit": "عبوة",
+   "price": 10.0,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "طقم عناية رجالي",
+    "NIVEA",
+    "الحلاقة واللحية"
+   ],
+   "description": "من NIVEA، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/nivea-men-protect-care-gift-set",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "hy183",
+   "sku": "DR-183",
+   "name": "وسادات تقشير المسام بحمض الساليسيليك 2% من دكتور ألثيا – 65 وسادة",
+   "nameEn": "وسادات تقشير المسام بحمض الساليسيليك 2% من دكتور ألثيا – 65 وسادة",
+   "category": "hygiene",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Dr. Althea",
+   "size": "—",
+   "unit": "عبوة",
+   "price": 7.5,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "المستهلكات والنظافة",
+    "Dr. Althea",
+    "العناية بالبشرة"
+   ],
+   "description": "من Dr. Althea، المستهلكات والنظافة.",
+   "priceSource": {
+    "retailer": "beautybn.com",
+    "url": "https://beautybn.com/products/dr-althea-salicylic-acid-2-pore-peeling-pads-65-pads",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh184",
+   "sku": "MAX-184",
+   "name": "Max 3 Blade Disposable Razors – 5 Pcs",
+   "nameEn": "Max 3 Blade Disposable Razors – 5 Pcs",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Max",
+   "size": "—",
+   "unit": "عبوة",
+   "price": 0.54,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Max",
+    "الحلاقة واللحية",
+    "Razor"
+   ],
+   "description": "من Max، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/max-3-blade-disposable-razors",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  },
+  {
+   "id": "sh185",
+   "sku": "MAX-185",
+   "name": "Max Lady Shaver 3Blades 5 Pcs",
+   "nameEn": "Max Lady Shaver 3Blades 5 Pcs",
+   "category": "shave",
+   "subcategory": "",
+   "type": "consumable",
+   "audience": "salon",
+   "brand": "Max",
+   "size": "—",
+   "unit": "عبوة",
+   "price": 0.63,
+   "currency": "OMR",
+   "stock": "in",
+   "tags": [
+    "Max",
+    "الحلاقة واللحية",
+    "Razor"
+   ],
+   "description": "من Max، الحلاقة واللحية.",
+   "priceSource": {
+    "retailer": "souqrima.com",
+    "url": "https://souqrima.com/products/max-lady-shaver-3-blades",
+    "readOn": "2026-12-14"
+   },
+   "imageSource": null,
+   "sample": false,
+   "image": null
+  }
+ ]
 }
