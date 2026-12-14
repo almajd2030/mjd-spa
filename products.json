@@ -1738,8 +1738,8 @@
   {
    "id": "to077",
    "sku": "BIODERMA-077",
-   "name": "جل بيوديرما سيبيوم الرغوي – 500 مل | تنظيف البشرة الدهنية بعبوة اقتصادية",
-   "nameEn": "جل بيوديرما سيبيوم الرغوي – 500 مل | تنظيف البشرة الدهنية بعبوة اقتصادية",
+   "name": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
+   "nameEn": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
    "category": "skin",
    "subcategory": "غسول",
    "type": "tool",
@@ -1752,31 +1752,6 @@
    "stock": "in",
    "tags": [
     "غسول الوجه",
-    "Bioderma",
-    "الأدوات والأجهزة"
-   ],
-   "description": "من Bioderma، الأدوات والأجهزة.",
-   "imageSource": null,
-   "sample": false,
-   "image": null
-  },
-  {
-   "id": "to078",
-   "sku": "BIODERMA-078",
-   "name": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
-   "nameEn": "Bioderma Sebium Foaming Gel 500ml – Gentle Cleanser for Oily & Combination Skin",
-   "category": "skin",
-   "subcategory": "غسول",
-   "type": "tool",
-   "audience": "salon",
-   "brand": "Bioderma",
-   "size": "500 مل",
-   "unit": "قطعة",
-   "price": 8.0,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "Foaming Gel",
     "Bioderma",
     "الأدوات والأجهزة"
    ],
