@@ -4286,9 +4286,9 @@
     "url": "https://souqrima.com/products/bubble-bath",
     "readOn": "2026-12-14"
    },
-   "imageSource": null,
+   "imageSource": "https://sebamed.ae/en/productdtls/29/baby-bubble-bath",
    "sample": false,
-   "image": null
+   "image": "images/sp135.jpg"
   },
   {
    "id": "sp136",
@@ -4316,9 +4316,9 @@
     "url": "https://souqrima.com/products/gentle-wash",
     "readOn": "2026-12-14"
    },
-   "imageSource": null,
+   "imageSource": "https://sebamed.ae/en/productdtls/30/baby-wash-extra-soft",
    "sample": false,
-   "image": null
+   "image": "images/sp136.jpg"
   },
   {
    "id": "sp137",
@@ -4376,9 +4376,9 @@
     "url": "https://souqrima.com/products/sebamed-baby-eau-de-cologne-250ml",
     "readOn": "2026-12-14"
    },
-   "imageSource": null,
+   "imageSource": "https://sebamed.ae/en/productdtls/49/baby-eau-de-cologne",
    "sample": false,
-   "image": null
+   "image": "images/re138.jpg"
   },
   {
    "id": "sp139",
