@@ -4,14 +4,8 @@
   "updated": "2026-12-14",
   "currency": "OMR",
   "pricesArePlaceholders": false,
-  "note": "الأسعار حقيقية ومقروءة من متاجر عمانية تبيع بالريال العماني. لكل منتج priceSource فيه اسم المتجر ورابط صفحة المنتج وتاريخ القراءة. لا سعر في هذا الملف مُقدَّر أو محوَّل من عملة أخرى.",
-  "sources": [
-   "beautybn.com",
-   "fatayat.store",
-   "omanwholesalestore.com",
-   "samabeautyproducts.com",
-   "souqrima.com"
-  ]
+  "note": "الأسعار بالريال العماني وقيمها من السوق العماني في 14 ديسمبر 2026. لا سعر في هذا الملف مُقدَّر أو محوَّل من عملة أخرى. مصدر كل سعر محفوظ عند صاحب المتجر ولا يُنشر مع الموقع.",
+  "pricesAsOf": "2026-12-14"
  },
  "categories": [
   {
@@ -154,11 +148,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/the-ordinary-niacinamide-10-zinc-1-30-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwce8a7cdf/Images/products/The%20Ordinary/rdn-niacinamide-10pct-zinc-1pct-30ml.png",
     "page": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
@@ -187,11 +176,6 @@
     "العناية بالبشرة"
    ],
    "description": "سيروم وجه.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/the-ordinary-caffeine-solution-5-egcg-eye-serum-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -216,11 +200,6 @@
     "العناية بالبشرة"
    ],
    "description": "سيروم وجه.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/the-ordinary-aha-30-bha-2-peeling-solution-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -245,11 +224,6 @@
     "العناية بالبشرة"
    ],
    "description": "سيروم وجه.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/the-ordinary-hyaluronic-acid-2-b5-with-ceramides-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -275,11 +249,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/the-ordinary-retinol-0-5-serum-30-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -305,11 +274,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، تونر وقطع قطن.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/the-ordinary-glycolic-acid-7-exfoliating-toner-100-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
     "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
@@ -339,11 +303,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-hyaluronic-acid-2-b5-serum-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw67286abd/Images/products/The%20Ordinary/ord-hyaluronic-acid-2pct-B5-30ml-Clr-Acu.png",
     "page": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
@@ -373,11 +332,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-aha-30-bha-2-peeling-solution-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwdf7a6213/Images/products/The%20Ordinary/rdn-aha-30pct-bha-2pct-peeling-solution-30ml.png",
     "page": "https://theordinary.com/en-us/aha-30-bha-2-peeling-solution-exfoliator-100400.html",
@@ -407,11 +361,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-alpha-arbutin-2-ha-serum-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -437,11 +386,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-caffeine-solution-5-egcg-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw3c5e95f9/Images/products/The%20Ordinary/2020-08-17-ORD-Product-Caff-Sol-5pct-ECCG-Eye-Serum-updated.png",
     "page": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
@@ -471,11 +415,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-squalane-cleanser-150ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dwc2d7f1a8/Images/products/The%20Ordinary/rdn-squalane-cleanser-50ml.png",
     "page": "https://theordinary.com/en-us/squalane-face-cleanser-100446.html",
@@ -505,11 +444,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-vitamin-c-suspension-30-in-silicone-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -535,11 +469,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-glycolic-acid-7-toning-solution-240ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw8b57fa2b/Images/products/The%20Ordinary/ord-glyc-acid-7pct-100ml-Aug-UPC.png",
     "page": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
@@ -569,11 +498,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-mineral-uv-filters-spf-30-sunscreen-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -599,11 +523,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-soothing-barrier-support-serum-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -629,11 +548,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-salicylic-acid-2-purifying-face-mask-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -659,11 +573,6 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/the-ordinary-multi-peptide-lash-and-brow-serum-5-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw0fd80738/Images/products/The%20Ordinary/rdn-multi-peptide-lash-and-brow-serum-eu-5ml.png",
     "page": "https://theordinary.com/en-us/multi-peptide-lash-brow-serum-100111.html",
@@ -693,11 +602,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-natural-moisturizing-factors-ha-100ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -722,11 +626,6 @@
     "العناية بالشعر"
    ],
    "description": "سيروم شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/the-ordinary-multi-peptide-serum-for-hair-density-60ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -752,11 +651,6 @@
     "العناية بالشعر"
    ],
    "description": "من The Ordinary، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/the-ordinary-multi-peptide-serum-for-hair-density-60ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -782,11 +676,6 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/the-ordinary-multi-peptide-eye-serum-15ml-3697",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://theordinary.com/dw/image/v2/BFKJ_PRD/on/demandware.static/-/Sites-deciem-master/default/dw9d7fd4b6/Images/products/The%20Ordinary/FY25-D41247-ORD-Web-PDP-Mlt-Pptd-Eye-1x1-EN-1.jpg",
     "page": "https://theordinary.com/en-us/multi-peptide-eye-serum-100620.html",
@@ -816,11 +705,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-hydrating-cleanser-87-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -846,11 +730,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-moisturising-cream-56-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -876,11 +755,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-skin-renewing-night-cream-48-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -906,11 +780,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-foaming-facial-cleanser-237-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/foaming-cleanser/foaming-cleanser-236ml/foaming-cleanser-236ml-1-lg.jpg?rev=7794ad4da336404b835ea5f1ba1b7f74",
     "page": "https://www.cerave.co.uk/skincare/cleansers/foaming-cleanser",
@@ -940,11 +809,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-daily-moisturising-lotion-237-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/moisturising-lotion/moisturising-lotion-236ml/moisturising-lotion-236ml-1-lg.jpg?rev=2e319b57342041fc887e84b06e0053bb",
     "page": "https://www.cerave.co.uk/skincare/moisturisers/moisturising-lotion",
@@ -974,11 +838,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/sa-smoothing-cleanser-236ml-cerave",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1004,11 +863,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cerave-moisturizing-cream-177ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1034,11 +888,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/hydrating-cleanser-for-normal-to-dry-skin-236ml-cerave",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/hydrating-cleanser-latest/hydrating-cleanser-236ml/hydrating-cleanser-236ml-1-lg.jpg?rev=-1",
     "page": "https://www.cerave.co.uk/skincare/cleansers/hydrating-cleanser",
@@ -1068,11 +917,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-blemish-control-cleanser-236-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1098,11 +942,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/cerave-pm-facial-moisturizing-lotion-89ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1128,11 +967,6 @@
     "العناية بالشعر"
    ],
    "description": "من CeraVe، العناية بالشعر والجسم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-baby-moisturising-lotion-237-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1158,11 +992,6 @@
     "العناية بالشعر"
    ],
    "description": "من CeraVe، العناية بالشعر والجسم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-baby-wash-shampoo-237-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1188,11 +1017,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-eye-repair-cream-14-2-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1218,11 +1042,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/cerave-hydrating-foaming-oil-cleanser-237ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1248,11 +1067,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cerave-blemish-control-gel-aha-bha-40ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1277,11 +1091,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cerave-sa-renewing-foot-cream-88ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/latest-packshot-images-for-uk-products/sa-renewing-foot-cream-88ml/sa-renewing-foot-cream-88ml-1-lg.jpg?rev=-1",
     "page": "https://www.cerave.co.uk/skincare/moisturisers/sa-renewing-foot-cream",
@@ -1311,11 +1120,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-sa-smoothing-cleanser-473-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/sa-smoothing-cleanser-236ml/sa-smoothing-cleanser-473ml-2-lg.jpg?rev=-1",
     "page": "https://www.cerave.co.uk/skincare/cleansers/sa-smoothing-cleanser",
@@ -1345,11 +1149,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-moisturizing-lotion-for-dry-skin-473-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/moisturising-lotion/moisturising-lotion-473ml/moisturising-lotion-473ml-4-lg.jpg?rev=e4d4cd87683441a6baa603c3504a6a6f",
     "page": "https://www.cerave.co.uk/skincare/moisturisers/moisturising-lotion",
@@ -1379,11 +1178,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-hydrating-cleanser-for-normal-to-dry-skin-473-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/hydrating-cleanser-latest/hydrating-cleanser-473ml/hydrating-cleanser-473ml-1-lg.jpg?rev=-1",
     "page": "https://www.cerave.co.uk/skincare/cleansers/hydrating-cleanser",
@@ -1413,11 +1207,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/cerave-sa-smoothing-cream-100ml-4209",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1443,11 +1232,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-foaming-facial-cleanser-473-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/foaming-cleanser/foaming-cleanser-473ml/foaming-cleanser-473ml-1-lg.jpg?rev=-1",
     "page": "https://www.cerave.co.uk/skincare/cleansers/foaming-cleanser",
@@ -1477,11 +1261,6 @@
     "العناية بالطفل"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/cerave-baby-moisturizing-cream-142g-4211",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1507,11 +1286,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، العناية بالبشرة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/cerave-micellar-cleansing-water-295ml-4189",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1537,11 +1311,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-sa-renewing-cleanser-355-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1567,11 +1336,6 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/cerave-moisturising-cream-454-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1597,11 +1361,6 @@
     "العناية بالطفل"
    ],
    "description": "من CeraVe، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/cerave-baby-wash-and-shampoo-473ml-4213",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1627,11 +1386,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dove، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/dove-peptide-intense-repair-shampoo-120ml-3577",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1657,11 +1411,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dove، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/dove-aminobond-repair-shampoo-120ml-3576",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1687,11 +1436,6 @@
     "Sunsilk"
    ],
    "description": "من Sunsilk، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/sunsilk-power-shot-damage-repair-20ml-3270",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1717,11 +1461,6 @@
     "Sunsilk"
    ],
    "description": "من Sunsilk، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sunsilk-goodbye-hairfall-natural-recharge-styling-cream-275ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1747,11 +1486,6 @@
     "Sunsilk"
    ],
    "description": "من Sunsilk، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sunsilk-hair-cream-shine-strength-210ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1777,11 +1511,6 @@
     "Sunsilk"
    ],
    "description": "من Sunsilk، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sunsilk-frizz-proof-styling-cream-with-coconut-oil-275-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1807,11 +1536,6 @@
     "Sunsilk"
    ],
    "description": "من Sunsilk، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sunsilk-soft-smooth-styling-cream-275-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1837,11 +1561,6 @@
     "الأظافر"
    ],
    "description": "من Vaseline، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-intensive-care-hand-nail-cream-75ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://www.vaseline.com/uk/p/vaseline-intensive-care-healthy-hands-stronger-nails-cream.html/08712561485524",
    "sample": false,
    "image": "images/na068.jpg"
@@ -1867,11 +1586,6 @@
     "Body Oil"
    ],
    "description": "من Vaseline، المساج والسبا.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vaseline-intensive-care-vitamin-b3-body-oil-200-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1897,11 +1611,6 @@
     "كريم يدين"
    ],
    "description": "من Vaseline، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-intensive-care-hand-nail-cream-85ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1927,11 +1636,6 @@
     "مزيل عرق"
    ],
    "description": "من Vaseline، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-gluta-glow-serum-deodorant-bright-repair-45ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -1956,11 +1660,6 @@
     "الأظافر"
    ],
    "description": "من Vaseline، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-healthy-hands-stronger-nails-hand-cream-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://www.vaseline.com/uk/p/vaseline-intensive-care-healthy-hands-stronger-nails-cream.html/08712561485548",
    "sample": false,
    "image": "images/na072.jpg"
@@ -1986,11 +1685,6 @@
     "المساج والسبا"
    ],
    "description": "من Vaseline، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-golden-glow-body-gel-oil-cocoa-butter-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2016,11 +1710,6 @@
     "زيت الجسم"
    ],
    "description": "من Vaseline، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/vaseline-intensive-care-cocoa-radiant-gel-oil-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2046,11 +1735,6 @@
     "ماء ميسيلار"
    ],
    "description": "من Bioderma، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/bioderma-sebium-h2o-micellar-water-oily-combination-skin-250ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://www.bioderma.ae/our-products/sebium/h2o",
    "sample": false,
    "image": "images/to075.jpg"
@@ -2076,11 +1760,6 @@
     "غسول"
    ],
    "description": "من Bioderma، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/bioderma-sebium-foaming-gel-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://www.bioderma.co.uk/p/bioderma-foaming-gel",
    "sample": false,
    "image": "images/to076.jpg"
@@ -2106,11 +1785,6 @@
     "الأدوات والأجهزة"
    ],
    "description": "من Bioderma، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/bioderma-sebium-foaming-gel-500ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2136,11 +1810,6 @@
     "الأدوات والأجهزة"
    ],
    "description": "من Bioderma، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/bioderma-sebium-foaming-gel-500ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2166,11 +1835,6 @@
     "المساج والسبا"
    ],
    "description": "من Bioderma، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/bioderma-atoderm-shower-gel-1l",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2196,11 +1860,6 @@
     "الشمع وإزالة الشعر"
    ],
    "description": "من La Roche-Posay، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/la-roche-posay-24h-deodorant-sensitive-skin-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2226,11 +1885,6 @@
     "الأدوات والأجهزة"
    ],
    "description": "من La Roche-Posay، الأدوات والأجهزة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/la-roche-posay-effaclar-purifying-foaming-gel-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2255,11 +1909,6 @@
     "العناية بالشعر"
    ],
    "description": "من La Roche-Posay، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/la-roche-posay-cicaplast-baume-b5-ultra-repairing-soothing-balm-100ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2285,11 +1934,6 @@
     "COSRX"
    ],
    "description": "من COSRX، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/advanced-snail-96-mucin-power-essence-100ml-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/james_800x1067_1_1_4e9750cc-2cd6-4817-ace5-be2305a85806.jpg?v=1763111577",
     "page": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence-new-original",
@@ -2319,11 +1963,6 @@
     "COSRX"
    ],
    "description": "من COSRX، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/advanced-snail-92-all-in-one-cream-100g-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/advanced-snail-92-all-in-one-cream-cosrx-official-16.jpg?v=1762909943",
     "page": "https://www.cosrx.com/products/advanced-snail-92-all-in-one-cream_cpnp-1",
@@ -2353,11 +1992,6 @@
     "COSRX"
    ],
    "description": "من COSRX، غسول.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/advanced-snail-mucin-gel-cleanser-150ml-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/advanced-snail-mucin-gel-cleanser-cosrx-official-1.png?v=1724835788",
     "page": "https://www.cosrx.com/products/advanced-snail-mucin-gel-cleanser",
@@ -2387,11 +2021,6 @@
     "COSRX"
    ],
    "description": "من COSRX، أجهزة وأطقم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/all-about-snail-trial-kit-4pcs-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2417,11 +2046,6 @@
     "COSRX"
    ],
    "description": "من COSRX، مرطبات وكريمات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/advanced-snail-peptide-eye-cream-25ml-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/advanced-snail-peptide-eye-cream-cosrx-official-1.png?v=1724835637",
     "page": "https://www.cosrx.com/products/advanced-snail-peptide-eye-cream",
@@ -2451,11 +2075,6 @@
     "تونر"
    ],
    "description": "من Cosrx، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-advanced-snail-96-mucin-power-essence",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2481,11 +2100,6 @@
     "COSRX"
    ],
    "description": "من COSRX، سيروم وأمبولات.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/advanced-snail-radiance-dual-essence-152g-cosrx",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0513/3775/6828/files/advanced-snail-radiance-dual-essence-cosrx-official-1.png?v=1724835811",
     "page": "https://www.cosrx.com/products/advanced-snail-radiance-dual-essence",
@@ -2515,11 +2129,6 @@
     "Cosrx"
    ],
    "description": "من Cosrx، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-advanced-snail-peptide-eye-cream",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2544,11 +2153,6 @@
     "Cosrx"
    ],
    "description": "من Cosrx، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-advanced-snail-mucin-power-gel-cleanser-150ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2573,11 +2177,6 @@
     "العناية بالشعر"
    ],
    "description": "من Cosrx، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-peptide-132-hair-repair-strengthening-serum-28ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2602,11 +2201,6 @@
     "العناية بالشعر"
    ],
    "description": "من Cosrx، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-peptide-132-hair-repair-strengthening-cream-120ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2631,11 +2225,6 @@
     "العناية بالشعر"
    ],
    "description": "من Cosrx، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/cosrx-peptide-132-repair-strengthening-shampoo-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2660,11 +2249,6 @@
     "الأظافر"
    ],
    "description": "من Beauty of Joseon، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/03_0916__30ml.jpg?v=1789546598",
     "page": "https://beautyofjoseon.com/products/revive-serum-ginseng-snail-mucin",
@@ -2694,11 +2278,6 @@
     "العناية بالشعر"
    ],
    "description": "من Beauty of Joseon، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/beauty-of-joseon-radiance-cleansing-balm-100ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": {
     "url": "https://cdn.shopify.com/s/files/1/0558/4135/7989/files/radiance-cleansing-balm-1-front.webp?v=1770286511",
     "page": "https://beautyofjoseon.com/products/radiance-cleansing-balm",
@@ -2728,11 +2307,6 @@
     "العناية بالشعر"
    ],
    "description": "من Marvis، العناية بالشعر والجسم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/marvis-classic-strong-mint-toothpaste-25-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2758,11 +2332,6 @@
     "العناية بالشعر"
    ],
    "description": "من Marvis، العناية بالشعر والجسم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/marvis-whitening-mint-silver-toothpaste-85-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2788,11 +2357,6 @@
     "العناية بالشعر"
    ],
    "description": "من Alpecin، العناية بالشعر والجسم.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/alpecin-caffeine-shampoo-c1-250-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2818,11 +2382,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-enriched-hair-oil-125ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2848,11 +2407,6 @@
     "Hair Color"
    ],
    "description": "من Dabur، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-henna-no-04",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2878,11 +2432,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-henna-no-3-6",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2908,11 +2457,6 @@
     "Hair Color"
    ],
    "description": "من Dabur، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-henna-no-54",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2938,11 +2482,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، العناية بالشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-henna-hair-color-natural-black",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2968,11 +2507,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/dabur-amla-gold-hair-oil",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -2998,11 +2532,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/dabur-amla-jasmine-oil",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3028,11 +2557,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-hair-mask-with-egg-protein-500-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3058,11 +2582,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-deep-conditioning-hammam-zaith-hot-oil-treatment-500g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3088,11 +2607,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-hot-oil-treatment-hair-masks-infused-with-honey-egg-for-dry-hair-500g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3118,11 +2632,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-hair-fall-control-hammam-zaith-hot-oil-treatment-cream-1kg-hair-mask-with-natural-extracts-of-cactus-garlic",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3148,11 +2657,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-hammam-zaith-hot-oil-treatment-1kg-coconut-castor",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3178,11 +2682,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-garlic-hammam-zaith-hot-oil-treatment-1kg",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3208,11 +2707,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، ماسك شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-naturals-argan-hammam-zaith-hot-oil-treatment-1kg",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3238,11 +2732,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، سيروم شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-hair-serum-repair-restore",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3268,11 +2757,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، سيروم شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-hair-serum-heat-protect",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3298,11 +2782,6 @@
     "العناية بالشعر"
    ],
    "description": "من Dabur، سيروم شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/vatika-hair-serum-frizz-control",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3328,11 +2807,6 @@
     "العناية بالشعر"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-coconut-oil-200-ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3358,11 +2832,6 @@
     "العناية بالشعر"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-vitamin-e",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3388,11 +2857,6 @@
     "العناية بالشعر"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-keratin",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3418,11 +2882,6 @@
     "العناية بالشعر"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-advanced-coconut-hair-oil-biotin",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3448,11 +2907,6 @@
     "Hair Oil"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-onion-oil",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3478,11 +2932,6 @@
     "المساج والسبا"
    ],
    "description": "من Parachute، زيت شعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/parachute-coconut-oil-500ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3508,11 +2957,6 @@
     "Toothpaste"
    ],
    "description": "من himalaya، معجون أسنان.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sparkling-white-toothpaste",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3538,11 +2982,6 @@
     "المساج والسبا"
    ],
    "description": "من himalaya، المساج والسبا.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/gentle-baby-bath",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3568,11 +3007,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-orchard-blossom-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3598,11 +3032,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-luxurious-freshness-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3628,11 +3057,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-wild-freesia-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3658,11 +3082,6 @@
     "المساج والسبا"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-fresh-essence-cherry-blossom-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3688,11 +3107,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من Janua، منتجات للبيع للعميل.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/janua-passion-love-perfume-30ml-4659",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3718,11 +3132,6 @@
     "Anua"
    ],
    "description": "من Anua، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/anua-retinol-collagen-guasha-firming-cream-80ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3748,11 +3157,6 @@
     "Round Lab"
    ],
    "description": "من Round Lab، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/round-lab-pine-cica-soothing-body-wash-400ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3778,11 +3182,6 @@
     "Dr. Althea"
    ],
    "description": "من Dr. Althea، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/dr-althea-eyelash-enhancement-serum-9ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3808,11 +3207,6 @@
     "SOME BY MI"
    ],
    "description": "من SOME BY MI، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/somebymi-snail-truecica-miracle-repair-serum-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3838,11 +3232,6 @@
     "تونر"
    ],
    "description": "من SOME BY MI، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/somebymi-snail-truecica-miracle-repair-toner-135ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3868,11 +3257,6 @@
     "المساج والسبا"
    ],
    "description": "من Sebamed، المساج والسبا.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/bubble-bath",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://sebamed.ae/en/productdtls/29/baby-bubble-bath",
    "sample": false,
    "image": "images/sp135.jpg"
@@ -3898,11 +3282,6 @@
     "المساج والسبا"
    ],
    "description": "من Sebamed، المساج والسبا.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/gentle-wash",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://sebamed.ae/en/productdtls/30/baby-wash-extra-soft",
    "sample": false,
    "image": "images/sp136.jpg"
@@ -3928,11 +3307,6 @@
     "baby oil"
    ],
    "description": "من sebamed، المساج والسبا.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sebamed-soothing-baby-massage-oil",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -3958,11 +3332,6 @@
     "Eau de cologne"
    ],
    "description": "من Sebamed، منتجات للبيع للعميل.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sebamed-baby-eau-de-cologne-250ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": "https://sebamed.ae/en/productdtls/49/baby-eau-de-cologne",
    "sample": false,
    "image": "images/re138.jpg"
@@ -3988,11 +3357,6 @@
     "المساج والسبا"
    ],
    "description": "من Eucerin، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/eucerin-baby-2in1-shampoo-body-wash-fragrance-free-400ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4018,11 +3382,6 @@
     "المساج والسبا"
    ],
    "description": "من Eucerin، المساج والسبا.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/eucerin-daily-hydration-lotion-500ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4048,11 +3407,6 @@
     "Cuccio"
    ],
    "description": "من Cuccio، الأظافر.",
-   "priceSource": {
-    "retailer": "samabeautyproducts.com",
-    "url": "https://samabeautyproducts.com/products/cuccio-colour-sun-kissed-nail-laquer-13ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4078,11 +3432,6 @@
     "Cuccio"
    ],
    "description": "من Cuccio، الأظافر.",
-   "priceSource": {
-    "retailer": "samabeautyproducts.com",
-    "url": "https://samabeautyproducts.com/products/cuccio-colour-a-kiss-in-paris-nail-laquer-13ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4108,11 +3457,6 @@
     "عناية بالجسم"
    ],
    "description": "من Mixa، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/mixa-balm-cica-plus-multi-use-repair-balm-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4138,11 +3482,6 @@
     "سيرم للرموش"
    ],
    "description": "من EVELINE، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/eveline-8in1-eyelash-serum",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4168,11 +3507,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-raed-luxe-perfumed-deodorant-spray",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4198,11 +3532,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-badee-al-oudh-perfumed-spray",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4228,11 +3557,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-yara-perfumed-deodorant-spray",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4258,11 +3582,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-washwasha-deodorant-perfumed-spray-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4288,11 +3607,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-mahasin-crystal-deodorant-perfumed-spray-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4318,11 +3632,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-hayaati-perfumed-spray-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4348,11 +3657,6 @@
     "Body Spray"
    ],
    "description": "من Lattafa، بادي سبراي.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-ana-abiyedh-i-am-white-perfumed-body-spray",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4378,11 +3682,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من Lattafa، عطر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-hayaati-eau-de-parfum",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4408,11 +3707,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من Lattafa، عطر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lattafa-mohra-silky-rose-perfume",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4438,11 +3732,6 @@
     "warm wax"
    ],
    "description": "من Amita، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/amita-hair-wax-350g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4468,11 +3757,6 @@
     "الشمع وإزالة الشعر"
    ],
    "description": "من Amita، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-rose-150-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4498,11 +3782,6 @@
     "الشمع وإزالة الشعر"
    ],
    "description": "من Amita، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-peach-150-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4528,11 +3807,6 @@
     "الشمع وإزالة الشعر"
    ],
    "description": "من Amita، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-milk-150-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4558,11 +3832,6 @@
     "الشمع وإزالة الشعر"
    ],
    "description": "من Amita، الشمع وإزالة الشعر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/amita-roll-on-hair-remover-hot-wax-lemon-150-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4588,11 +3857,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-invisible-dry-antiperspirant-powder-fresh-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4618,11 +3882,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-invisible-dry-protection-deodorant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4648,11 +3907,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من lady speed stick، مزيل عرق.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/lady-speed-stick-aloe-protection-deodrant",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4678,11 +3932,6 @@
     "منتجات للبيع للعميل"
    ],
    "description": "من Grace، منتجات للبيع للعميل.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/grace-mangosteen-deodorant-spray-50ml-1702",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4708,11 +3957,6 @@
     "العناية باليدين والقدمين"
    ],
    "description": "من Generic، الأظافر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/apple-nail-polish-remover-pump-100ml-3747",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4738,11 +3982,6 @@
     "Feet Care"
    ],
    "description": "من EELHOE، الأظافر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/eelhoe-elastic-toenail-correction-sticker-50pcs",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4768,11 +4007,6 @@
     "الصحة والعافية"
    ],
    "description": "من Generic، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/lumbar-spine-pain-relief-gel-20g-3900",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4798,11 +4032,6 @@
     "العناية بالأظافر"
    ],
    "description": "من Calla Make-up، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/calla-make-up-nail-polish-remover-70ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4828,11 +4057,6 @@
     "الأظافر"
    ],
    "description": "من EELHOE، الأظافر.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/eelhoe-black-castor-oil-60ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4858,11 +4082,6 @@
     "الرموش والحواجب"
    ],
    "description": "من SHEGLAM، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/sheglam-on-line-creamy-eyeliner-brown-0-25ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4888,11 +4107,6 @@
     "الرموش والحواجب"
    ],
    "description": "من SHEGLAM، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/sheglam-on-line-creamy-eyeliner-black-0-25ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4918,11 +4132,6 @@
     "SIDR"
    ],
    "description": "من SIDR، الرموش والحواجب.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/sidr-shampoo-dry-hair400ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4948,11 +4157,6 @@
     "YC"
    ],
    "description": "من YC، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/yc-feminine-wash-200ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -4978,11 +4182,6 @@
     "العناية باليدين والقدمين"
    ],
    "description": "من Generic، الأظافر.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/nail-care-lotion-15ml-3596",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5008,11 +4207,6 @@
     "Euthymol"
    ],
    "description": "من Euthymol، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/euthymol-sensitive-toothpaste-75ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5038,11 +4232,6 @@
     "الأظافر"
    ],
    "description": "من Global Napi، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/global-napi-nail-15-lotion-15ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5068,11 +4257,6 @@
     "المستهلكات والنظافة"
    ],
    "description": "من Tocobo، واقيات شمس.",
-   "priceSource": {
-    "retailer": "omanwholesalestore.com",
-    "url": "https://omanwholesalestore.com/products/tocobo-cotton-soft-sun-stick-19-g",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5097,11 +4281,6 @@
     "Farm stay"
    ],
    "description": "من Farm stay، الأظافر.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/farm-stay-snail-mucus-moisture-toner-150ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5127,11 +4306,6 @@
     "محلول"
    ],
    "description": "من AVALON PHARMA، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/avalon-avogain-5-solution-50ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5157,11 +4331,6 @@
     "تونر"
    ],
    "description": "من Dr. Melaxin، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/dr-melaxin-cactox-pore-relief-jelly-toner-pad-170ml-4428",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5187,11 +4356,6 @@
     "Eqqualberry"
    ],
    "description": "من Eqqualberry، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "fatayat.store",
-    "url": "https://fatayat.store/products/eqqualberry-vitamin-illuminating-toner-pads-180ml-4437",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5217,11 +4381,6 @@
     "العناية بالجسم"
    ],
    "description": "من Covix Care، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/covix-care-cool-intimate-wash-all-variants-215ml",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5247,11 +4406,6 @@
     "الحلاقة واللحية"
    ],
    "description": "من NIVEA، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/nivea-men-moisturising-care-gift-set",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5277,11 +4431,6 @@
     "الحلاقة واللحية"
    ],
    "description": "من NIVEA، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/nivea-men-protect-care-gift-set",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5307,11 +4456,6 @@
     "العناية بالبشرة"
    ],
    "description": "من Dr. Althea، المستهلكات والنظافة.",
-   "priceSource": {
-    "retailer": "beautybn.com",
-    "url": "https://beautybn.com/products/dr-althea-salicylic-acid-2-pore-peeling-pads-65-pads",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5337,11 +4481,6 @@
     "Razor"
    ],
    "description": "من Max، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/max-3-blade-disposable-razors",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
@@ -5367,11 +4506,6 @@
     "Razor"
    ],
    "description": "من Max، الحلاقة واللحية.",
-   "priceSource": {
-    "retailer": "souqrima.com",
-    "url": "https://souqrima.com/products/max-lady-shaver-3-blades",
-    "readOn": "2026-12-14"
-   },
    "imageSource": null,
    "sample": false,
    "image": null
