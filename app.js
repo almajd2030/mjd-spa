@@ -523,60 +523,10 @@
           (C.showPrices
             ? '<p class="summary__note">الأسعار بالريال العماني، وقد تتغيّر عند المتجر.</p>'
             : "") +
-          '<button class="btn btn--block" type="button" data-action="checkout">' +
-            (C.checkout && C.checkout.enabled ? "إتمام الطلب" : "إتمام الطلب (غير مفعّل)") +
-          "</button>" +
-          '<p class="summary__note">لا يوجد دفع إلكتروني في هذه النسخة، ولا يُرسل الطلب إلى أي جهة.</p>' +
+          '<p class="summary__note">هذه نسخة كتالوج: السلة تحفظ اختيارك على هذا الجهاز فقط، ولا يوجد طلب ولا دفع ولا إرسال لأي جهة.</p>' +
         "</div>" +
       "</div>"
     );
-  }
-
-  /* ============================ نقطة ربط الدفع ==============================
-     PAYMENT INTEGRATION POINT
-     ------------------------------------------------------------------------
-     كل ما يخص إتمام الطلب يمر من هنا. الوضع الحالي: الدفع غير موصول، فنعرض
-     نافذة توضيحية فقط ولا نرسل شيئًا.
-
-     خطوات الربط الفعلي:
-     1) سجل تجاري + حساب تاجر عند مزوّد دفع مرخّص في عُمان (ثواني Thawani،
-        Tap Payments، PayTabs). العملة: OMR.
-     2) خدمة صغيرة على الخادم (Cloudflare Worker / Vercel Function) تحتفظ
-        بالمفتاح السري وتُنشئ جلسة دفع. لا يوضع المفتاح السري في هذا الموقع.
-     3) هنا: أرسل { items: [{sku, qty}], total, currency } إلى تلك الخدمة،
-        واستقبل { redirect_url } ثم:
-            window.location.href = redirect_url;
-     4) بعد العودة من بوابة الدفع، اعرض حالة الطلب عبر ردّ الخدمة (verify).
-     5) اجعل checkout.enabled = true في config.js عند الجاهزية.
-     ====================================================================== */
-
-  async function submitOrder() {
-    var lines = cartLines();
-    if (!lines.length) return;
-
-    var items = lines.map(function (l) {
-      return { sku: l.product.sku || l.product.id, qty: l.qty };
-    });
-
-    if (!(C.checkout && C.checkout.enabled)) {
-      openModal(
-        "الدفع غير موصول بعد",
-        "<p>هذه نسخة أولية من المتجر: الكتالوج والسلة يعملان، لكن لا توجد بوابة دفع ولا شحن.</p>" +
-        "<ul>" +
-          "<li>لا يُرسل الطلب إلى أي جهة، ولا يُخصم أي مبلغ.</li>" +
-          "<li>الأسعار مقروءة من متاجر عمانية، لكنها ليست عرضًا ملزمًا من المتجر.</li>" +
-          "<li>البيع الفعلي يحتاج سجلًا تجاريًا وحساب تاجر عند مزوّد دفع مرخّص في عُمان.</li>" +
-        "</ul>" +
-        '<p style="margin-block-start:10px">عدد القطع في سلتك: ' + cartCount() + ".</p>",
-        '<button class="btn btn--ghost" type="button" data-action="close-modal">رجوع إلى السلة</button>' +
-        '<a class="btn" href="#/c">متابعة التصفح</a>'
-      );
-      // لا يوجد أي إرسال فعلي في هذا الفرع، نقطة الربط أعلاه.
-      return;
-    }
-
-    // عند التفعيل: استبدل السطر التالي بنداء خدمة الدفع (الخطوة 3 أعلاه).
-    console.info("submitOrder: checkout.enabled=true لكن مزوّد الدفع غير مربوط بعد", items);
   }
 
   /* --------------------------------- التوجيه -------------------------------- */
@@ -674,8 +624,6 @@
       }
     } else if (action === "remove") {
       removeFromCart(id);
-    } else if (action === "checkout") {
-      submitOrder();
     } else if (action === "close-modal") {
       closeModal();
     }
