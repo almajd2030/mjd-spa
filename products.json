@@ -2055,31 +2055,6 @@
    "image": "images/na087.jpg"
   },
   {
-   "id": "na088",
-   "sku": "COSRX-088",
-   "name": "إيسنس كوسركس موسين الحلزون 96% لترطيب وتجديد البشرة – 100 مل",
-   "nameEn": "إيسنس كوسركس موسين الحلزون 96% لترطيب وتجديد البشرة – 100 مل",
-   "category": "skin",
-   "subcategory": "سيروم وأمبولات",
-   "type": "retail",
-   "audience": "both",
-   "brand": "Cosrx",
-   "size": "100 مل",
-   "unit": "عبوة",
-   "price": 6.0,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "الأظافر",
-    "Cosrx",
-    "تونر"
-   ],
-   "description": "من Cosrx، الأظافر.",
-   "imageSource": null,
-   "sample": false,
-   "image": null
-  },
-  {
    "id": "na089",
    "sku": "COSRX-089",
    "name": "COSRX Advanced Snail Radiance Dual Essence 80 ml",
@@ -2109,55 +2084,6 @@
    "image": "images/na089.jpg"
   },
   {
-   "id": "na090",
-   "sku": "COSRX-090",
-   "name": "كريم العين المتقدم ببيبتيد الحلزون من كوسركس – 25 مل | شد وتقليل التجاعيد حول العين",
-   "nameEn": "كريم العين المتقدم ببيبتيد الحلزون من كوسركس – 25 مل | شد وتقليل التجاعيد حول العين",
-   "category": "skin",
-   "subcategory": "سيروم وأمبولات",
-   "type": "retail",
-   "audience": "both",
-   "brand": "Cosrx",
-   "size": "25 مل",
-   "unit": "عبوة",
-   "price": 6.5,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "العناية بالعين",
-    "الأظافر",
-    "Cosrx"
-   ],
-   "description": "من Cosrx، الأظافر.",
-   "imageSource": null,
-   "sample": false,
-   "image": null
-  },
-  {
-   "id": "na091",
-   "sku": "COSRX-091",
-   "name": "غسول الوجه بمخاط الحلزون المطور من كوسركس – 150 مل | تنظيف لطيف ومغذٍ",
-   "nameEn": "غسول الوجه بمخاط الحلزون المطور من كوسركس – 150 مل | تنظيف لطيف ومغذٍ",
-   "category": "skin",
-   "subcategory": "سيروم وأمبولات",
-   "type": "retail",
-   "audience": "both",
-   "brand": "Cosrx",
-   "size": "150 مل",
-   "unit": "عبوة",
-   "price": 7.0,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "الأظافر",
-    "Cosrx"
-   ],
-   "description": "من Cosrx، الأظافر.",
-   "imageSource": null,
-   "sample": false,
-   "image": null
-  },
-  {
    "id": "ha092",
    "sku": "COSRX-092",
    "name": "سيروم ببتيد 132 لإصلاح وتقوية الشعر من كوسركس – 28 مل | لمعان وحماية الأطراف",
@@ -2177,9 +2103,9 @@
     "العناية بالشعر"
    ],
    "description": "من Cosrx، العناية بالشعر.",
-   "imageSource": null,
+   "imageSource": "https://www.cosrx.com/products/cosrx-peptide-132-ultra-perfect-hair-bonding-oil-serum",
    "sample": false,
-   "image": null
+   "image": "images/ha092.jpg"
   },
   {
    "id": "ha093",
