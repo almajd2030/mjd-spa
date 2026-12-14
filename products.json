@@ -1,0 +1,888 @@
+{
+  "meta": {
+    "version": "1.0",
+    "updated": "2026-12-14",
+    "currency": "OMR",
+    "pricesArePlaceholders": true,
+    "note": "بيانات نموذجية لتجربة الواجهة فقط. المنتجات والأسعار ليست حقيقية وتُستبدل بالكتالوج النهائي. لإخفاء الأسعار كلها اجعل showPlaceholderPrices = false في assets/config.js."
+  },
+  "categories": [
+    {
+      "id": "hair",
+      "name": "العناية بالشعر",
+      "icon": "hair",
+      "note": "شامبو وبلسم وماسكات وتصفيف وصبغات وفرد، أكثر ما يستهلكه الصالون شهريًا.",
+      "subcategories": [
+        "شامبو",
+        "بلسم",
+        "ماسكات",
+        "تصفيف",
+        "صبغات",
+        "فرد وبروتين"
+      ]
+    },
+    {
+      "id": "shave",
+      "name": "الحلاقة واللحية",
+      "icon": "shave",
+      "note": "مستلزمات الحلاقة الرجالية والعناية باللحية.",
+      "subcategories": [
+        "معجون حلاقة",
+        "ما بعد الحلاقة",
+        "زيوت اللحية"
+      ]
+    },
+    {
+      "id": "nails",
+      "name": "الأظافر",
+      "icon": "nails",
+      "note": "طلاء وجل وأدوات ومزيلات لركن المانيكير.",
+      "subcategories": [
+        "طلاء وجل",
+        "مزيلات",
+        "أدوات"
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "العناية بالبشرة",
+      "icon": "skin",
+      "note": "غسول وتونر ومرطبات وواقي شمس وماسكات الوجه.",
+      "subcategories": [
+        "غسول",
+        "تونر",
+        "مرطبات",
+        "واقي شمس",
+        "ماسكات وتقشير"
+      ]
+    },
+    {
+      "id": "wax",
+      "name": "الشمع وإزالة الشعر",
+      "icon": "wax",
+      "note": "شمع حبيبات وشرائح وزيوت ما بعد الإزالة.",
+      "subcategories": [
+        "شمع حبيبات",
+        "شرائح",
+        "ما بعد الإزالة"
+      ]
+    },
+    {
+      "id": "lashes",
+      "name": "الرموش والحواجب",
+      "icon": "lashes",
+      "note": "خيط وصبغات ورموش صناعية ومواد لاصقة.",
+      "subcategories": [
+        "خيط",
+        "صبغات",
+        "رموش صناعية"
+      ]
+    },
+    {
+      "id": "spa",
+      "name": "المساج والسبا",
+      "icon": "spa",
+      "note": "زيوت مساج وأملاح ومستحضرات جلسات السبا.",
+      "subcategories": [
+        "زيوت مساج",
+        "أملاح",
+        "مستحضرات سبا"
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "الأدوات والأجهزة",
+      "icon": "tools",
+      "note": "مجففات ومكاوي ومقصات وفرش وأمشاط، استثمار طويل الأمد للصالون.",
+      "subcategories": [
+        "مجففات",
+        "مكاوي",
+        "مقصات",
+        "فرش وأمشاط"
+      ]
+    },
+    {
+      "id": "hygiene",
+      "name": "المستهلكات والنظافة",
+      "icon": "hygiene",
+      "note": "مناشف وقفازات ومعقمات وأغطية، تُستهلك يوميًا ولا يجوز نفادها.",
+      "subcategories": [
+        "مناشف",
+        "قفازات",
+        "معقمات",
+        "أغطية"
+      ]
+    },
+    {
+      "id": "retail",
+      "name": "منتجات للبيع للعميل",
+      "icon": "retail",
+      "note": "منتجات تُعرض على العميل في الصالون وتُباع بالقطعة.",
+      "subcategories": [
+        "عطور",
+        "عناية منزلية",
+        "هدايا"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "h01",
+      "sku": "HAIR-SH-1000",
+      "name": "شامبو للشعر العادي - ١ لتر",
+      "nameEn": "Daily Shampoo 1L",
+      "category": "hair",
+      "subcategory": "شامبو",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١ لتر",
+      "unit": "عبوة",
+      "price": 2.9,
+      "stock": "in",
+      "tags": [
+        "شامبو",
+        "شعر",
+        "صالون",
+        "عبوة كبيرة"
+      ],
+      "description": "شامبو يومي للاستخدام المتكرر في الصالون، عبوة اقتصادية بغطاء ضغط.",
+      "sample": true
+    },
+    {
+      "id": "h02",
+      "sku": "HAIR-CO-500",
+      "name": "بلسم مرطب - ٥٠٠ مل",
+      "nameEn": "Moisturising Conditioner 500ml",
+      "category": "hair",
+      "subcategory": "بلسم",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٥٠٠ مل",
+      "unit": "عبوة",
+      "price": 2.4,
+      "stock": "in",
+      "tags": [
+        "بلسم",
+        "ترطيب"
+      ],
+      "description": "بلسم لطيف يسهّل التسريح ويقلل التشابك بعد الغسيل.",
+      "sample": true
+    },
+    {
+      "id": "h03",
+      "sku": "HAIR-MK-500",
+      "name": "ماسك بروتين للشعر - ٥٠٠ مل",
+      "nameEn": "Protein Hair Mask 500ml",
+      "category": "hair",
+      "subcategory": "ماسكات",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٥٠٠ مل",
+      "unit": "علبة",
+      "price": 4.5,
+      "stock": "in",
+      "tags": [
+        "ماسك",
+        "بروتين",
+        "علاج"
+      ],
+      "description": "ماسك أسبوعي للشعر المتضرر، يُستخدم بعد الشامبو ويُترك حسب تعليمات العبوة.",
+      "sample": true
+    },
+    {
+      "id": "h04",
+      "sku": "HAIR-SR-100",
+      "name": "سيروم تصفيف مقاوم للحرارة - ١٠٠ مل",
+      "nameEn": "Heat Protection Serum 100ml",
+      "category": "hair",
+      "subcategory": "تصفيف",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "١٠٠ مل",
+      "unit": "زجاجة",
+      "price": 3.2,
+      "stock": "in",
+      "tags": [
+        "سيروم",
+        "تصفيف",
+        "حماية حرارة"
+      ],
+      "description": "سيروم خفيف يُوزّع على الأطراف قبل استخدام المكواة أو المجفف.",
+      "sample": true
+    },
+    {
+      "id": "h05",
+      "sku": "HAIR-CL-100",
+      "name": "كريم صبغة شعر - ١٠٠ مل",
+      "nameEn": "Hair Colour Cream 100ml",
+      "category": "hair",
+      "subcategory": "صبغات",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١٠٠ مل",
+      "unit": "أنبوبة",
+      "price": 2.1,
+      "stock": "in",
+      "tags": [
+        "صبغة",
+        "لون",
+        "صالون"
+      ],
+      "description": "كريم صبغة للاستخدام المهني، يُخلط مع المطوّر بنسبة تُحدَّد حسب اللون المطلوب.",
+      "sample": true
+    },
+    {
+      "id": "h06",
+      "sku": "HAIR-BL-500",
+      "name": "مسحوق سحب لون - ٥٠٠ جم",
+      "nameEn": "Bleach Powder 500g",
+      "category": "hair",
+      "subcategory": "فرد وبروتين",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "٥٠٠ جم",
+      "unit": "علبة",
+      "price": 5.8,
+      "stock": "low",
+      "tags": [
+        "سحب لون",
+        "تفتيح",
+        "صبغات"
+      ],
+      "description": "مسحوق تفتيح يُخلط مع المطوّر، للاستخدام المهني فقط مع مراعاة تعليمات السلامة.",
+      "sample": true
+    },
+    {
+      "id": "s01",
+      "sku": "SHAV-CR-500",
+      "name": "معجون حلاقة للبشرة الحساسة - ٥٠٠ مل",
+      "nameEn": "Shaving Cream 500ml",
+      "category": "shave",
+      "subcategory": "معجون حلاقة",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٥٠٠ مل",
+      "unit": "عبوة",
+      "price": 1.8,
+      "stock": "in",
+      "tags": [
+        "حلاقة",
+        "معجون",
+        "بشرة حساسة"
+      ],
+      "description": "معجون حلاقة يقلل الاحتكاك ويهيّئ البشرة قبل الموس.",
+      "sample": true
+    },
+    {
+      "id": "s02",
+      "sku": "SHAV-AS-250",
+      "name": "بلسم ما بعد الحلاقة - ٢٥٠ مل",
+      "nameEn": "After Shave Balm 250ml",
+      "category": "shave",
+      "subcategory": "ما بعد الحلاقة",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٥٠ مل",
+      "unit": "عبوة",
+      "price": 2.2,
+      "stock": "in",
+      "tags": [
+        "ما بعد الحلاقة",
+        "تهدئة"
+      ],
+      "description": "بلسم مهدئ بعد الحلاقة، سريع الامتصاص وغير دهني.",
+      "sample": true
+    },
+    {
+      "id": "s03",
+      "sku": "SHAV-OIL-50",
+      "name": "زيت لحية - ٥٠ مل",
+      "nameEn": "Beard Oil 50ml",
+      "category": "shave",
+      "subcategory": "زيوت اللحية",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "٥٠ مل",
+      "unit": "زجاجة بقطارة",
+      "price": 2.6,
+      "stock": "in",
+      "tags": [
+        "لحية",
+        "زيت"
+      ],
+      "description": "زيت لتغذية اللحية وتنعيمها، بقطارة سهلة الاستخدام.",
+      "sample": true
+    },
+    {
+      "id": "n01",
+      "sku": "NAIL-GL-15",
+      "name": "طلاء أظافر جل - ١٥ مل",
+      "nameEn": "Gel Nail Polish 15ml",
+      "category": "nails",
+      "subcategory": "طلاء وجل",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١٥ مل",
+      "unit": "قارورة",
+      "price": 1.5,
+      "stock": "in",
+      "tags": [
+        "جل",
+        "طلاء",
+        "أظافر"
+      ],
+      "description": "طلاء جل يحتاج لمبة UV/LED للتثبيت، متوفر بألوان متعددة عند الطلب.",
+      "sample": true
+    },
+    {
+      "id": "n02",
+      "sku": "NAIL-RM-250",
+      "name": "مزيل طلاء - ٢٥٠ مل",
+      "nameEn": "Polish Remover 250ml",
+      "category": "nails",
+      "subcategory": "مزيلات",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٥٠ مل",
+      "unit": "عبوة",
+      "price": 0.9,
+      "stock": "in",
+      "tags": [
+        "مزيل",
+        "أسيتون"
+      ],
+      "description": "مزيل طلاء سريع، مناسب للاستخدام اليومي في الصالون.",
+      "sample": true
+    },
+    {
+      "id": "n03",
+      "sku": "NAIL-BR-5",
+      "name": "طقم فرش طلاء - ٥ قطع",
+      "nameEn": "Nail Brush Set (5)",
+      "category": "nails",
+      "subcategory": "أدوات",
+      "type": "tool",
+      "audience": "salon",
+      "brand": "",
+      "size": "٥ قطع",
+      "unit": "طقم",
+      "price": 3.4,
+      "stock": "in",
+      "tags": [
+        "فرش",
+        "أدوات",
+        "مانيكير"
+      ],
+      "description": "طقم فرش بأحجام مختلفة لأعمال الطلاء والتزيين.",
+      "sample": true
+    },
+    {
+      "id": "k01",
+      "sku": "SKIN-CL-200",
+      "name": "غسول وجه رغوي - ٢٠٠ مل",
+      "nameEn": "Foaming Face Cleanser 200ml",
+      "category": "skin",
+      "subcategory": "غسول",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٠٠ مل",
+      "unit": "عبوة بمضخة",
+      "price": 2.7,
+      "stock": "in",
+      "tags": [
+        "غسول",
+        "وجه",
+        "تنظيف"
+      ],
+      "description": "غسول رغوي لطيف لإزالة الشوائب والزيوت الزائدة.",
+      "sample": true
+    },
+    {
+      "id": "k02",
+      "sku": "SKIN-TN-250",
+      "name": "تونر موازن - ٢٥٠ مل",
+      "nameEn": "Balancing Toner 250ml",
+      "category": "skin",
+      "subcategory": "تونر",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٥٠ مل",
+      "unit": "عبوة",
+      "price": 2.3,
+      "stock": "in",
+      "tags": [
+        "تونر",
+        "بشرة"
+      ],
+      "description": "تونر يُستخدم بعد التنظيف لتهيئة البشرة للترطيب.",
+      "sample": true
+    },
+    {
+      "id": "k03",
+      "sku": "SKIN-MO-50",
+      "name": "كريم مرطب ليلي - ٥٠ مل",
+      "nameEn": "Night Moisturiser 50ml",
+      "category": "skin",
+      "subcategory": "مرطبات",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "٥٠ مل",
+      "unit": "برطمان",
+      "price": 4.9,
+      "stock": "in",
+      "tags": [
+        "مرطب",
+        "ليلي"
+      ],
+      "description": "كريم ليلي غني، يُوزّع بكمية صغيرة على الوجه والرقبة.",
+      "sample": true
+    },
+    {
+      "id": "k04",
+      "sku": "SKIN-SP-50",
+      "name": "واقي شمس SPF 50 - ٥٠ مل",
+      "nameEn": "Sunscreen SPF 50 - 50ml",
+      "category": "skin",
+      "subcategory": "واقي شمس",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "٥٠ مل",
+      "unit": "أنبوبة",
+      "price": 5.5,
+      "stock": "in",
+      "tags": [
+        "واقي شمس",
+        "SPF 50"
+      ],
+      "description": "واقي شمس للاستخدام اليومي، يُعاد وضعه حسب مدة التعرّض للشمس.",
+      "sample": true
+    },
+    {
+      "id": "k05",
+      "sku": "SKIN-MC-250",
+      "name": "ماسك طين - ٢٥٠ جم",
+      "nameEn": "Clay Mask 250g",
+      "category": "skin",
+      "subcategory": "ماسكات وتقشير",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٥٠ جم",
+      "unit": "علبة",
+      "price": 3.1,
+      "stock": "in",
+      "tags": [
+        "ماسك",
+        "طين",
+        "تنظيف عميق"
+      ],
+      "description": "ماسك طين للجلسات، يُستخدم مرة أو مرتين أسبوعيًا حسب نوع البشرة.",
+      "sample": true
+    },
+    {
+      "id": "k06",
+      "sku": "SKIN-PL-100",
+      "name": "مقشر إنزيمي - ١٠٠ مل",
+      "nameEn": "Enzyme Peel 100ml",
+      "category": "skin",
+      "subcategory": "ماسكات وتقشير",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١٠٠ مل",
+      "unit": "عبوة",
+      "price": 4.2,
+      "stock": "low",
+      "tags": [
+        "مقشر",
+        "تقشير",
+        "جلسات"
+      ],
+      "description": "مقشر إنزيمي لجلسات الوجه، يحتاج تدريبًا على مدة الترك والتخفيف.",
+      "sample": true
+    },
+    {
+      "id": "w01",
+      "sku": "WAX-BE-1000",
+      "name": "شمع إزالة شعر (حبيبات) - ١ كجم",
+      "nameEn": "Hard Wax Beads 1kg",
+      "category": "wax",
+      "subcategory": "شمع حبيبات",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١ كجم",
+      "unit": "كيس",
+      "price": 3.9,
+      "stock": "in",
+      "tags": [
+        "شمع",
+        "حبيبات",
+        "إزالة شعر"
+      ],
+      "description": "حبيبات شمع تُذاب في سخّان الشمع، تُستخدم مع شرائح أو بالطريقة الصلبة.",
+      "sample": true
+    },
+    {
+      "id": "w02",
+      "sku": "WAX-ST-20",
+      "name": "شرائح شمع جاهزة - ٢٠ شريحة",
+      "nameEn": "Wax Strips (20)",
+      "category": "wax",
+      "subcategory": "شرائح",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "٢٠ شريحة",
+      "unit": "علبة",
+      "price": 1.2,
+      "stock": "in",
+      "tags": [
+        "شرائح",
+        "شمع"
+      ],
+      "description": "شرائح جاهزة للاستخدام مرة واحدة، مناسبة للاستخدام المنزلي أيضًا.",
+      "sample": true
+    },
+    {
+      "id": "l01",
+      "sku": "LASH-TH-300",
+      "name": "خيط إزالة شعر - ٣٠٠ م",
+      "nameEn": "Threading Cotton 300m",
+      "category": "lashes",
+      "subcategory": "خيط",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "٣٠٠ م",
+      "unit": "بكرة",
+      "price": 1.4,
+      "stock": "in",
+      "tags": [
+        "خيط",
+        "حواجب",
+        "كون"
+      ],
+      "description": "بكرة خيط قطني للتشكيل والحواجب، تُستهلك بسرعة في الصالون.",
+      "sample": true
+    },
+    {
+      "id": "l02",
+      "sku": "LASH-EX-1",
+      "name": "رموش صناعية طبيعية - زوج",
+      "nameEn": "Natural False Lashes (pair)",
+      "category": "lashes",
+      "subcategory": "رموش صناعية",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "زوج واحد",
+      "unit": "علبة",
+      "price": 1.1,
+      "stock": "in",
+      "tags": [
+        "رموش",
+        "صناعية"
+      ],
+      "description": "رموش صناعية خفيفة بمظهر طبيعي، قابلة لإعادة الاستخدام مع العناية.",
+      "sample": true
+    },
+    {
+      "id": "p01",
+      "sku": "SPA-OIL-1000",
+      "name": "زيت مساج - ١ لتر",
+      "nameEn": "Massage Oil 1L",
+      "category": "spa",
+      "subcategory": "زيوت مساج",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١ لتر",
+      "unit": "عبوة بمضخة",
+      "price": 6.5,
+      "stock": "in",
+      "tags": [
+        "مساج",
+        "زيت",
+        "سبا"
+      ],
+      "description": "زيت مساج بقوام خفيف، مناسب لجلسات الجسم الطويلة.",
+      "sample": true
+    },
+    {
+      "id": "p02",
+      "sku": "SPA-SLT-1000",
+      "name": "ملح استحمام - ١ كجم",
+      "nameEn": "Bath Salt 1kg",
+      "category": "spa",
+      "subcategory": "أملاح",
+      "type": "consumable",
+      "audience": "both",
+      "brand": "",
+      "size": "١ كجم",
+      "unit": "كيس",
+      "price": 2.0,
+      "stock": "in",
+      "tags": [
+        "ملح",
+        "استحمام",
+        "سبا"
+      ],
+      "description": "ملح استحمام معطّر لجلسات الاسترخاء.",
+      "sample": true
+    },
+    {
+      "id": "t01",
+      "sku": "TOOL-DRY-2200",
+      "name": "مجفف شعر احترافي - ٢٢٠٠ واط",
+      "nameEn": "Professional Hair Dryer 2200W",
+      "category": "tools",
+      "subcategory": "مجففات",
+      "type": "tool",
+      "audience": "salon",
+      "brand": "",
+      "size": "٢٢٠٠ واط",
+      "unit": "قطعة",
+      "price": 24.5,
+      "stock": "in",
+      "tags": [
+        "مجفف",
+        "جهاز",
+        "صالون"
+      ],
+      "description": "مجفف بمحرك احترافي للاستخدام المتواصل، مع فوهتين.",
+      "sample": true
+    },
+    {
+      "id": "t02",
+      "sku": "TOOL-IRON",
+      "name": "مكواة شعر سيراميك",
+      "nameEn": "Ceramic Hair Straightener",
+      "category": "tools",
+      "subcategory": "مكاوي",
+      "type": "tool",
+      "audience": "salon",
+      "brand": "",
+      "size": "لوح ٢٥ مم",
+      "unit": "قطعة",
+      "price": 15.9,
+      "stock": "in",
+      "tags": [
+        "مكواة",
+        "فرد",
+        "جهاز"
+      ],
+      "description": "مكواة بألواح سيراميك وتحكم في الحرارة، مناسبة للاستخدام اليومي في الصالون.",
+      "sample": true
+    },
+    {
+      "id": "t03",
+      "sku": "TOOL-SCISSOR",
+      "name": "مقص حلاقة احترافي - ٦ بوصة",
+      "nameEn": "Professional Hair Scissors 6\"",
+      "category": "tools",
+      "subcategory": "مقصات",
+      "type": "tool",
+      "audience": "salon",
+      "brand": "",
+      "size": "٦ بوصة",
+      "unit": "قطعة",
+      "price": 12.0,
+      "stock": "low",
+      "tags": [
+        "مقص",
+        "حلاقة",
+        "أدوات"
+      ],
+      "description": "مقص ستانلس بمسمار ضبط، يُشحن في علبة واقية.",
+      "sample": true
+    },
+    {
+      "id": "t04",
+      "sku": "TOOL-COMB-10",
+      "name": "طقم أمشاط - ١٠ قطع",
+      "nameEn": "Comb Set (10 pcs)",
+      "category": "tools",
+      "subcategory": "فرش وأمشاط",
+      "type": "tool",
+      "audience": "both",
+      "brand": "",
+      "size": "١٠ قطع",
+      "unit": "طقم",
+      "price": 2.8,
+      "stock": "in",
+      "tags": [
+        "أمشاط",
+        "طقم"
+      ],
+      "description": "أمشاط بأحجام مختلفة للتصفيف والتقسيم.",
+      "sample": true
+    },
+    {
+      "id": "y01",
+      "sku": "HYG-TWL-12",
+      "name": "مناشف قطنية - حزمة ١٢",
+      "nameEn": "Cotton Towels (12)",
+      "category": "hygiene",
+      "subcategory": "مناشف",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١٢ قطعة",
+      "unit": "حزمة",
+      "price": 7.5,
+      "stock": "in",
+      "tags": [
+        "مناشف",
+        "قطن",
+        "صالون"
+      ],
+      "description": "مناشف قطنية قابلة للغسل وإعادة الاستخدام، مقاس صالون.",
+      "sample": true
+    },
+    {
+      "id": "y02",
+      "sku": "HYG-GLV-100",
+      "name": "قفازات لاتكس - علبة ١٠٠",
+      "nameEn": "Latex Gloves (100)",
+      "category": "hygiene",
+      "subcategory": "قفازات",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١٠٠ قطعة",
+      "unit": "علبة",
+      "price": 2.2,
+      "stock": "in",
+      "tags": [
+        "قفازات",
+        "نظافة",
+        "استهلاكي"
+      ],
+      "description": "قفازات للاستخدام مرة واحدة في الصبغات والتنظيف.",
+      "sample": true
+    },
+    {
+      "id": "y03",
+      "sku": "HYG-SAN-1000",
+      "name": "معقم أدوات - ١ لتر",
+      "nameEn": "Tool Sanitiser 1L",
+      "category": "hygiene",
+      "subcategory": "معقمات",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "١ لتر",
+      "unit": "عبوة",
+      "price": 3.6,
+      "stock": "in",
+      "tags": [
+        "معقم",
+        "أدوات",
+        "نظافة"
+      ],
+      "description": "معقم لتنظيف الأدوات بين العملاء، يُستخدم حسب التعليمات المدوّنة على العبوة.",
+      "sample": true
+    },
+    {
+      "id": "y04",
+      "sku": "HYG-CAP-50",
+      "name": "أغطية كراسي - ٥٠ قطعة",
+      "nameEn": "Chair Covers (50)",
+      "category": "hygiene",
+      "subcategory": "أغطية",
+      "type": "consumable",
+      "audience": "salon",
+      "brand": "",
+      "size": "٥٠ قطعة",
+      "unit": "علبة",
+      "price": 4.0,
+      "stock": "in",
+      "tags": [
+        "أغطية",
+        "كراسي",
+        "نظافة"
+      ],
+      "description": "أغطية كراسي للاستخدام مرة واحدة، تسهّل التنظيف بين العملاء.",
+      "sample": true
+    },
+    {
+      "id": "r01",
+      "sku": "RET-PRF-12",
+      "name": "عطر زيتي - ١٢ مل",
+      "nameEn": "Perfume Oil 12ml",
+      "category": "retail",
+      "subcategory": "عطور",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "١٢ مل",
+      "unit": "قارورة",
+      "price": 3.8,
+      "stock": "in",
+      "tags": [
+        "عطر",
+        "هدية"
+      ],
+      "description": "عطر زيتي بحجم صغير، مناسب للعرض على العميل عند الكاشير.",
+      "sample": true
+    },
+    {
+      "id": "r02",
+      "sku": "RET-HND-75",
+      "name": "كريم يدين - ٧٥ مل",
+      "nameEn": "Hand Cream 75ml",
+      "category": "retail",
+      "subcategory": "عناية منزلية",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "٧٥ مل",
+      "unit": "أنبوبة",
+      "price": 1.6,
+      "stock": "in",
+      "tags": [
+        "كريم يدين",
+        "عناية"
+      ],
+      "description": "كريم يدين سريع الامتصاص، يُباع بالقطعة للعميل.",
+      "sample": true
+    },
+    {
+      "id": "r03",
+      "sku": "RET-GIFT-1",
+      "name": "طقم هدية عناية",
+      "nameEn": "Care Gift Set",
+      "category": "retail",
+      "subcategory": "هدايا",
+      "type": "retail",
+      "audience": "individual",
+      "brand": "",
+      "size": "٣ قطع",
+      "unit": "علبة هدية",
+      "price": 8.9,
+      "stock": "in",
+      "tags": [
+        "هدية",
+        "طقم"
+      ],
+      "description": "علبة هدية تضم ثلاثة منتجات عناية صغيرة.",
+      "sample": true
+    }
+  ]
+}
