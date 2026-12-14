@@ -213,6 +213,12 @@
     return '<div class="product-grid">' + products.map(productCard).join("") + "</div>";
   }
 
+  function liveCategories() {
+    return catalog.categories.filter(function (c) {
+      return catalog.products.some(function (p) { return p.category === c.id; });
+    });
+  }
+
   function categoryCard(cat) {
     var n = catalog.products.filter(function (p) { return p.category === cat.id; }).length;
     return (
@@ -242,7 +248,7 @@
 
         '<section class="section">' +
           '<div class="section-head"><h2>الفئات</h2><a href="#/c">كل الفئات</a></div>' +
-          '<div class="cat-grid">' + catalog.categories.slice(0, 6).map(categoryCard).join("") + "</div>" +
+          '<div class="cat-grid">' + liveCategories().slice(0, 6).map(categoryCard).join("") + "</div>" +
         "</section>" +
 
         '<section class="section">' +
@@ -278,7 +284,7 @@
       '<div class="wrap">' +
         '<nav class="crumbs"><a href="#/">الرئيسية</a><span aria-hidden="true">/</span><span>الفئات</span></nav>' +
         '<div class="page-head"><h1>كل الفئات</h1><p>' + list.length + " منتج في الكتالوج الحالي.</p></div>" +
-        '<div class="cat-grid">' + catalog.categories.map(categoryCard).join("") + "</div>" +
+        '<div class="cat-grid">' + liveCategories().map(categoryCard).join("") + "</div>" +
       "</div>"
     );
   }
