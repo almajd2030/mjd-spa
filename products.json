@@ -2108,7 +2108,7 @@
    ],
    "description": "من Dabur، الرموش والحواجب.",
    "sample": false,
-   "image": null
+   "image": "images/la101.jpg"
   },
   {
    "id": "ha102",
@@ -2132,7 +2132,7 @@
    ],
    "description": "من Dabur، العناية بالشعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha102.jpg"
   },
   {
    "id": "la103",
@@ -2180,7 +2180,7 @@
    ],
    "description": "من Dabur، العناية بالشعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha104.jpg"
   },
   {
    "id": "ha105",
@@ -2420,7 +2420,7 @@
    ],
    "description": "من Dabur، سيروم شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha114.jpg"
   },
   {
    "id": "ha115",
@@ -2444,7 +2444,7 @@
    ],
    "description": "من Dabur، سيروم شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha115.jpg"
   },
   {
    "id": "ha116",
@@ -2468,7 +2468,7 @@
    ],
    "description": "من Dabur، سيروم شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha116.jpg"
   },
   {
    "id": "ha117",
