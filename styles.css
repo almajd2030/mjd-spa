@@ -395,7 +395,7 @@ main:focus { outline: none; }
 .product > * { min-width: 0; }
 .product__art {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   border-radius: 20px;
   border: 1px solid var(--line);
   background: linear-gradient(150deg, #F7EDE7 0%, #EBDAD3 100%);
