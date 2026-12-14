@@ -1178,11 +1178,7 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "imageSource": {
-    "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/hydrating-cleanser-latest/hydrating-cleanser-473ml/hydrating-cleanser-473ml-1-lg.jpg?rev=-1",
-    "page": "https://www.cerave.co.uk/skincare/cleansers/hydrating-cleanser",
-    "readOn": "2026-12-14"
-   },
+   "imageSource": "https://www.ceravearabia.com/en/skincare/cleansers/hydrating-facial-cleanser",
    "sample": false,
    "image": "images/sk047.jpg"
   },
@@ -1232,11 +1228,7 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، غسول.",
-   "imageSource": {
-    "url": "https://www.cerave.co.uk/-/media/project/loreal/brand-sites/cerave/emea/uk/products/foaming-cleanser/foaming-cleanser-473ml/foaming-cleanser-473ml-1-lg.jpg?rev=-1",
-    "page": "https://www.cerave.co.uk/skincare/cleansers/foaming-cleanser",
-    "readOn": "2026-12-14"
-   },
+   "imageSource": "https://www.ceravearabia.com/en/skincare/cleansers/foaming-facial-cleanser",
    "sample": false,
    "image": "images/sk049.jpg"
   },
@@ -1336,9 +1328,9 @@
     "العناية بالبشرة"
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
-   "imageSource": null,
+   "imageSource": "https://www.ceravearabia.com/en/skincare/moisturizers/moisturizing-cream",
    "sample": false,
-   "image": null
+   "image": "images/sk059.jpg"
   },
   {
    "id": "ha060",
