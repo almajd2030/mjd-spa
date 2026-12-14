@@ -165,7 +165,7 @@
    "subcategory": "سيروم وجه",
    "type": "retail",
    "audience": "both",
-   "brand": "",
+   "brand": "The Ordinary",
    "size": "30 مل",
    "unit": "عبوة",
    "price": 4.0,
@@ -173,12 +173,13 @@
    "stock": "in",
    "tags": [
     "Facial Serum",
-    "العناية بالبشرة"
+    "العناية بالبشرة",
+    "The Ordinary"
    ],
    "description": "سيروم وجه.",
-   "imageSource": null,
+   "imageSource": "https://theordinary.com/en-us/caffeine-solution-5-egcg-eye-serum-100412.html",
    "sample": false,
-   "image": null
+   "image": "images/sk002.jpg"
   },
   {
    "id": "sk003",
@@ -189,7 +190,7 @@
    "subcategory": "سيروم وجه",
    "type": "consumable",
    "audience": "both",
-   "brand": "",
+   "brand": "The Ordinary",
    "size": "30 مل",
    "unit": "عبوة",
    "price": 4.1,
@@ -197,12 +198,13 @@
    "stock": "in",
    "tags": [
     "Facial Serum",
-    "العناية بالبشرة"
+    "العناية بالبشرة",
+    "The Ordinary"
    ],
    "description": "سيروم وجه.",
-   "imageSource": null,
+   "imageSource": "https://theordinary.com/en-us/aha-30-bha-2-peeling-solution-exfoliator-100400.html",
    "sample": false,
-   "image": null
+   "image": "images/sk003.jpg"
   },
   {
    "id": "sk004",
@@ -213,7 +215,7 @@
    "subcategory": "سيروم وجه",
    "type": "retail",
    "audience": "both",
-   "brand": "",
+   "brand": "The Ordinary",
    "size": "30 مل",
    "unit": "عبوة",
    "price": 4.1,
@@ -221,12 +223,13 @@
    "stock": "in",
    "tags": [
     "Facial Serum",
-    "العناية بالبشرة"
+    "العناية بالبشرة",
+    "The Ordinary"
    ],
    "description": "سيروم وجه.",
-   "imageSource": null,
+   "imageSource": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
    "sample": false,
-   "image": null
+   "image": "images/sk004.jpg"
   },
   {
    "id": "sk005",
@@ -615,30 +618,6 @@
    "subcategory": "سيروم شعر",
    "type": "retail",
    "audience": "both",
-   "brand": "",
-   "size": "60 مل",
-   "unit": "عبوة",
-   "price": 9.5,
-   "currency": "OMR",
-   "stock": "in",
-   "tags": [
-    "Hair Serum",
-    "العناية بالشعر"
-   ],
-   "description": "سيروم شعر.",
-   "imageSource": null,
-   "sample": false,
-   "image": null
-  },
-  {
-   "id": "ha024",
-   "sku": "THE-024",
-   "name": "سيروم متعدد الببتيدات لكثافة الشعر من ذا أورديناري – 60 مل",
-   "nameEn": "سيروم متعدد الببتيدات لكثافة الشعر من ذا أورديناري – 60 مل",
-   "category": "hair",
-   "subcategory": "العناية بالشعر",
-   "type": "retail",
-   "audience": "both",
    "brand": "The Ordinary",
    "size": "60 مل",
    "unit": "عبوة",
@@ -646,11 +625,11 @@
    "currency": "OMR",
    "stock": "in",
    "tags": [
-    "the ordinary",
-    "The Ordinary",
-    "العناية بالشعر"
+    "Hair Serum",
+    "العناية بالشعر",
+    "The Ordinary"
    ],
-   "description": "من The Ordinary، العناية بالشعر.",
+   "description": "سيروم شعر.",
    "imageSource": null,
    "sample": false,
    "image": null
