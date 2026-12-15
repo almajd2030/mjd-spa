@@ -629,7 +629,7 @@
    ],
    "description": "من CeraVe، غسول.",
    "sample": false,
-   "image": null
+   "image": "images/sk026.jpg"
   },
   {
    "id": "sk027",
@@ -653,7 +653,7 @@
    ],
    "description": "من CeraVe، مرطبات وكريمات.",
    "sample": false,
-   "image": null
+   "image": "images/sk027.jpg"
   },
   {
    "id": "sk028",
@@ -749,7 +749,7 @@
    ],
    "description": "من CeraVe، غسول.",
    "sample": false,
-   "image": null
+   "image": "images/sk032.jpg"
   },
   {
    "id": "sk033",
@@ -1084,7 +1084,7 @@
    ],
    "description": "من CeraVe، العناية بالبشرة.",
    "sample": false,
-   "image": null
+   "image": "images/sk048.jpg"
   },
   {
    "id": "sk049",
@@ -1180,7 +1180,7 @@
    ],
    "description": "من CeraVe، غسول.",
    "sample": false,
-   "image": null
+   "image": "images/sk056.jpg"
   },
   {
    "id": "sk059",
@@ -1228,7 +1228,7 @@
    ],
    "description": "من CeraVe، العناية بالشعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha060.jpg"
   },
   {
    "id": "ha061",
