@@ -557,7 +557,7 @@
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
    "sample": false,
-   "image": null
+   "image": "images/sk022.jpg"
   },
   {
    "id": "ha023",
@@ -581,7 +581,7 @@
    ],
    "description": "سيروم شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha023.jpg"
   },
   {
    "id": "sk025",
@@ -2158,7 +2158,7 @@
    ],
    "description": "من Dabur، الرموش والحواجب.",
    "sample": false,
-   "image": null
+   "image": "images/la103.jpg"
   },
   {
    "id": "ha104",
