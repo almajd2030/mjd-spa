@@ -388,7 +388,8 @@
     "العناية بالبشرة"
    ],
    "description": "من The Ordinary، العناية بالبشرة.",
-   "sample": false
+   "sample": false,
+   "image": "images/sk013.jpg"
   },
   {
    "id": "sk014",
@@ -435,7 +436,8 @@
     "The Ordinary"
    ],
    "description": "من The Ordinary، الأدوات والأجهزة.",
-   "sample": false
+   "sample": false,
+   "image": "images/to015.jpg"
   },
   {
    "id": "to018",
@@ -1633,7 +1635,7 @@
    ],
    "description": "من Bioderma، الأدوات والأجهزة.",
    "sample": false,
-   "image": null
+   "image": "images/to077.jpg"
   },
   {
    "id": "sp079",
@@ -2084,7 +2086,7 @@
    ],
    "description": "من Dabur، زيت شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha100.jpg"
   },
   {
    "id": "la101",
@@ -2324,7 +2326,7 @@
    ],
    "description": "من Dabur، ماسك شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha110.jpg"
   },
   {
    "id": "ha111",
@@ -2372,7 +2374,7 @@
    ],
    "description": "من Dabur، ماسك شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha112.jpg"
   },
   {
    "id": "ha113",
@@ -2396,7 +2398,7 @@
    ],
    "description": "من Dabur، ماسك شعر.",
    "sample": false,
-   "image": null
+   "image": "images/ha113.jpg"
   },
   {
    "id": "ha114",
@@ -2684,7 +2686,7 @@
    ],
    "description": "من lady speed stick، مزيل عرق.",
    "sample": false,
-   "image": null
+   "image": "images/re125.jpg"
   },
   {
    "id": "re126",
@@ -2732,7 +2734,7 @@
    ],
    "description": "من lady speed stick، مزيل عرق.",
    "sample": false,
-   "image": null
+   "image": "images/re127.jpg"
   },
   {
    "id": "sp128",
