@@ -181,7 +181,7 @@ main:focus { outline: none; }
 .btn--ghost:hover { background: var(--brand-soft); }
 .btn--block { width: 100%; }
 .btn--sm { min-height: 40px; padding: 0 14px; font-size: .85rem; }
-.btn--wa { background: #1F7A45; }
+.btn--wa { background: #1F7A45; color: #FFFFFF; }
 .btn--wa:hover { background: #175F36; }
 .btn--danger { background: var(--danger); }
 .btn--danger:hover { background: #7E1A17; }
