@@ -82,8 +82,8 @@
     star: '<path d="m12 4 2.4 5 5.6.8-4 4 1 5.6-5-2.7-5 2.7 1-5.6-4-4 5.6-.8z"/>'
   };
 
-  function icon(key) {
-    return '<svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[key] || ICONS.box) + "</svg>";
+  function icon(key, cls) {
+    return '<svg class="' + (cls || "i") + '" viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[key] || ICONS.box) + "</svg>";
   }
 
   /* --------------------------------- الحالة --------------------------------- */

@@ -850,12 +850,17 @@ body.is-en .p-card__name, body.is-en .admin-row__name { line-height: 1.4; }
 .circle__icon {
   display: grid; place-items: center;
   width: 62px; height: 62px; border-radius: 50%;
-  background: var(--surface); border: 1px solid var(--line);
+  background: rgba(201, 149, 42, .12); border: 1px solid rgba(201, 149, 42, .38);
   color: var(--accent); box-shadow: var(--shadow);
 }
-.circle__icon svg { width: 26px; height: 26px; }
-.circle__name { font-size: .72rem; font-weight: 600; line-height: 1.3; }
-.circle__count { font-size: .64rem; color: var(--ink-soft); }
+.circle__icon svg { width: 27px; height: 27px; stroke-width: 2.1; }
+.circle { align-content: start; }
+.circle__name {
+  font-size: .72rem; font-weight: 600; line-height: 1.3;
+  min-height: 2.6em; display: flex; align-items: center; justify-content: center;
+  unicode-bidi: plaintext;
+}
+.circle__count { font-size: .64rem; color: var(--ink-soft); margin-block-start: 2px; }
 
 .section--tint { background: var(--surface-2); border: 1px solid var(--line); border-radius: 20px; padding: 16px 14px; }
 .section-sub { font-size: .82rem; color: var(--ink-soft); margin-block: -6px 12px; }
