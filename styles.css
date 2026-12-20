@@ -99,7 +99,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .header-inner {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr auto auto;
   align-items: center;
   gap: 10px;
   min-height: var(--header-h);
@@ -727,6 +727,7 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 
 .lang-btn {
   display: grid; place-items: center;
+  justify-self: end;
   min-width: 40px; height: 34px; padding: 0 8px;
   border-radius: 999px;
   border: 1px solid var(--line);
