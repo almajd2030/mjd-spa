@@ -655,6 +655,7 @@
             '<div class="field"><label for="orderAddress">' + esc(t("المدينة / العنوان (اختياري)")) + '</label><input id="orderAddress" name="address" autocomplete="street-address" placeholder="' + esc(t("مثال: مسقط، الخوير")) + '"></div>' +
             '<div class="field"><label for="orderNotes">' + esc(t("ملاحظات (اختياري)")) + '</label><textarea id="orderNotes" name="notes" placeholder="' + esc(t("وقت مناسب للتوصيل أو أي تفاصيل")) + '"></textarea></div>' +
             '<button class="btn btn--wa btn--block" type="submit" id="orderSendBtn">' + esc(t("أرسل الطلب على واتساب")) + "</button>" +
+            (remote.payment_link ? '<a class="btn btn--ghost btn--block" href="' + esc(remote.payment_link) + '" target="_blank" rel="noopener">' + esc(I.lang() === "en" ? "Pay online (Thawani)" : "ادفع أونلاين (ثواني)") + "</a>" : "") +
           "</form>" +
         "</div>" +
       "</div>"
@@ -832,6 +833,25 @@
     if (langBtn) langBtn.textContent = I.lang() === "en" ? "ع" : "EN";
     var year = document.getElementById("year");
     if (year) year.textContent = new Date().getFullYear();
+
+    // بيانات التواصل والسياسة كلها من إعدادات الإدارة
+    var contact = document.getElementById("footerContact");
+    if (contact) {
+      var bits = [];
+      if (remote.contact_address) bits.push(remote.contact_address);
+      if (remote.contact_phone) bits.push((I.lang() === "en" ? "WhatsApp " : "واتساب ") + '<span dir="ltr">' + esc(remote.contact_phone) + "</span>");
+      if (!bits.length) bits.push("من البريمي، سلطنة عُمان");
+      contact.innerHTML = bits.join(" · ");
+    }
+    var social = document.getElementById("footerSocial");
+    if (social) {
+      var links = [];
+      if (remote.instagram_url) links.push('<a href="' + esc(remote.instagram_url) + '" target="_blank" rel="noopener">Instagram</a>');
+      if (remote.maroof_url) links.push('<a href="' + esc(remote.maroof_url) + '" target="_blank" rel="noopener">' + (I.lang() === "en" ? "Maroof Oman" : "معروف عُمان") + "</a>");
+      social.innerHTML = links.join(" ");
+    }
+    var policy = document.getElementById("footerPolicy");
+    if (policy) policy.textContent = remote.policy_text || (I.lang() === "en" ? "" : "");
   }
 
   function loadData() {

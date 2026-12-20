@@ -260,6 +260,14 @@
           field(t("شحن مجاني فوق (ر.ع.)"), "free_shipping_over", s.free_shipping_over || "15.000", { type: "number", step: "0.001", inputmode: "decimal" }) +
         "</div>" +
         field(t("مدة التوصيل المكتوبة للعميل"), "delivery_note", s.delivery_note || "من 24 إلى 72 ساعة داخل سلطنة عُمان") +
+        '<div class="panel"><h3>' + esc(t("التواصل والروابط")) + "</h3>" +
+          field(t("رقم التواصل"), "contact_phone", s.contact_phone || "+968 9797 0250", { inputmode: "tel" }) +
+          field(t("العنوان"), "contact_address", s.contact_address || "البريمي، سلطنة عُمان") +
+          field(t("رابط انستجرام"), "instagram_url", s.instagram_url || "", { placeholder: "https://instagram.com/..." }) +
+          field(t("رابط معروف عُمان"), "maroof_url", s.maroof_url || "", { placeholder: "https://maroof.om/..." }) +
+          field(t("رابط الدفع الإلكتروني (ثواني)"), "payment_link", s.payment_link || "", { placeholder: "https://..." }) +
+        "</div>" +
+        '<div class="field"><label for="f_policy_text">' + esc(t("نص السياسة (استبدال وتوصيل)")) + '</label><textarea id="f_policy_text" name="policy_text">' + esc(s.policy_text || "") + "</textarea></div>" +
         '<div class="panel"><h3>' + esc(t("مناطق التوصيل وأسعارها")) + '</h3>' +
           '<p class="hint">' + esc(t("كل صف منطقة: الاسم، سعر الشحن بالريال، ومدة التوصيل المكتوبة للعميل.")) + "</p>" +
           '<div id="zoneRows">' + zoneRowsHtml() + "</div>" +
