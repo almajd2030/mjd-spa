@@ -323,7 +323,7 @@ main:focus { outline: none; }
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
   padding-block-start: 6px;
 }
-.price { font-weight: 700; font-size: .95rem; color: #1F170E; font-variant-numeric: tabular-nums; }
+.price { font-weight: 700; font-size: .95rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .price--muted { font-size: .8rem; font-weight: 600; color: var(--ink-soft); }
 .price__cur { font-size: .72rem; font-weight: 500; color: var(--ink-soft); }
 .add-btn {
@@ -379,7 +379,7 @@ main:focus { outline: none; }
 .product__art img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; background: #FFFFFF; border-radius: 20px; mix-blend-mode: multiply; }
 .product h1 { font-size: 1.28rem; unicode-bidi: plaintext; text-align: start; overflow-wrap: anywhere; }
 .product__sku { font-size: .74rem; color: var(--ink-soft); margin-block-start: 4px; }
-.product__price { margin-block-start: 12px; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; color: #1F170E; }
+.product__price { margin-block-start: 12px; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }
 .product__desc { margin-block-start: 10px; font-size: .9rem; color: var(--ink-soft); }
 
 .spec { width: 100%; border-collapse: collapse; margin-block-start: 14px; font-size: .84rem; }
