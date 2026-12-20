@@ -608,7 +608,7 @@
           "</a>" +
           "<div>" +
             '<a class="cart-item__name" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(pName(p)) + "</a>" +
-            '<p class="cart-item__meta">' + esc(l.variant ? (L ? (l.variant.labelEn || l.variant.label) : l.variant.label) : (p.size || "")) + " · " + esc(money(l.unit)) + "</p>" +
+            '<p class="cart-item__meta"><bdi>' + esc(l.variant ? (L ? (l.variant.labelEn || l.variant.label) : l.variant.label) : (p.size || "")) + "</bdi> · <bdi>" + esc(money(l.unit)) + "</bdi></p>" +
             (l.free > 0 ? '<p class="cart-item__gift">' + esc(t("هدية")) + ": " + l.free + "</p>" : "") +
             '<div class="qty" style="margin-block-start:8px">' +
               '<button type="button" data-action="qty" data-idx="' + idx + '" data-delta="-1" aria-label="-">−</button>' +
