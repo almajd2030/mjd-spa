@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MJD SPA — تم نقل المتجر</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px;
+    background: #140A08; color: #E9DCC6;
+    font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+    text-align: center;
+  }
+  .card { max-width: 520px; width: 100%; }
+  .mark { font-size: 13px; letter-spacing: .32em; color: #C9A227; margin-bottom: 22px; }
+  h1 { font-size: 24px; line-height: 1.5; margin: 0 0 14px; font-weight: 700; }
+  p { font-size: 15px; line-height: 1.9; margin: 0 0 22px; color: #B9AC97; }
+  a.btn {
+    display: inline-block; padding: 13px 26px; border-radius: 10px; text-decoration: none;
+    background: #C9A227; color: #140A08; font-weight: 700; font-size: 15px;
+  }
+  .en { direction: ltr; text-align: center; margin-top: 26px; font-size: 13px; color: #8C8070; line-height: 1.7; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="mark">MJD SPA</div>
+    <h1>المتجر انتقل إلى عنوان جديد</h1>
+    <p>هذه الصفحة لم تعد تعرض المتجر. المتجر يعمل الآن على العنوان الجديد أدناه، وسيتم تحويلك إليه تلقائيًا.</p>
+    <a class="btn" href="https://mjd-spa.netlify.app/">فتح المتجر</a>
+    <div class="en">The store has moved to a new address and now runs at mjd-spa.netlify.app. You will be redirected automatically.</div>
+  </div>
+<script>
+  (function () {
+    var dest = "https://mjd-spa.netlify.app/";
+    setTimeout(function () { location.replace(dest); }, 1800);
+  })();
+</script>
+</body>
+</html>
