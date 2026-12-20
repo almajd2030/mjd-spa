@@ -327,32 +327,124 @@
     }).join("") + "</div>";
   }
 
-  function renderHome() {
-    var best = catalog.products.filter(function (p) { return p.badge === "best"; }).slice(0, 8);
+  function heroSection() {
+    var over = num("free_shipping_over", 25);
+    var offer = remote.offer_b2g1_all === "true" || catalog.products.some(function (p) { return p.offer_b2g1; });
+    var L = I.lang() === "en";
+    return '<section class="hero">' +
+      '<div class="hero__copy">' +
+        (offer ? '<span class="hero__pill">' + esc(L ? "Limited offer" : "عرض محدود") + " ✦</span>" : "") +
+        "<h1>" + esc(L ? "Buy 2 and the third is a gift" : "اشتري ٢ والتالت هدية") + "</h1>" +
+        "<p>" + esc(L
+          ? "Cosmetics and salon supplies in Oman, shipped from Al Buraimi. Cash on delivery, free shipping over " + money(over) + "."
+          : "مستحضرات تجميل ومستلزمات صالونات في سلطنة عُمان، من البريمي. الدفع عند الاستلام، وشحن مجاني فوق " + money(over) + ".") + "</p>" +
+        '<form class="hero-form" role="search" id="heroSearch">' +
+          '<label class="sr-only" for="heroSearchInput">' + esc(t("ابحث في المتجر")) + "</label>" +
+          '<input id="heroSearchInput" type="search" name="q" placeholder="' + esc(t("ابحث عن منتج أو فئة")) + '" autocomplete="off" enterkeyhint="search">' +
+          '<button class="btn" type="submit">' + esc(t("ابحث")) + "</button>" +
+        "</form>" +
+        '<div class="hero__cta">' +
+          '<a class="btn" href="#/c">' + esc(L ? "Shop the offer" : "تسوّق العرض") + "</a>" +
+          '<span class="hero__chip">' + icon("truck") + esc(L ? "24–72 hours" : "من 24 إلى 72 ساعة") + "</span>" +
+        "</div>" +
+      "</div>" +
+      '<div class="hero__art">' + icon("gift") + '<span class="hero__stamp">2+1</span></div>' +
+    "</section>";
+  }
+
+  function categoryCircles() {
+    var list = liveCategories().slice(0, 8);
+    return '<section class="section"><div class="section-head"><h2>' + esc(t("الفئات")) + '</h2><a href="#/c">' + esc(t("كل الفئات")) + "</a></div>" +
+      '<div class="circles">' + list.map(function (c) {
+        var n = catalog.products.filter(function (p) { return p.category === c.id; }).length;
+        return '<a class="circle" href="#/c/' + encodeURIComponent(c.id) + '">' +
+          '<span class="circle__icon">' + icon(c.icon || c.id) + "</span>" +
+          '<span class="circle__name">' + esc(cName(c.id)) + "</span>" +
+          '<span class="circle__count">' + n + "</span></a>";
+      }).join("") + "</div></section>";
+  }
+
+  function offersSection() {
     var bundles = catalog.products.filter(function (p) { return p.is_bundle; }).slice(0, 4);
+    if (!bundles.length) return "";
+    return '<section class="section section--tint"><div class="section-head"><h2>' + esc(I.lang() === "en" ? "MJD offers" : "عروض MJD") +
+      '</h2><a href="#/c">' + esc(t("عرض الكل")) + "</a></div>" +
+      '<p class="section-sub">' + esc(I.lang() === "en" ? "Bundles at one price — the gift and the saving are ours." : "باكدجات بسعر واحد — الهدية والتوفير علينا.") + "</p>" +
+      '<div class="offer-grid">' + bundles.map(function (p) {
+        var items = (p.bundle_items || []).length;
+        return '<a class="offer-card" href="#/p/' + encodeURIComponent(p.id) + '">' +
+          '<span class="offer-card__tag">' + esc(t("باكدج")) + "</span>" +
+          '<div class="offer-card__art">' + (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy">' : icon(p.category)) + "</div>" +
+          '<h3>' + esc(pName(p)) + "</h3>" +
+          '<p class="offer-card__meta">' + items + " " + esc(I.lang() === "en" ? "items" : "قطع") + " · " + esc(money(p.price)) + "</p>" +
+        "</a>";
+      }).join("") + "</div></section>";
+  }
+
+  function whySection() {
+    var L = I.lang() === "en";
+    var rows = L ? [
+      ["Shipped from Al Buraimi", "Local stock, packed and sent from Al Buraimi governorate."],
+      ["Cash on delivery", "No card needed. Pay the courier when the order arrives."],
+      ["24–72 hours", "Honest timing for every governorate, shown before you send."],
+      ["Salon and home", "Bulk sizes for salons, personal sizes for home."]
+    ] : [
+      ["من البريمي", "بضاعة محلية تُحزم وتُشحن من محافظة البريمي."],
+      ["الدفع عند الاستلام", "مفيش بطاقة. تدفع للمندوب لما الطلب يوصل."],
+      ["من 24 إلى 72 ساعة", "مدة حقيقية لكل محافظة، بتظهر قبل ما تبعت الطلب."],
+      ["للصالونات والبيت", "أحجام كبيرة للصالونات وأحجام شخصية للبيت."]
+    ];
+    return '<section class="section section--tint"><div class="section-head"><h2>' + esc(L ? "Why MJD" : "لماذا MJD") + "</h2></div>" +
+      '<div class="why">' + rows.map(function (r) {
+        return '<div class="why__item"><h3>' + esc(r[0]) + "</h3><p>" + esc(r[1]) + "</p></div>";
+      }).join("") + "</div></section>";
+  }
+
+  function faqSection() {
+    var L = I.lang() === "en";
+    var rows = L ? [
+      ["When will my order arrive?", "Delivery takes 24 to 72 hours inside Oman, depending on the governorate."],
+      ["How do I pay?", "Cash on delivery. No card and no online payment needed."],
+      ["Where do you ship from?", "From Al Buraimi governorate, on the UAE border."],
+      ["Can I return an item?", "Yes, within 3 days for unopened products."],
+      ["How do I place an order?", "Add what you want to the cart, then send the order on WhatsApp."]
+    ] : [
+      ["متى يوصل طلبي؟", "التوصيل من 24 إلى 72 ساعة داخل سلطنة عُمان، حسب المحافظة."],
+      ["كيف أدفع؟", "الدفع عند الاستلام. مفيش بطاقة ولا دفع أونلاين."],
+      ["من وين تشحنون؟", "من محافظة البريمي، على الحدود مع الإمارات."],
+      ["أقدر أرجّع منتج؟", "أيوه، خلال 3 أيام للمنتجات غير المفتوحة."],
+      ["كيف أطلب؟", "أضف اللي عايزه للسلة، وبعدها أرسل الطلب على واتساب."]
+    ];
+    return '<section class="section"><div class="section-head"><h2>' + esc(L ? "Questions people ask" : "أسئلة يسألها الجميع") + "</h2></div>" +
+      '<div class="faq">' + rows.map(function (r, i) {
+        return '<details class="faq__item"' + (i === 0 ? " open" : "") + "><summary>" + esc(r[0]) + "</summary><p>" + esc(r[1]) + "</p></details>";
+      }).join("") + "</div></section>";
+  }
+
+  function shipStrip() {
+    var L = I.lang() === "en";
+    var over = num("free_shipping_over", 25);
+    return '<section class="ship-strip">' +
+      '<div class="ship-strip__item">' + icon("truck") + "<span>" + esc(L ? "From Al Buraimi · 24–72 hours" : "من البريمي · من 24 إلى 72 ساعة") + "</span></div>" +
+      '<div class="ship-strip__item">' + icon("cash") + "<span>" + esc(t("الدفع عند الاستلام")) + "</span></div>" +
+      '<div class="ship-strip__item">' + icon("box") + "<span>" + esc(L ? "Free shipping over " : "شحن مجاني فوق ") + esc(money(over)) + "</span></div>" +
+    "</section>";
+  }
+
+  function renderHome() {
+    var best = catalog.products.filter(function (p) { return p.badge === "best" && !p.is_bundle; }).slice(0, 8);
     var featured = catalog.products.filter(function (p) { return !p.is_bundle; }).slice(0, 8);
+    var list = best.length ? best : featured;
     return (
       '<div class="wrap">' +
-        '<section class="hero">' +
-          "<h1>" + esc(t("كل ما يحتاجه الصالون، وكل ما تبحث عنه للعناية اليومية")) + "</h1>" +
-          "<p>" + esc(t("مستحضرات تجميل ومستلزمات صالونات في سلطنة عُمان")) + "</p>" +
-          '<form class="hero-form" role="search" id="heroSearch">' +
-            '<label class="sr-only" for="heroSearchInput">' + esc(t("ابحث في المتجر")) + "</label>" +
-            '<input id="heroSearchInput" type="search" name="q" placeholder="' + esc(t("ابحث عن منتج أو فئة")) + '" autocomplete="off" enterkeyhint="search">' +
-            '<button class="btn" type="submit">' + esc(t("ابحث")) + "</button>" +
-          "</form>" +
-        "</section>" +
-        trustStrip() +
-        (best.length ? '<section class="section"><div class="section-head"><h2>' + esc(t("الأكثر مبيعاً")) + '</h2><a href="#/c">' + esc(t("عرض الكل")) + "</a></div>" + grid(best) + "</section>" : "") +
-        (bundles.length ? '<section class="section"><div class="section-head"><h2>' + esc(t("باكدج")) + '</h2><a href="#/c">' + esc(t("عرض الكل")) + "</a></div>" + grid(bundles) + "</section>" : "") +
-        '<section class="section"><div class="section-head"><h2>' + esc(t("الفئات")) + '</h2><a href="#/c">' + esc(t("كل الفئات")) + "</a></div>" +
-          '<div class="cat-grid">' + liveCategories().slice(0, 6).map(categoryCard).join("") + "</div></section>" +
-        '<section class="section"><div class="section-head"><h2>' + esc(t("تسوّق حسب نوع العميل")) + "</h2></div>" +
-          '<div class="audience-grid">' +
-            '<a class="audience-card" href="#/c?aud=salon"><div><h3>' + esc(t("لأصحاب الصالونات")) + "</h3><p>" + esc(t("مستهلكات بالعبوات الكبيرة، أدوات وأجهزة، ومستلزمات النظافة اليومية.")) + '</p></div><span class="go">' + esc(t("تصفّح")) + " →</span></a>" +
-            '<a class="audience-card" href="#/c?aud=individual"><div><h3>' + esc(t("للأفراد")) + "</h3><p>" + esc(t("منتجات عناية منزلية وهدايا، بالحجم الشخصي.")) + '</p></div><span class="go">' + esc(t("تصفّح")) + " →</span></a>" +
-          "</div></section>" +
+        heroSection() +
+        categoryCircles() +
+        offersSection() +
+        '<section class="section"><div class="section-head"><h2>' + esc(t("الأكثر مبيعاً")) + '</h2><a href="#/c">' + esc(t("عرض الكل")) + "</a></div>" + grid(list) + "</section>" +
+        shipStrip() +
+        whySection() +
         '<section class="section"><div class="section-head"><h2>' + esc(t("منتجات في الكتالوج")) + '</h2><a href="#/c">' + esc(t("عرض الكل")) + "</a></div>" + grid(featured) + "</section>" +
+        faqSection() +
       "</div>"
     );
   }
@@ -364,8 +456,8 @@
     var list = catalog.products.filter(function (p) { return !aud || p.audience === aud || p.audience === "both"; });
     return (
       '<div class="wrap">' +
-        '<nav class="crumbs"><a href="#/">' + esc(t("الرئيسية")) + '</a><span aria-hidden="true">/</span><span>' + esc(t("الفئات")) + "</span></nav>" +
-        '<div class="page-head"><h1>' + esc(t("كل الفئات")) + "</h1><p>" + list.length + " " + esc(t("منتج")) + "</p></div>" +
+        '<section class="page-banner"><nav class="crumbs crumbs--onbanner"><a href="#/">' + esc(t("الرئيسية")) + '</a><span aria-hidden="true">/</span><span>' + esc(t("الفئات")) + "</span></nav>" +
+        "<h1>" + esc(t("كل الفئات")) + "</h1><p>" + list.length + " " + esc(t("منتج")) + " · " + esc(I.lang() === "en" ? "shipped from Al Buraimi" : "من البريمي، سلطنة عُمان") + "</p></section>" +
         '<div class="cat-grid">' + liveCategories().map(categoryCard).join("") + "</div>" +
       "</div>"
     );
@@ -394,10 +486,12 @@
 
     return (
       '<div class="wrap">' +
-        '<nav class="crumbs"><a href="#/">' + esc(t("الرئيسية")) + '</a><span aria-hidden="true">/</span>' +
-          '<a href="#/c">' + esc(t("الفئات")) + '</a><span aria-hidden="true">/</span><span>' + esc(cName(catId)) + "</span></nav>" +
-        '<div class="page-head"><h1>' + esc(cName(catId)) + "</h1>" +
-          "<p>" + esc(cat && cat.note && I.lang() !== "en" ? cat.note : "") + "</p></div>" +
+        '<section class="page-banner">' +
+          '<nav class="crumbs crumbs--onbanner"><a href="#/">' + esc(t("الرئيسية")) + '</a><span aria-hidden="true">/</span>' +
+            '<a href="#/c">' + esc(t("الفئات")) + '</a><span aria-hidden="true">/</span><span>' + esc(cName(catId)) + "</span></nav>" +
+          "<h1>" + esc(cName(catId)) + "</h1>" +
+          "<p>" + esc(cat && cat.note && I.lang() !== "en" ? cat.note : (I.lang() === "en" ? "" : "منتجات هذه الفئة من البريمي، والدفع عند الاستلام.")) + "</p>" +
+        "</section>" +
         '<div class="chip-row">' +
           chip(t("الكل"), "type", "", !params.type) +
           chip(t("مستهلكات"), "type", "consumable", params.type === "consumable") +
