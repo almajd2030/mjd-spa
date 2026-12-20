@@ -177,6 +177,16 @@
     "الطلب من تطبيق MJD SPA": "Order from the MJD SPA app",
     "الطلب من موقع MJD SPA": "Order from the MJD SPA website",
     "شحن": "Shipping",
+    "منطقة التوصيل": "Delivery area",
+    "مناطق التوصيل وأسعارها": "Delivery zones and fees",
+    "كل صف منطقة: الاسم، سعر الشحن بالريال، ومدة التوصيل المكتوبة للعميل.": "Each row is a zone: name, shipping fee in OMR, and the delivery time shown to the customer.",
+    "أضف منطقة": "Add zone",
+    "اسم المنطقة": "Zone name",
+    "مدة التوصيل": "Delivery time",
+    "مدة التوصيل المكتوبة للعميل": "Delivery time shown to the customer",
+    "من 24 إلى 72 ساعة داخل سلطنة عُمان": "24–72 hours inside Oman",
+    "من البريمي · ": "From Al Buraimi · ",
+    "توصيل خلال 24 ساعة": "Delivery from Al Buraimi",
     "الدفع عند الاستلام — لا حاجة لبطاقة.": "Cash on delivery — no card needed.",
     "أضف للسلة": "Add to cart"
   };

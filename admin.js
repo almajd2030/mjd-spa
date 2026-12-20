@@ -212,6 +212,40 @@
 
   /* -------------------------------- الإعدادات ------------------------------- */
 
+  function readZones() {
+    var rows = Array.prototype.slice.call(document.querySelectorAll("[data-zone-row]"));
+    var out = [];
+    rows.forEach(function (row) {
+      var i = row.getAttribute("data-zone-row");
+      var name = document.querySelector('[data-zname="' + i + '"]').value.trim();
+      var fee = document.querySelector('[data-zfee="' + i + '"]').value.trim();
+      if (!name) return;
+      out.push({ id: "z" + (out.length + 1), name: name, fee: fee === "" ? "0" : fee, eta: "من 24 إلى 72 ساعة" });
+    });
+    return out;
+  }
+
+  function zoneRowsHtml() {
+    var list = [];
+    try { list = JSON.parse(state.settings.delivery_zones || "[]"); } catch (e) { list = []; }
+    if (!Array.isArray(list) || !list.length) {
+      list = [
+        { name: "البريمي والمناطق المجاورة", fee: "1.000", eta: "نفس اليوم أو اليوم التالي" },
+        { name: "شمال الباطنة والظاهرة", fee: "2.000", eta: "يوم إلى يومين" },
+        { name: "مسقط والداخلية والشرقية", fee: "2.500", eta: "يومان" },
+        { name: "ظفار والوسطى ومسندم", fee: "3.500", eta: "ثلاثة أيام" }
+      ];
+    }
+    return list.map(function (z, i) {
+      return '<div class="row row--variant" data-zone-row="' + i + '">' +
+        '<input class="input" data-zname="' + i + '" value="' + esc(z.name || "") + '" placeholder="' + esc(t("اسم المنطقة")) + '">' +
+        '<input class="input" data-zfee="' + i + '" type="number" step="0.001" inputmode="decimal" value="' + esc(z.fee || "") + '" placeholder="' + esc(t("الشحن")) + '">' +
+
+        '<button class="icon-mini icon-mini--danger" type="button" data-action="admin-zone-del" data-i="' + i + '" aria-label="' + esc(t("حذف")) + '">×</button>' +
+        "</div>";
+    }).join("");
+  }
+
   function settingsView() {
     var s = state.settings;
     return '<div class="wrap"><div class="admin-shell">' +
@@ -224,6 +258,12 @@
         '<div class="row">' +
           field(t("قيمة الشحن (ر.ع.)"), "shipping_fee", s.shipping_fee || "1.500", { type: "number", step: "0.001", inputmode: "decimal" }) +
           field(t("شحن مجاني فوق (ر.ع.)"), "free_shipping_over", s.free_shipping_over || "15.000", { type: "number", step: "0.001", inputmode: "decimal" }) +
+        "</div>" +
+        field(t("مدة التوصيل المكتوبة للعميل"), "delivery_note", s.delivery_note || "من 24 إلى 72 ساعة داخل سلطنة عُمان") +
+        '<div class="panel"><h3>' + esc(t("مناطق التوصيل وأسعارها")) + '</h3>' +
+          '<p class="hint">' + esc(t("كل صف منطقة: الاسم، سعر الشحن بالريال، ومدة التوصيل المكتوبة للعميل.")) + "</p>" +
+          '<div id="zoneRows">' + zoneRowsHtml() + "</div>" +
+          '<button class="btn btn--ghost btn--sm" type="button" data-action="admin-zone-add">+ ' + esc(t("أضف منطقة")) + "</button>" +
         "</div>" +
         checkField(t("تشغيل عرض «اشترِ ٢ والتالت هدية» على كل المنتجات"), "offer_b2g1_all", String(s.offer_b2g1_all) === "true") +
         field(t("نص عرض الهدية"), "offer_b2g1_text", s.offer_b2g1_text || t("اشترِ ٢ واحصل على الثالث هدية")) +
@@ -343,7 +383,9 @@
           shipping_fee: f.querySelector('[name="shipping_fee"]').value.trim(),
           free_shipping_over: f.querySelector('[name="free_shipping_over"]').value.trim(),
           offer_b2g1_all: f.querySelector('[name="offer_b2g1_all"]').checked ? "true" : "false",
-          offer_b2g1_text: f.querySelector('[name="offer_b2g1_text"]').value.trim()
+          offer_b2g1_text: f.querySelector('[name="offer_b2g1_text"]').value.trim(),
+          delivery_zones: JSON.stringify(readZones()),
+          delivery_note: f.querySelector('[name="delivery_note"]').value.trim()
         };
         for (var k in pairs) { await window.MJD.setSetting(k, pairs[k]); state.settings[k] = pairs[k]; }
         if (window.MJD_APP && window.MJD_APP.reloadCatalogue) await window.MJD_APP.reloadCatalogue();
@@ -426,6 +468,16 @@
       var list = readVariants();
       list.splice(i, 1);
       state.editing.variants = list;
+      rerender();
+    } else if (action === "admin-zone-add") {
+      var zl = readZones();
+      zl.push({ name: "", fee: "", eta: "" });
+      state.settings.delivery_zones = JSON.stringify(zl);
+      rerender();
+    } else if (action === "admin-zone-del") {
+      var zl2 = readZones();
+      zl2.splice(i, 1);
+      state.settings.delivery_zones = JSON.stringify(zl2);
       rerender();
     } else if (action === "admin-bundle-add") {
       var pick = document.getElementById("bundlePick");

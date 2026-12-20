@@ -148,13 +148,57 @@
     return cartLines().reduce(function (s, l) { return s + l.lineTotal; }, 0);
   }
 
+  var DEFAULT_ZONES = [
+    { id: "buraimi", name: "البريمي والمناطق المجاورة", nameEn: "Al Buraimi & nearby", fee: 1.0, eta: "من 24 إلى 72 ساعة", etaEn: "24–72 hours" },
+    { id: "north", name: "شمال الباطنة والظاهرة", nameEn: "North Batinah & Dhahirah", fee: 2.0, eta: "من 24 إلى 72 ساعة", etaEn: "24–72 hours" },
+    { id: "muscat", name: "مسقط والداخلية والشرقية", nameEn: "Muscat, Dakhiliyah & Sharqiyah", fee: 2.5, eta: "من 24 إلى 72 ساعة", etaEn: "24–72 hours" },
+    { id: "far", name: "ظفار والوسطى ومسندم", nameEn: "Dhofar, Wusta & Musandam", fee: 3.5, eta: "من 24 إلى 72 ساعة", etaEn: "24–72 hours" }
+  ];
+
+  function zones() {
+    var raw = remote.delivery_zones;
+    if (!raw) return DEFAULT_ZONES;
+    try {
+      var arr = JSON.parse(raw);
+      if (Array.isArray(arr) && arr.length) {
+        return arr.map(function (z) {
+          return {
+            id: String(z.id), name: z.name || "", nameEn: z.nameEn || z.name || "",
+            fee: Number(z.fee) || 0, eta: z.eta || "", etaEn: z.etaEn || z.eta || ""
+          };
+        });
+      }
+    } catch (e) { }
+    return DEFAULT_ZONES;
+  }
+
+  function zoneLabel(z) { return I.lang() === "en" ? z.nameEn : z.name; }
+  function deliveryPromise() {
+    var note = remote.delivery_note;
+    if (I.lang() === "en") return "24–72 hours inside Oman";
+    return note && note.indexOf("24") >= 0 ? note : "من 24 إلى 72 ساعة داخل سلطنة عُمان";
+  }
+
+  function zoneEta() { return deliveryPromise(); }
+
+  function currentZone() {
+    var list = zones();
+    var id = "";
+    try { id = localStorage.getItem("mjd_zone_v1") || ""; } catch (e) { }
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return list[0];
+  }
+
+  function setZone(id) {
+    try { localStorage.setItem("mjd_zone_v1", id); } catch (e) { }
+  }
+
   function shippingFee() {
-    var fee = num("shipping_fee", 1.5);
-    var over = num("free_shipping_over", 15);
     var sub = subtotal();
     if (sub <= 0) return 0;
+    var over = num("free_shipping_over", 15);
     if (over > 0 && sub >= over) return 0;
-    return fee;
+    return Number(currentZone().fee) || 0;
   }
 
   function cartTotal() { return subtotal() + shippingFee(); }
@@ -272,8 +316,9 @@
 
   function trustStrip() {
     var fee = num("shipping_fee", 1.5), over = num("free_shipping_over", 15);
+    var z = currentZone();
     var items = [
-      { icon: "truck", text: t("توصيل خلال 24 ساعة") },
+      { icon: "truck", text: (I.lang() === "en" ? "From Al Buraimi · 24–72 hours" : "من البريمي · من 24 إلى 72 ساعة") },
       { icon: "cash", text: t("الدفع عند الاستلام") },
       { icon: "box", text: over > 0 ? (t("شحن مجاني للطلبات فوق") + " " + money(over)) : (t("الشحن") + " " + money(fee)) }
     ];
@@ -531,6 +576,8 @@
     out += (L ? "Shipping: " : "الشحن: ") + (shippingFee() === 0 ? (L ? "Free" : "مجاني") : money(shippingFee())) + "\n";
     out += (L ? "Total: " : "الإجمالي: ") + money(cartTotal()) + "\n";
     out += (L ? "Payment: cash on delivery" : "الدفع: عند الاستلام") + "\n";
+    out += (L ? "Delivery area: " : "منطقة التوصيل: ") + zoneLabel(currentZone()) + "\n";
+    out += (L ? "Delivery time: 24–72 hours" : "مدة التوصيل: من 24 إلى 72 ساعة") + "\n";
     if (data.notes) out += (L ? "Notes: " : "ملاحظات: ") + data.notes + "\n";
     return out;
   }
@@ -588,6 +635,14 @@
         '<div class="cart-list">' + rows + "</div>" +
         '<div class="summary">' +
           '<div class="summary__row"><span>' + esc(t("عدد القطع")) + "</span><span>" + cartCount() + "</span></div>" +
+          '<div class="field field--zone"><label for="zoneSel">' + esc(t("منطقة التوصيل")) + "</label>" +
+            '<select class="select" id="zoneSel" data-action="zone">' +
+              zones().map(function (z) {
+                return '<option value="' + esc(z.id) + '"' + (z.id === currentZone().id ? " selected" : "") + ">" + esc(zoneLabel(z)) + " · " + esc(money(z.fee)) + "</option>";
+              }).join("") +
+            "</select>" +
+            '<p class="hint">' + esc(I.lang() === "en" ? "Delivery: 24–72 hours inside Oman" : "التوصيل: من 24 إلى 72 ساعة داخل سلطنة عُمان") + "</p>" +
+          "</div>" +
           '<div class="summary__row"><span>' + esc(t("المجموع الفرعي")) + '</span><span class="price">' + esc(money(sub)) + "</span></div>" +
           '<div class="summary__row"><span>' + esc(t("الشحن")) + "</span><span>" + (ship === 0 ? esc(t("شحن مجاني")) : esc(money(ship))) + "</span></div>" +
           (remaining > 0 ? '<p class="summary__hint">' + esc(t("شحن مجاني للطلبات فوق")) + " " + esc(money(over)) + " — " + esc(L ? "add" : "أضف") + " " + esc(money(remaining)) + "</p>" : "") +
@@ -714,6 +769,11 @@
   });
 
   document.addEventListener("change", function (e) {
+    if (e.target && e.target.dataset && e.target.dataset.action === "zone") {
+      setZone(e.target.value);
+      render();
+      return;
+    }
     if (e.target && e.target.dataset && e.target.dataset.action === "sort") {
       var r = parseHash();
       var q = Object.assign({}, r.params);
