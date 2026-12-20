@@ -807,3 +807,6 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 }
 body.is-en .tabbar a span, body.is-en .footer-links a { letter-spacing: 0; }
 body.is-en .p-card__name, body.is-en .admin-row__name { line-height: 1.4; }
+
+/* سعر الوحدة في سطر مستقل حتى لا يختلط بالنص العربي */
+.cart-item__unit { font-size: .76rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
