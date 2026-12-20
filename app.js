@@ -519,7 +519,7 @@
         '<div class="wrap">' +
           '<nav class="crumbs"><a href="#/">الرئيسية</a><span aria-hidden="true">/</span><span>السلة</span></nav>' +
           '<div class="empty"><h2>السلة فارغة</h2>' +
-          "<p>أضف منتجات من الكتالوج وستُحفظ هنا على هذا الجهاز.</p>" +
+          "<p>أضف منتجات من الكتالوج، وبعدها أرسل الطلب كله على واتساب.</p>" +
           '<a class="btn" href="#/c">تصفّح الفئات</a></div>' +
         "</div>"
       );
@@ -558,7 +558,7 @@
     return (
       '<div class="wrap">' +
         '<nav class="crumbs"><a href="#/">الرئيسية</a><span aria-hidden="true">/</span><span>السلة</span></nav>' +
-        '<div class="page-head"><h1>السلة</h1><p>' + cartCount() + " قطعة محفوظة على هذا الجهاز.</p></div>" +
+        '<div class="page-head"><h1>السلة</h1><p>' + cartCount() + " قطعة جاهزة للإرسال على واتساب.</p></div>" +
         '<div class="cart-list">' + rows + "</div>" +
         '<div class="summary">' +
           '<div class="summary__row"><span>عدد القطع</span><span>' + cartCount() + "</span></div>" +

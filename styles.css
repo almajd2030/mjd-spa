@@ -700,3 +700,19 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* صف السلة على الهاتف: السعر والإزالة في سطر مستقل تحت المنتج */
+@media (max-width: 559px) {
+  .cart-item { grid-template-columns: 64px minmax(0, 1fr); row-gap: 10px; }
+  .cart-item__ctrl {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-block-start: 1px solid var(--line);
+    padding-block-start: 8px;
+  }
+  .cart-item__ctrl .price { font-size: 1rem; }
+  .cart-item__name { display: block; }
+}
