@@ -33,8 +33,8 @@ hero gradient: #5A0B1F -> #3B0A16 -> #19050A (glow #A51F3E)
 
 Rules that came from him directly:
 - Colours follow misk-kw.com (his instruction, 20 Dec 2026, overriding the earlier no-white/no-maroon
-  rule): deep burgundy hero, gold buttons and badges with dark ink on them, light page, dark footer
-  and bottom bar. Product photos sit on the near-white tile
+  rule): deep burgundy hero and shipping strip, gold buttons and badges with dark ink on them,
+  light page, light header and bottom bar. Product photos sit on the near-white tile
   with `mix-blend-mode: multiply` so white photo backgrounds disappear.
 - Arabic RTL by default, with a working English version (`dir=ltr`, every string through `MJD_I18N`).
 - Phone first: 390 px is the reference width; the bottom tab bar shows under 960 px.
