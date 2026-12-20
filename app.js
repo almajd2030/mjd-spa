@@ -44,6 +44,7 @@
   }
 
   function pName(p) { return I.lang() === "en" ? (p.nameEn || p.name) : p.name; }
+  function nameDir(v) { return /^[A-Za-z0-9]/.test(String(v || "").trim()) ? "ltr" : "rtl"; }
   function pDesc(p) { return I.lang() === "en" ? (p.nameEn || p.name) : (p.description || ""); }
   function cName(id) { var c = catById[id]; return I.catName(id, c ? c.name : id); }
 
@@ -275,7 +276,7 @@
         "</a>" +
         '<div class="p-card__body">' +
           '<span class="p-card__cat">' + esc(cName(p.category)) + "</span>" +
-          '<a class="p-card__name" dir="auto" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(pName(p)) + "</a>" +
+          '<a class="p-card__name" dir="' + nameDir(pName(p)) + '" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(pName(p)) + "</a>" +
           '<span class="p-card__meta">' + esc((p.variants && p.variants.length) ? ((p.variants.length + " ") + (I.lang() === "en" ? "sizes" : "أحجام")) : (p.size || "")) + "</span>" +
           '<div class="p-card__foot">' + priceBlock +
             '<button class="add-btn" type="button" data-action="add" data-id="' + esc(p.id) + '" aria-label="' + esc(t("أضف إلى السلة")) + ': ' + esc(pName(p)) + '">' +
@@ -570,7 +571,7 @@
             badgeHtml(p) +
           "</div>" +
           "<div>" +
-            "<h1>" + esc(pName(p)) + "</h1>" +
+            "<h1 dir=\"" + nameDir(pName(p)) + "\">" + esc(pName(p)) + "</h1>" +
             '<p class="product__sku">' + esc(t("رمز المنتج: ")) + esc(p.sku || p.id) + "</p>" +
             '<div class="badges">' +
               '<span class="badge badge--soft">' + esc(typeLabel(p.type)) + "</span>" +
@@ -701,7 +702,7 @@
             (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" decoding="async">' : icon(p.category)) +
           "</a>" +
           "<div>" +
-            '<a class="cart-item__name" dir="auto" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(pName(p)) + "</a>" +
+            '<a class="cart-item__name" dir="' + nameDir(pName(p)) + '" href="#/p/' + encodeURIComponent(p.id) + '">' + esc(pName(p)) + "</a>" +
             '<p class="cart-item__meta"><bdi>' + esc(l.variant ? (L ? (l.variant.labelEn || l.variant.label) : l.variant.label) : (p.size || "")) + "</bdi></p>" +
             '<p class="cart-item__unit">' + esc(money(l.unit)) + "</p>" +
             (l.free > 0 ? '<p class="cart-item__gift">' + esc(t("هدية")) + ": " + l.free + "</p>" : "") +

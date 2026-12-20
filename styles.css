@@ -313,9 +313,7 @@ main:focus { outline: none; }
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
   overflow: hidden;
   min-height: 4.35em;
-  unicode-bidi: plaintext;   /* each name takes its own direction: Latin names read LTR */
-  text-align: start;         /* so the clamp ellipsis lands at the logical end */
-  overflow-wrap: anywhere;
+  overflow-wrap: anywhere;   /* direction comes from the element's dir attribute */
 }
 .p-card__meta { font-size: .72rem; color: var(--ink-soft); }
 .p-card__foot {
@@ -377,7 +375,7 @@ main:focus { outline: none; }
 }
 .product__art svg { width: 34%; height: 34%; opacity: .5; }
 .product__art img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; background: #FFFFFF; border-radius: 20px; mix-blend-mode: multiply; }
-.product h1 { font-size: 1.28rem; unicode-bidi: plaintext; text-align: start; overflow-wrap: anywhere; }
+.product h1 { font-size: 1.28rem; overflow-wrap: anywhere; }
 .product__sku { font-size: .74rem; color: var(--ink-soft); margin-block-start: 4px; }
 .product__price { margin-block-start: 12px; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }
 .product__desc { margin-block-start: 10px; font-size: .9rem; color: var(--ink-soft); }
@@ -431,7 +429,7 @@ main:focus { outline: none; }
 }
 .cart-item__art svg { width: 60%; height: 60%; opacity: .5; }
 .cart-item__art img { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; background: #FFFFFF; border-radius: 12px; mix-blend-mode: multiply; }
-.cart-item__name { font-size: .88rem; font-weight: 600; line-height: 1.45; unicode-bidi: plaintext; text-align: start; overflow-wrap: anywhere; }
+.cart-item__name { font-size: .88rem; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
 .cart-item__meta { font-size: .74rem; color: var(--ink-soft); }
 .cart-item__ctrl { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .cart-item .price { white-space: nowrap; }
@@ -619,7 +617,7 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
   color: var(--accent);
 }
 .admin-row__art img { width: 100%; height: 100%; object-fit: contain; background: #FFFFFF; mix-blend-mode: multiply; }
-.admin-row__name { font-size: .84rem; font-weight: 600; line-height: 1.45; unicode-bidi: plaintext; text-align: start; overflow-wrap: anywhere; }
+.admin-row__name { font-size: .84rem; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
 .admin-row__meta { font-size: .72rem; color: var(--ink-soft); }
 .admin-row__ctrl { display: flex; gap: 6px; }
 .icon-mini {

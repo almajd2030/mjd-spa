@@ -73,7 +73,7 @@
       if (!p.visible) flags.push(t("مخفي"));
       return '<div class="admin-row">' +
         '<div class="admin-row__art">' + (p.image ? '<img src="' + esc(p.image) + '" alt="">' : '<span class="badge badge--soft">' + esc(catName(p.category)).slice(0, 10) + "</span>") + "</div>" +
-        '<div style="min-width:0"><div class="admin-row__name" dir="auto">' + esc(p.name) + "</div>" +
+        '<div style="min-width:0"><div class="admin-row__name" dir="' + (/^[A-Za-z0-9]/.test(String(p.name||"").trim()) ? "ltr" : "rtl") + '">' + esc(p.name) + "</div>" +
         '<div class="admin-row__meta">' + esc(money(p.price)) + " · " + esc(catName(p.category)) +
         (flags.length ? " · " + esc(flags.join(" · ")) : "") + "</div></div>" +
         '<div class="admin-row__ctrl">' +
