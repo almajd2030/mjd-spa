@@ -169,7 +169,7 @@ main:focus { outline: none; }
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 46px; padding: 0 18px;
   border: 1px solid transparent; border-radius: 999px;
-  background: var(--accent); color: #3A3A3A;
+  background: var(--accent); color: #1F170E;
   font-weight: 600; font-size: .95rem;
   cursor: pointer;
   transition: background .15s ease, transform .06s ease;
