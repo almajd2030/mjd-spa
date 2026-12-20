@@ -60,7 +60,8 @@
     var t = await token();
     var headers = Object.assign({
       apikey: SB.key,
-      Authorization: "Bearer " + (t || SB.key)
+      Authorization: "Bearer " + (t || SB.key),
+      "Content-Type": "application/json"
     }, opts.headers || {});
     var res = await fetch(SB.url + "/rest/v1" + path, {
       method: opts.method || "GET",
