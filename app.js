@@ -74,6 +74,7 @@
   var cart = loadCart();
   var toastTimer = null;
   var lastHash = null;
+  var remote = {};        // إعدادات المتجر القادمة من قاعدة البيانات
 
   function loadCart() {
     try {
@@ -406,7 +407,7 @@
               "</div>" +
               '<button class="btn" type="button" data-action="add-qty" data-id="' + esc(p.id) + '">أضف إلى السلة</button>' +
             "</div>" +
-            '<p class="summary__note">الطلبات غير مفعّلة في هذه النسخة: السلة تعمل وتحفظ اختيارك، ولا يُرسل شيء.</p>' +
+            '<p class="summary__note">أضف المنتج للسلة، وبعدها أرسل الطلب كله على واتساب من صفحة السلة.</p>' +
           "</div>" +
         "</div>" +
 
@@ -473,6 +474,42 @@
     );
   }
 
+  /* --------------------------------- الطلب ---------------------------------- */
+
+  function orderNumber() {
+    var n = (remote.order_whatsapp || C.orderWhatsapp || "").replace(/[^0-9]/g, "");
+    return n;
+  }
+
+  function orderText(data) {
+    var lines = cartLines();
+    var out = "طلب جديد من " + (C.storeName || "MJD SPA") + "\n";
+    out += "الاسم: " + data.name + "\n";
+    out += "الهاتف: " + data.phone + "\n";
+    if (data.address) out += "العنوان: " + data.address + "\n";
+    out += "\nالمنتجات:\n";
+    lines.forEach(function (l, i) {
+      out += (i + 1) + ") " + l.product.name + " — " + l.qty + " × " + money(l.product.price) +
+             " = " + money((Number(l.product.price) || 0) * l.qty) + "\n";
+    });
+    out += "\nالإجمالي: " + money(cartTotal()) + "\n";
+    if (data.notes) out += "ملاحظات: " + data.notes + "\n";
+    return out;
+  }
+
+  function openWhatsApp(url) {
+    var a = document.createElement("a");
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () {
+      if (!document.hidden) window.location.href = url;
+    }, 1200);
+  }
+
   /* ---------------------------------- السلة --------------------------------- */
 
   function renderCart() {
@@ -529,7 +566,18 @@
           (C.showPrices
             ? '<p class="summary__note">الأسعار بالريال العماني، وقد تتغيّر عند المتجر.</p>'
             : "") +
-          '<p class="summary__note">هذه نسخة كتالوج: السلة تحفظ اختيارك على هذا الجهاز فقط، ولا يوجد طلب ولا دفع ولا إرسال لأي جهة.</p>' +
+          '<p class="summary__note">الطلب يُرسل كرسالة واتساب فيها المنتجات والكميات والإجمالي. لا يوجد دفع إلكتروني.</p>' +
+          '<form class="order-form" id="orderForm">' +
+            '<div class="field"><label for="orderName">الاسم</label>' +
+              '<input id="orderName" name="name" required autocomplete="name" placeholder="اسمك"></div>' +
+            '<div class="field"><label for="orderPhone">رقم الواتساب</label>' +
+              '<input id="orderPhone" name="phone" required inputmode="tel" autocomplete="tel" placeholder="+968 ..."></div>' +
+            '<div class="field"><label for="orderAddress">المدينة / العنوان (اختياري)</label>' +
+              '<input id="orderAddress" name="address" autocomplete="street-address" placeholder="مثال: مسقط، الخوير"></div>' +
+            '<div class="field"><label for="orderNotes">ملاحظات (اختياري)</label>' +
+              '<textarea id="orderNotes" name="notes" placeholder="وقت مناسب للتوصيل أو أي تفاصيل"></textarea></div>' +
+            '<button class="btn btn--wa btn--block" type="submit" id="orderSendBtn">أرسل الطلب على واتساب</button>' +
+          "</form>" +
         "</div>" +
       "</div>"
     );
@@ -579,6 +627,9 @@
     } else if (r.seg[0] === "cart") {
       html = renderCart();
       title = "السلة | " + title;
+    } else if (r.seg[0] === "admin") {
+      html = window.MJD_ADMIN ? window.MJD_ADMIN.render(r.params) : '<div class="wrap"><div class="empty"><h2>الإدارة غير متاحة</h2></div></div>';
+      title = "الإدارة | " + title;
     } else {
       html = '<div class="wrap"><div class="empty"><h2>الصفحة غير موجودة</h2>' +
         '<p>الرابط الذي فتحته غير معروف.</p><a class="btn" href="#/">الرئيسية</a></div></div>';
@@ -647,6 +698,23 @@
 
   document.addEventListener("submit", function (e) {
     var f = e.target;
+    if (f.id === "orderForm") {
+      e.preventDefault();
+      var lines = cartLines();
+      if (!lines.length) { showToast("السلة فارغة"); return; }
+      var num = orderNumber();
+      if (!num) { showToast("رقم واتساب الطلبات غير مضبوط"); return; }
+      var data = {
+        name: (f.querySelector('[name="name"]').value || "").trim(),
+        phone: (f.querySelector('[name="phone"]').value || "").trim(),
+        address: (f.querySelector('[name="address"]').value || "").trim(),
+        notes: (f.querySelector('[name="notes"]').value || "").trim()
+      };
+      if (!data.name || !data.phone) { showToast("اكتب الاسم ورقم الواتساب"); return; }
+      openWhatsApp("https://wa.me/" + num + "?text=" + encodeURIComponent(orderText(data)));
+      showToast("افتح واتساب واضغط إرسال");
+      return;
+    }
     if (f.id === "heroSearch" || f.id === "searchPageForm" || f.id === "headerSearch") {
       e.preventDefault();
       var input = f.querySelector('input[name="q"]');
@@ -672,35 +740,69 @@
     if (footerBrand) footerBrand.textContent = name;
     document.title = name;
     var strip = document.getElementById("demoStrip");
-    if (strip) strip.hidden = !C.showDemoStrip;
+    if (strip) {
+      strip.hidden = !C.showDemoStrip;
+      var txt = strip.querySelector("span");
+      if (txt && C.demoStripText) txt.textContent = C.demoStripText;
+    }
     var year = document.getElementById("year");
     if (year) year.textContent = new Date().getFullYear();
+  }
+
+  function loadData() {
+    var loader = (window.MJD && window.MJD.loadCatalogue)
+      ? window.MJD.loadCatalogue(C.catalogueUrl)
+      : fetch(C.catalogueUrl || "products.json", { cache: "no-cache" })
+          .then(function (r) {
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            return r.json();
+          })
+          .then(function (d) {
+            return { source: "static", settings: {}, products: d.products || [], categories: d.categories || [] };
+          });
+
+    return loader.then(function (data) {
+      remote = data.settings || {};
+      if (remote.store_name) C.storeName = remote.store_name;
+      if (remote.order_whatsapp) C.orderWhatsapp = remote.order_whatsapp;
+
+      var cats = (window.MJD_CATEGORIES && window.MJD_CATEGORIES.length)
+        ? window.MJD_CATEGORIES
+        : (data.categories || []);
+
+      catalog = {
+        meta: {},
+        categories: Array.isArray(cats) ? cats : [],
+        products: Array.isArray(data.products) ? data.products : []
+      };
+      catById = {};
+      byId = {};
+      catalog.categories.forEach(function (c) { catById[c.id] = c; });
+      catalog.products.forEach(function (p) { byId[p.id] = p; });
+      applyConfig();
+      render();
+      return data;
+    });
   }
 
   function boot() {
     applyConfig();
     paintCartCount();
-    fetch(C.catalogueUrl || "products.json", { cache: "no-cache" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(function (data) {
-        catalog = {
-          meta: data.meta || {},
-          categories: Array.isArray(data.categories) ? data.categories : [],
-          products: Array.isArray(data.products) ? data.products : []
-        };
-        catalog.categories.forEach(function (c) { catById[c.id] = c; });
-        catalog.products.forEach(function (p) { byId[p.id] = p; });
-        render();
-      })
-      .catch(function (err) {
-        document.getElementById("main").innerHTML =
-          '<div class="wrap"><div class="empty"><h2>تعذّر تحميل الكتالوج</h2>' +
-          "<p>ملف البيانات لم يُقرأ (" + esc(err.message) + "). شغّل الموقع من خادم محلي أو من GitHub Pages، لا بفتح الملف مباشرة.</p></div></div>";
-      });
+    loadData().catch(function (err) {
+      document.getElementById("main").innerHTML =
+        '<div class="wrap"><div class="empty"><h2>تعذّر تحميل الكتالوج</h2>' +
+        "<p>ملف البيانات لم يُقرأ (" + esc(err.message) + "). تأكد من الاتصال بالإنترنت أو افتح الموقع من GitHub Pages.</p></div></div>";
+    });
   }
+
+  /* ------------------------------ واجهة للوحدات ----------------------------- */
+  window.MJD_APP = {
+    categories: function () { return catalog.categories; },
+    reloadCatalogue: function () { return loadData(); },
+    renderAdmin: function () { render(); },
+    cartTotal: cartTotal,
+    cartLines: cartLines
+  };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
