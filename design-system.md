@@ -1,14 +1,17 @@
 # MJD design system (shared by every MJD product)
 
-Mahmoud's rule: «استخدم نفس التصاميم ال عندك» — every MJD product looks like one family.
-Start each new product (MJD MENU, MJD SITES, and anything after) by copying these files
-from this repo, then change content only, not the look.
+Mahmoud's rule: every MJD product looks like one family — same palette, same tokens, same
+admin, same bilingual switch. What is *not* fixed is the storefront layout: for MJD SPA he
+asked for the look and organisation of the reference stores he sent (misk-kw.com and the
+other platforms), copied structurally and rebuilt in olive — never their assets, text or code.
+So: reuse the tokens, components and admin from this repo; build each product's shop pages
+on the reference layout the client picks for it.
 
 ## Where the pieces live
 
 | Piece | File | Reuse rule |
 | --- | --- | --- |
-| Colour palette + layout tokens | `styles.css` → `:root` | copy as-is; change nothing but content |
+| Colour palette + tokens | `styles.css` → `:root` | copy as-is; the palette never changes |
 | Header, bottom tab bar, footer | `index.html` | copy the markup, keep class names |
 | Cards, lists, chips, badges, summary | `styles.css` (`.p-card`, `.cat-card`, `.chip`, `.summary`) | copy the class names |
 | Cart + WhatsApp order flow | `app.js` (`renderCart`, `orderText`, `openWhatsApp`) | copy, change the message wording only |
