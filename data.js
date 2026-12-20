@@ -134,7 +134,12 @@
       description: r.description || "",
       image: r.image || "",
       visible: r.visible !== false,
-      sort_order: r.sort_order || 0
+      sort_order: r.sort_order || 0,
+      variants: Array.isArray(r.variants) ? r.variants : [],
+      badge: r.badge || "",
+      is_bundle: r.is_bundle === true,
+      bundle_items: Array.isArray(r.bundle_items) ? r.bundle_items : [],
+      offer_b2g1: r.offer_b2g1 === true
     };
   }
 
@@ -155,6 +160,11 @@
     if (p.image !== undefined) row.image = p.image || null;
     if (p.tags !== undefined) row.tags = Array.isArray(p.tags) ? p.tags : String(p.tags || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     if (p.sort_order !== undefined) row.sort_order = Number(p.sort_order) || 0;
+    if (p.variants !== undefined) row.variants = Array.isArray(p.variants) ? p.variants : [];
+    if (p.badge !== undefined) row.badge = p.badge || null;
+    if (p.is_bundle !== undefined) row.is_bundle = !!p.is_bundle;
+    if (p.bundle_items !== undefined) row.bundle_items = Array.isArray(p.bundle_items) ? p.bundle_items : [];
+    if (p.offer_b2g1 !== undefined) row.offer_b2g1 = !!p.offer_b2g1;
     return row;
   }
 
