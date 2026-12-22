@@ -1,0 +1,18 @@
+{
+  "name": "MJD SPA — مستحضرات تجميل ومستلزمات صالونات",
+  "short_name": "MJD SPA",
+  "description": "متجر MJD SPA: مستحضرات تجميل ومستلزمات صالونات في سلطنة عُمان، الطلب عبر واتساب والدفع عند الاستلام.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#140A08",
+  "theme_color": "#140A08",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
